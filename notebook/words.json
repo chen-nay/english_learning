@@ -1,5 +1,246 @@
 [
   {
+    "word": "straw",
+    "phoneticUs": "/strɑː/",
+    "pos": "n.",
+    "summary": "吸管；禾秆，麦秆，稻草",
+    "note": "表示吸管时可数，表示成堆的禾秆时通常不可数。禾秆与 hay（干草）并非同一种材料。",
+    "senses": [
+      {
+        "meaning": "吸管",
+        "grammar": "n. [C]",
+        "definition": "喝饮料时用来把液体吸入口中的细管，可由纸、塑料或其他材料制成。",
+        "phrases": [
+          {
+            "en": "a drinking straw",
+            "cn": "一根饮用吸管"
+          },
+          {
+            "en": "a reusable straw",
+            "cn": "一根可重复使用的吸管"
+          },
+          {
+            "en": "drink through a straw",
+            "cn": "用吸管喝"
+          }
+        ],
+        "sentence": {
+          "en": "She used a reusable straw to drink her iced coffee.",
+          "cn": "她用一根可重复使用的吸管喝冰咖啡。"
+        },
+        "synonyms": [
+          {
+            "en": "drinking straw",
+            "cn": "饮用吸管"
+          }
+        ],
+        "antonyms": [],
+        "synonymNote": "drinking straw 明确指饮用吸管；tube 只是管子的泛称，不能在所有场景中替换。",
+        "antonymNote": "这是具体物品名称，没有常用的直接反义词。"
+      },
+      {
+        "meaning": "禾秆；麦秆；稻草",
+        "grammar": "n. [U]",
+        "definition": "小麦等谷类作物收获后留下的干燥茎秆，常用于垫铺、编织等。",
+        "phrases": [
+          {
+            "en": "a straw hat",
+            "cn": "一顶草帽"
+          },
+          {
+            "en": "a bale of straw",
+            "cn": "一捆禾秆"
+          },
+          {
+            "en": "a straw basket",
+            "cn": "一个草编篮子"
+          }
+        ],
+        "sentence": {
+          "en": "The farmer spread straw on the floor of the shelter.",
+          "cn": "农民在棚舍的地面上铺了禾秆。"
+        },
+        "synonyms": [],
+        "antonyms": [],
+        "synonymNote": "没有常用的完全对应近义词；可用 dried crop stems 解释。hay 通常指割下晒干的草类，不宜直接等同。",
+        "antonymNote": "没有常用的直接反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cambridge",
+        "url": "https://dictionary.cambridge.org/dictionary/english/straw"
+      }
+    ]
+  },
+  {
+    "word": "skeptical",
+    "phoneticUs": "/ˈskep.tɪ.kəl/",
+    "pos": "adj.",
+    "summary": "持怀疑态度的；不轻信的",
+    "note": "skeptical 是常见美式拼写，英式通常写作 sceptical。常用 be skeptical about/of something，表示对真实性、价值或效果存疑。",
+    "senses": [
+      {
+        "meaning": "怀疑的；不轻信的",
+        "grammar": "adj.",
+        "definition": "不确定某件事是否真实、有用或可信，倾向于要求更多理由或证据。",
+        "phrases": [
+          {
+            "en": "be skeptical about a claim",
+            "cn": "对某项说法持怀疑态度"
+          },
+          {
+            "en": "remain skeptical",
+            "cn": "仍持怀疑态度"
+          },
+          {
+            "en": "a skeptical view",
+            "cn": "怀疑的看法"
+          }
+        ],
+        "sentence": {
+          "en": "The team remained skeptical about the claimed performance gains.",
+          "cn": "团队对所宣称的性能提升仍持怀疑态度。"
+        },
+        "synonyms": [
+          {
+            "en": "doubtful",
+            "cn": "怀疑的；不确定的"
+          },
+          {
+            "en": "unconvinced",
+            "cn": "未被说服的"
+          }
+        ],
+        "antonyms": [
+          {
+            "en": "convinced",
+            "cn": "确信的"
+          },
+          {
+            "en": "credulous",
+            "cn": "轻信的"
+          }
+        ],
+        "synonymNote": "unconvinced 强调现有理由尚未令人信服；doubtful 还可能描述结果不确定。",
+        "antonymNote": "convinced 在确信与怀疑的程度上形成对照；credulous 带有容易轻信的意味，并不等于正常信任。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cambridge",
+        "url": "https://dictionary.cambridge.org/dictionary/english/skeptical"
+      }
+    ]
+  },
+  {
+    "word": "constantly",
+    "phoneticUs": "/ˈkɑːn.stənt.li/",
+    "pos": "adv.",
+    "summary": "不断地；一直；频繁地",
+    "note": "constantly 可以表示一直持续，也可以表示反复发生、频率很高。与进行时搭配时有时表达不满，但并非总带负面意味。",
+    "senses": [
+      {
+        "meaning": "不断地；经常反复地",
+        "grammar": "adv.",
+        "definition": "某件事一直发生或以很高频率重复发生。",
+        "phrases": [
+          {
+            "en": "constantly changing requirements",
+            "cn": "不断变化的需求"
+          },
+          {
+            "en": "constantly monitor a system",
+            "cn": "持续监控系统"
+          },
+          {
+            "en": "constantly check messages",
+            "cn": "频繁查看消息"
+          }
+        ],
+        "sentence": {
+          "en": "The requirements are constantly changing as the project evolves.",
+          "cn": "随着项目发展，需求在不断变化。"
+        },
+        "synonyms": [
+          {
+            "en": "continually",
+            "cn": "反复地；不断地"
+          },
+          {
+            "en": "always",
+            "cn": "总是；一直"
+          }
+        ],
+        "antonyms": [
+          {
+            "en": "rarely",
+            "cn": "很少"
+          },
+          {
+            "en": "occasionally",
+            "cn": "偶尔"
+          }
+        ],
+        "synonymNote": "continually 常强调反复发生，always 常强调总是如此；constantly 的具体频率要结合语境理解。",
+        "antonymNote": "rarely 和 occasionally 在发生频率上与 constantly 对照。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cambridge",
+        "url": "https://dictionary.cambridge.org/dictionary/english/constantly"
+      }
+    ]
+  },
+  {
+    "word": "explanatory",
+    "phoneticUs": "/ɪkˈsplæn.ə.tɔːr.i/",
+    "pos": "adj.",
+    "summary": "解释性的；说明性的",
+    "note": "explanatory 常修饰 note、text、diagram 等，表示用于解释说明。self-explanatory 则表示不言自明、无需额外解释。",
+    "senses": [
+      {
+        "meaning": "解释性的；说明性的",
+        "grammar": "adj.",
+        "definition": "用于说明原因、含义或工作方式，帮助人理解某件事。",
+        "phrases": [
+          {
+            "en": "an explanatory note",
+            "cn": "一条说明性注释"
+          },
+          {
+            "en": "explanatory text",
+            "cn": "说明文字"
+          },
+          {
+            "en": "an explanatory diagram",
+            "cn": "说明性图示"
+          }
+        ],
+        "sentence": {
+          "en": "The guide includes explanatory notes for each configuration option.",
+          "cn": "指南为每个配置选项都提供了说明性注释。"
+        },
+        "synonyms": [
+          {
+            "en": "clarifying",
+            "cn": "用于澄清的"
+          }
+        ],
+        "antonyms": [],
+        "synonymNote": "clarifying 更强调消除歧义或困惑；explanatory 更强调解释说明这一用途，具体搭配不完全相同。",
+        "antonymNote": "没有常用的通用反义词；confusing 描述令人困惑的效果，并非解释性这一功能的严格反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cambridge",
+        "url": "https://dictionary.cambridge.org/dictionary/english/explanatory"
+      }
+    ]
+  },
+  {
     "word": "persuade",
     "phoneticUs": "/pɚˈsweɪd/",
     "pos": "v.",
