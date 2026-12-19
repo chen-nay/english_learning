@@ -1,5 +1,1001 @@
 [
   {
+    "word": "compensation",
+    "phoneticUs": "/ˌkɑːm.pənˈseɪ.ʃən/",
+    "pos": "n.",
+    "summary": "赔偿（金），补偿；（美）薪酬，报酬；弥补",
+    "note": "在美国职场中，compensation 常指包括工资、奖金、股票和福利在内的整体薪酬，比 salary 范围更广。workers' compensation 是“工伤赔偿”。动词是 compensate，常用 compensate for something（弥补；赔偿）。",
+    "senses": [
+      {
+        "meaning": "赔偿（金）；补偿",
+        "grammar": "n. [U]",
+        "definition": "因损失、伤害或不便而支付给某人的钱或给予的补偿。",
+        "phrases": [
+          {
+            "en": "pay compensation",
+            "cn": "支付赔偿"
+          },
+          {
+            "en": "claim compensation",
+            "cn": "要求赔偿"
+          },
+          {
+            "en": "compensation for damage",
+            "cn": "损坏赔偿"
+          },
+          {
+            "en": "workers' compensation",
+            "cn": "（美）工伤赔偿"
+          }
+        ],
+        "sentence": {
+          "en": "Customers affected by the outage will receive compensation in the form of service credits.",
+          "cn": "受这次服务中断影响的客户将获得服务抵扣额度作为补偿。"
+        },
+        "synonyms": [
+          {
+            "en": "damages",
+            "cn": "（法院判定的）损害赔偿金"
+          },
+          {
+            "en": "reimbursement",
+            "cn": "报销；偿还"
+          }
+        ],
+        "synonymNote": "damages 是法律用语，专指法院判定的赔偿金，形式上总用复数；reimbursement 指偿还已经垫付的费用，如差旅报销，不涉及损失。",
+        "antonyms": [
+          {
+            "en": "penalty",
+            "cn": "罚款；处罚"
+          }
+        ],
+        "antonymNote": "不是严格反义词；compensation 是付给受损方的钱，penalty 是向违规方收取的罚款，方向相反。"
+      },
+      {
+        "meaning": "薪酬；报酬",
+        "grammar": "n. [U] · mainly US · formal",
+        "definition": "雇主为员工的工作支付的全部报酬，包括工资、奖金、股票和福利等。",
+        "phrases": [
+          {
+            "en": "a compensation package",
+            "cn": "薪酬待遇；薪酬方案"
+          },
+          {
+            "en": "total compensation",
+            "cn": "总薪酬"
+          },
+          {
+            "en": "competitive compensation",
+            "cn": "有竞争力的薪酬"
+          },
+          {
+            "en": "compensation and benefits",
+            "cn": "薪酬福利（C&B）"
+          }
+        ],
+        "sentence": {
+          "en": "The offer's total compensation includes base salary, a signing bonus, and equity.",
+          "cn": "这份录用通知的总薪酬包括基本工资、签约奖金和股权。"
+        },
+        "synonyms": [
+          {
+            "en": "pay",
+            "cn": "工资；报酬"
+          },
+          {
+            "en": "salary",
+            "cn": "薪水"
+          },
+          {
+            "en": "remuneration",
+            "cn": "报酬（正式）"
+          }
+        ],
+        "synonymNote": "salary 通常只指固定工资；compensation 是整体薪酬，范围更广；pay 是日常说法；remuneration 很正式，多见于合同和公司年报。",
+        "antonyms": [],
+        "antonymNote": "表示报酬的名词没有自然的反义词。"
+      },
+      {
+        "meaning": "弥补；补偿（的好处）",
+        "grammar": "n. [C/U]",
+        "definition": "能抵消不利情况、让人感觉好一些的东西或好处。",
+        "phrases": [
+          {
+            "en": "as compensation for something",
+            "cn": "作为对某事的弥补"
+          },
+          {
+            "en": "by way of compensation",
+            "cn": "作为补偿"
+          },
+          {
+            "en": "one of the compensations of something",
+            "cn": "某事的好处之一"
+          }
+        ],
+        "sentence": {
+          "en": "The long commute was hard, but one of the compensations was time to read.",
+          "cn": "长时间通勤很辛苦，但有一个好处是有时间读书。"
+        },
+        "synonyms": [
+          {
+            "en": "consolation",
+            "cn": "安慰"
+          },
+          {
+            "en": "upside",
+            "cn": "好的一面"
+          }
+        ],
+        "synonymNote": "consolation 强调心理上的安慰；upside 是口语中的“好处”；compensation 强调能抵消坏处的补偿。",
+        "antonyms": [
+          {
+            "en": "drawback",
+            "cn": "缺点；弊端"
+          },
+          {
+            "en": "downside",
+            "cn": "坏处"
+          }
+        ],
+        "antonymNote": "在“利弊”语境中形成对照：drawback、downside 是不利的一面，compensation 是弥补不利的好处。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/compensation"
+      },
+      {
+        "label": "Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/compensation"
+      },
+      {
+        "label": "WordReference",
+        "url": "https://www.wordreference.com/definition/compensation"
+      }
+    ]
+  },
+  {
+    "word": "hazard",
+    "phoneticUs": "/ˈhæz.ɚd/",
+    "pos": "n. / v.",
+    "summary": "危险，危害（物）；冒险提出（猜测等）",
+    "note": "hazard 指“危险源”，risk 指“发生危害的可能性”：电线裸露是 hazard，因此触电的可能性是 risk。形容词 hazardous（危险的；有害的），常见于 hazardous substances（有害物质）、hazardous waste（危险废物）。",
+    "senses": [
+      {
+        "meaning": "危险；危害（物）",
+        "grammar": "n. [C]",
+        "definition": "可能造成伤害、损失或危险的事物或情况。",
+        "phrases": [
+          {
+            "en": "a fire hazard",
+            "cn": "火灾隐患"
+          },
+          {
+            "en": "a health hazard",
+            "cn": "健康危害"
+          },
+          {
+            "en": "a safety hazard",
+            "cn": "安全隐患"
+          },
+          {
+            "en": "pose a hazard to someone",
+            "cn": "对某人构成危险"
+          },
+          {
+            "en": "an occupational hazard",
+            "cn": "职业危害；职业带来的必然问题"
+          }
+        ],
+        "sentence": {
+          "en": "Loose cables under the desks are a tripping hazard.",
+          "cn": "桌子下面散乱的电线容易绊倒人。"
+        },
+        "synonyms": [
+          {
+            "en": "danger",
+            "cn": "危险"
+          },
+          {
+            "en": "risk",
+            "cn": "风险"
+          },
+          {
+            "en": "threat",
+            "cn": "威胁"
+          }
+        ],
+        "synonymNote": "danger 是最通用的说法；risk 强调发生坏事的可能性，hazard 强调具体的危险源；threat 常指人为或外部的威胁。occupational hazard 口语中也指“干这行难免会遇到的问题”。",
+        "antonyms": [
+          {
+            "en": "safety",
+            "cn": "安全"
+          },
+          {
+            "en": "safeguard",
+            "cn": "保护措施"
+          }
+        ],
+        "antonymNote": "这里是语境对照：safety 是没有危险的状态，safeguard 是防范危险的措施，都不是 hazard 的严格反义词。"
+      },
+      {
+        "meaning": "冒险提出；斗胆做出（猜测等）",
+        "grammar": "v. [T] · formal",
+        "definition": "在没有把握的情况下提出猜测或意见。",
+        "phrases": [
+          {
+            "en": "hazard a guess",
+            "cn": "斗胆猜一下"
+          },
+          {
+            "en": "hazard an opinion",
+            "cn": "冒昧发表意见"
+          }
+        ],
+        "sentence": {
+          "en": "If I had to hazard a guess, I'd say the bug is in the caching layer.",
+          "cn": "要我猜的话，我觉得 bug 出在缓存层。"
+        },
+        "synonyms": [
+          {
+            "en": "venture",
+            "cn": "冒昧地说；敢于提出"
+          }
+        ],
+        "synonymNote": "venture 也可以说 venture a guess、venture an opinion，语气和 hazard 相近。",
+        "antonyms": [],
+        "antonymNote": "这个动词义项没有自然的反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/hazard"
+      },
+      {
+        "label": "Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/hazard"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/hazard"
+      }
+    ]
+  },
+  {
+    "word": "industrial",
+    "phoneticUs": "/ɪnˈdʌs.tri.əl/",
+    "pos": "adj.",
+    "summary": "工业的，产业的；劳资（关系）的",
+    "note": "别和 industrious /ɪnˈdʌs.tri.əs/（勤奋的）混淆，两个词都来自 industry，但 industrious 取的是 industry 的“勤劳”义。industrial relations 指“劳资关系”，industrial action 在英式英语中指罢工、怠工等劳工抗议行动。",
+    "senses": [
+      {
+        "meaning": "工业的；产业的",
+        "grammar": "adj. · usually before noun",
+        "definition": "与工业生产、工厂或制造业有关的；也可形容工业发达的国家或地区。",
+        "phrases": [
+          {
+            "en": "industrial waste",
+            "cn": "工业废物"
+          },
+          {
+            "en": "an industrial accident",
+            "cn": "工业事故；工伤事故"
+          },
+          {
+            "en": "an industrial park",
+            "cn": "（美）工业园区"
+          },
+          {
+            "en": "industrial-grade equipment",
+            "cn": "工业级设备"
+          },
+          {
+            "en": "the Industrial Revolution",
+            "cn": "工业革命"
+          }
+        ],
+        "sentence": {
+          "en": "These sensors are built to withstand harsh industrial environments.",
+          "cn": "这些传感器是为承受恶劣的工业环境而设计的。"
+        },
+        "synonyms": [
+          {
+            "en": "manufacturing",
+            "cn": "制造业的"
+          },
+          {
+            "en": "industrialized",
+            "cn": "工业化的"
+          }
+        ],
+        "synonymNote": "manufacturing 作定语专指制造业，如 the manufacturing sector；industrialized 形容已经实现工业化的国家，如 industrialized nations。",
+        "antonyms": [
+          {
+            "en": "agricultural",
+            "cn": "农业的"
+          },
+          {
+            "en": "residential",
+            "cn": "住宅的；居住的"
+          },
+          {
+            "en": "domestic",
+            "cn": "家用的"
+          }
+        ],
+        "antonymNote": "按语境选择对照：经济结构上与 agricultural 相对；城市分区中与 residential 相对，如 industrial zone 与 residential area；用途上与 domestic 相对，如 industrial use 与 domestic use。"
+      },
+      {
+        "meaning": "劳资（关系）的",
+        "grammar": "adj. · before noun",
+        "definition": "与雇主和员工之间的关系、谈判或纠纷有关的。",
+        "phrases": [
+          {
+            "en": "industrial relations",
+            "cn": "劳资关系"
+          },
+          {
+            "en": "an industrial dispute",
+            "cn": "劳资纠纷"
+          },
+          {
+            "en": "take industrial action",
+            "cn": "（英）采取罢工等劳工行动"
+          }
+        ],
+        "sentence": {
+          "en": "Poor industrial relations led to months of disputes over pay.",
+          "cn": "劳资关系紧张导致了长达数月的薪资纠纷。"
+        },
+        "synonyms": [
+          {
+            "en": "labor",
+            "cn": "劳工的；劳动的"
+          }
+        ],
+        "synonymNote": "美式英语常说 labor relations、a labor dispute，与 industrial relations、an industrial dispute 意思相近。",
+        "antonyms": [],
+        "antonymNote": "这个义项没有自然的反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/industrial"
+      },
+      {
+        "label": "Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/industrial"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/industrial"
+      }
+    ]
+  },
+  {
+    "word": "substance",
+    "phoneticUs": "/ˈsʌb.stəns/",
+    "pos": "n.",
+    "summary": "物质；实质，要点；事实根据",
+    "note": "形容词 substantial（大量的；实质性的）就来自 substance，单词本里已有该词。substance abuse 指“药物滥用”，controlled substance 指“受管制药物”。",
+    "senses": [
+      {
+        "meaning": "物质",
+        "grammar": "n. [C]",
+        "definition": "具有特定性质的固体、液体或气体；也可指药物或毒品等受管制的物品。",
+        "phrases": [
+          {
+            "en": "hazardous substances",
+            "cn": "有害物质"
+          },
+          {
+            "en": "a chemical substance",
+            "cn": "化学物质"
+          },
+          {
+            "en": "a toxic substance",
+            "cn": "有毒物质"
+          },
+          {
+            "en": "a controlled substance",
+            "cn": "受管制药物"
+          }
+        ],
+        "sentence": {
+          "en": "Workers who handle hazardous substances must wear protective gear.",
+          "cn": "接触有害物质的工人必须穿戴防护装备。"
+        },
+        "synonyms": [
+          {
+            "en": "material",
+            "cn": "材料"
+          },
+          {
+            "en": "matter",
+            "cn": "物质（总称）"
+          },
+          {
+            "en": "chemical",
+            "cn": "化学品"
+          }
+        ],
+        "synonymNote": "material 常指用于制作东西的原料；matter 是物理学上的“物质”总称，不可数；chemical 专指化学品；substance 强调具有特定性质的某种物质。",
+        "antonyms": [],
+        "antonymNote": "表示物质的名词没有自然的反义词。"
+      },
+      {
+        "meaning": "实质；要点；事实根据",
+        "grammar": "n. [U]",
+        "definition": "某事物最重要、最核心的部分；也指言论或说法的真实性、依据和价值。",
+        "phrases": [
+          {
+            "en": "the substance of the argument",
+            "cn": "论点的实质"
+          },
+          {
+            "en": "lack substance",
+            "cn": "缺乏实质内容"
+          },
+          {
+            "en": "style over substance",
+            "cn": "重形式轻内容"
+          },
+          {
+            "en": "there is no substance to something",
+            "cn": "某事毫无根据"
+          },
+          {
+            "en": "in substance",
+            "cn": "实质上；基本上"
+          }
+        ],
+        "sentence": {
+          "en": "The proposal looks polished, but it lacks substance.",
+          "cn": "这份提案看起来很精致，但缺乏实质内容。"
+        },
+        "synonyms": [
+          {
+            "en": "essence",
+            "cn": "本质"
+          },
+          {
+            "en": "gist",
+            "cn": "要点；大意"
+          },
+          {
+            "en": "content",
+            "cn": "内容"
+          }
+        ],
+        "synonymNote": "essence 偏抽象，指本质；gist 指大意，常用于 get the gist；substance 常与 style、form 对比，强调真正有价值的内容。",
+        "antonyms": [
+          {
+            "en": "style",
+            "cn": "风格；形式"
+          },
+          {
+            "en": "form",
+            "cn": "形式"
+          }
+        ],
+        "antonymNote": "这里是“内容 vs 形式”的对照，常见于 style over substance 和 form and substance 等说法。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/substance"
+      },
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/american_english/substance"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/substance"
+      }
+    ]
+  },
+  {
+    "word": "strain",
+    "phoneticUs": "/streɪn/",
+    "pos": "n. / v.",
+    "summary": "压力，负担；拉伤，劳损；使承受压力；（病毒等的）毒株，品种",
+    "note": "核心意象是“被拉得太紧”：对人是压力，对肌肉是拉伤，对系统或预算是不堪重负。常见组合 repetitive strain injury（RSI，重复性劳损），指长期重复同一动作造成的手腕、手臂等损伤。strain 作动词还可表示“过滤”，如 strain the pasta（把意面沥干）。",
+    "senses": [
+      {
+        "meaning": "压力；负担；重压",
+        "grammar": "n. [C/U]",
+        "definition": "给人、关系、系统或资源带来的过大压力或负担，使其难以承受。",
+        "phrases": [
+          {
+            "en": "put a strain on something",
+            "cn": "给某物带来压力"
+          },
+          {
+            "en": "under strain",
+            "cn": "承受压力；处于紧张状态"
+          },
+          {
+            "en": "financial strain",
+            "cn": "经济压力"
+          },
+          {
+            "en": "the strain of the job",
+            "cn": "工作带来的压力"
+          }
+        ],
+        "sentence": {
+          "en": "The traffic spike put a heavy strain on the database.",
+          "cn": "流量激增给数据库带来了很大的压力。"
+        },
+        "synonyms": [
+          {
+            "en": "pressure",
+            "cn": "压力"
+          },
+          {
+            "en": "stress",
+            "cn": "压力；紧张"
+          },
+          {
+            "en": "burden",
+            "cn": "负担"
+          }
+        ],
+        "synonymNote": "pressure 和 stress 常描述人的心理压力；strain 更强调“被拉到极限”，也常用于系统、资源和关系；burden 侧重需要承担的责任或重担。",
+        "antonyms": [
+          {
+            "en": "relief",
+            "cn": "缓解；减轻"
+          },
+          {
+            "en": "ease",
+            "cn": "轻松；舒适"
+          }
+        ],
+        "antonymNote": "这里是语境对照：relief 指压力得到缓解，ease 指没有压力的轻松状态。"
+      },
+      {
+        "meaning": "拉伤；劳损",
+        "grammar": "n. [C/U]",
+        "definition": "肌肉、眼睛或身体其他部位因用力过度或长时间使用而受到的损伤或疲劳。",
+        "phrases": [
+          {
+            "en": "eye strain",
+            "cn": "眼疲劳"
+          },
+          {
+            "en": "a muscle strain",
+            "cn": "肌肉拉伤"
+          },
+          {
+            "en": "back strain",
+            "cn": "背部拉伤"
+          },
+          {
+            "en": "repetitive strain injury (RSI)",
+            "cn": "重复性劳损"
+          }
+        ],
+        "sentence": {
+          "en": "Looking at screens all day can cause eye strain.",
+          "cn": "整天看屏幕可能会导致眼疲劳。"
+        },
+        "synonyms": [
+          {
+            "en": "sprain",
+            "cn": "扭伤"
+          },
+          {
+            "en": "fatigue",
+            "cn": "疲劳"
+          }
+        ],
+        "synonymNote": "sprain 指韧带扭伤，如 a sprained ankle，与 strain（肌肉拉伤）在医学上不同；fatigue 只是疲劳，不一定有损伤。",
+        "antonyms": [],
+        "antonymNote": "表示损伤的名词没有自然的反义词。"
+      },
+      {
+        "meaning": "使承受过大压力；拉伤；竭力",
+        "grammar": "v. [T/I]",
+        "definition": "使身体部位、资源或关系承受超出正常限度的压力；也可表示尽最大努力去做某事。",
+        "phrases": [
+          {
+            "en": "strain a muscle",
+            "cn": "拉伤肌肉"
+          },
+          {
+            "en": "strain your eyes",
+            "cn": "使眼睛疲劳"
+          },
+          {
+            "en": "strain the budget",
+            "cn": "使预算吃紧"
+          },
+          {
+            "en": "strain to hear",
+            "cn": "竭力去听"
+          }
+        ],
+        "sentence": {
+          "en": "Hiring three more contractors would strain our budget.",
+          "cn": "再雇三个外包人员会让我们的预算吃紧。"
+        },
+        "synonyms": [
+          {
+            "en": "overload",
+            "cn": "使超负荷"
+          },
+          {
+            "en": "stretch",
+            "cn": "使紧张；使吃紧"
+          }
+        ],
+        "synonymNote": "overload 强调超出容量；stretch 常说 stretch the budget，指资源被用到极限，语气比 strain 轻。",
+        "antonyms": [
+          {
+            "en": "relax",
+            "cn": "放松"
+          },
+          {
+            "en": "ease",
+            "cn": "缓解"
+          }
+        ],
+        "antonymNote": "relax 与“拉伤、绷紧”相对，如 relax your muscles；ease 与“施加压力”相对，如 ease the pressure。"
+      },
+      {
+        "meaning": "（病毒、细菌的）毒株；（动植物的）品种",
+        "grammar": "n. [C]",
+        "definition": "同一物种中具有特定遗传特征的类型，常用于病毒、细菌或培育的植物品种。",
+        "phrases": [
+          {
+            "en": "a new strain of the virus",
+            "cn": "病毒的新毒株"
+          },
+          {
+            "en": "a drug-resistant strain",
+            "cn": "耐药菌株"
+          },
+          {
+            "en": "a strain of wheat",
+            "cn": "一个小麦品种"
+          }
+        ],
+        "sentence": {
+          "en": "Scientists are tracking a new strain of the flu virus.",
+          "cn": "科学家正在追踪一种新的流感病毒毒株。"
+        },
+        "synonyms": [
+          {
+            "en": "variant",
+            "cn": "变异株；变体"
+          },
+          {
+            "en": "type",
+            "cn": "类型"
+          }
+        ],
+        "synonymNote": "新闻中 variant 和 strain 常混用；严格来说 variant 指出现变异的版本，strain 指具有稳定不同特征的类型。",
+        "antonyms": [],
+        "antonymNote": "表示类别的名词没有自然的反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/strain"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/strain"
+      }
+    ]
+  },
+  {
+    "word": "repetitive",
+    "phoneticUs": "/rɪˈpet̬.ə.t̬ɪv/",
+    "pos": "adj.",
+    "summary": "重复的，反复的（常含单调乏味）",
+    "note": "repetitive 和 repeated 都与“重复”有关：repeated 是中性的“多次发生的”，如 repeated requests；repetitive 常带“单调、没新意”的意味，如 repetitive tasks。常见组合 repetitive strain injury（RSI，重复性劳损）。",
+    "senses": [
+      {
+        "meaning": "重复的；反复的；单调的",
+        "grammar": "adj. · often disapproving",
+        "definition": "多次重复同样的动作、内容或模式，常让人觉得单调乏味或缺乏变化。",
+        "phrases": [
+          {
+            "en": "repetitive tasks",
+            "cn": "重复性任务"
+          },
+          {
+            "en": "repetitive work",
+            "cn": "重复性工作"
+          },
+          {
+            "en": "repetitive code",
+            "cn": "重复的代码"
+          },
+          {
+            "en": "repetitive strain injury (RSI)",
+            "cn": "重复性劳损"
+          }
+        ],
+        "sentence": {
+          "en": "We wrote a script to automate the repetitive parts of the release process.",
+          "cn": "我们写了一个脚本，把发布流程中重复性的部分自动化了。"
+        },
+        "synonyms": [
+          {
+            "en": "repeated",
+            "cn": "反复的；多次的"
+          },
+          {
+            "en": "monotonous",
+            "cn": "单调的"
+          },
+          {
+            "en": "tedious",
+            "cn": "冗长乏味的"
+          }
+        ],
+        "synonymNote": "repeated 只强调多次发生，不带感情色彩；monotonous 强调单调没有变化；tedious 强调又长又无聊。repetitive 介于二者之间，既指重复，也常暗示乏味。",
+        "antonyms": [
+          {
+            "en": "varied",
+            "cn": "多样的；有变化的"
+          },
+          {
+            "en": "diverse",
+            "cn": "多种多样的"
+          }
+        ],
+        "antonymNote": "varied 是最自然的对照，如 varied work（内容多样的工作）；diverse 更强调种类多，语境略有不同。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/repetitive"
+      },
+      {
+        "label": "Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/repetitive"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/repetitive"
+      }
+    ]
+  },
+  {
+    "word": "verbal",
+    "phoneticUs": "/ˈvɝː.bəl/",
+    "pos": "adj.",
+    "summary": "口头的；言语的，语言上的",
+    "note": "verbal 的核心是“用词语的”。与 written 对比时指“口头的”，如 a verbal agreement；与 nonverbal、physical 对比时指“言语上的”，如 verbal abuse（言语辱骂）。在语法中，verbal 还可表示“动词的”，如 a verbal noun。",
+    "senses": [
+      {
+        "meaning": "口头的",
+        "grammar": "adj. · usually before noun",
+        "definition": "用说话而不是书面形式表达的，例如口头约定、口头指示或口头批准。",
+        "phrases": [
+          {
+            "en": "a verbal agreement",
+            "cn": "口头协议"
+          },
+          {
+            "en": "verbal approval",
+            "cn": "口头批准"
+          },
+          {
+            "en": "verbal instructions",
+            "cn": "口头指示"
+          },
+          {
+            "en": "a verbal warning",
+            "cn": "口头警告"
+          }
+        ],
+        "sentence": {
+          "en": "We had verbal approval from the client, but we still need it in writing.",
+          "cn": "我们已经得到客户的口头批准，但仍然需要书面确认。"
+        },
+        "synonyms": [
+          {
+            "en": "oral",
+            "cn": "口头的"
+          },
+          {
+            "en": "spoken",
+            "cn": "说出的；口语的"
+          }
+        ],
+        "synonymNote": "oral 严格只指“说出来的”，在法律、考试等正式语境中更精确，如 an oral exam；verbal 本义是“用词语的”，日常用作“口头的”很普遍。",
+        "antonyms": [
+          {
+            "en": "written",
+            "cn": "书面的"
+          }
+        ],
+        "antonymNote": "written 是最直接的对照，如 verbal agreement 与 written agreement。"
+      },
+      {
+        "meaning": "言语的；语言上的",
+        "grammar": "adj.",
+        "definition": "与词语或语言表达有关的，与肢体动作、表情、图像等非语言方式相对。",
+        "phrases": [
+          {
+            "en": "verbal communication",
+            "cn": "言语交流"
+          },
+          {
+            "en": "verbal skills",
+            "cn": "语言表达能力"
+          },
+          {
+            "en": "verbal abuse",
+            "cn": "言语辱骂；言语暴力"
+          },
+          {
+            "en": "a verbal attack",
+            "cn": "言语攻击"
+          }
+        ],
+        "sentence": {
+          "en": "Strong verbal skills help engineers explain complex trade-offs clearly.",
+          "cn": "良好的语言表达能力能帮助工程师清楚地解释复杂的取舍。"
+        },
+        "synonyms": [
+          {
+            "en": "linguistic",
+            "cn": "语言的；语言学的"
+          }
+        ],
+        "synonymNote": "linguistic 偏学术，常指语言本身或语言学；描述交流方式和表达能力时用 verbal 更自然，如 verbal skills。",
+        "antonyms": [
+          {
+            "en": "nonverbal",
+            "cn": "非言语的"
+          },
+          {
+            "en": "physical",
+            "cn": "身体上的"
+          }
+        ],
+        "antonymNote": "nonverbal 是直接对照，如 nonverbal communication（肢体语言、表情等）；physical 只在 abuse、attack 等语境中与 verbal 对照。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/verbal"
+      },
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/verbal"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/verbal"
+      }
+    ]
+  },
+  {
+    "word": "racist",
+    "phoneticUs": "/ˈreɪ.sɪst/",
+    "pos": "adj. / n.",
+    "summary": "种族主义的，种族歧视的；种族主义者",
+    "note": "racist 带强烈负面评价，别和中性的 racial（种族的）混淆：racial diversity 是“种族多样性”，racist remarks 是“种族歧视言论”。名词 racism 指种族主义、种族歧视。同类后缀词还有 sexist（性别歧视的）、ageist（年龄歧视的）。",
+    "senses": [
+      {
+        "meaning": "种族主义的；种族歧视的",
+        "grammar": "adj. · disapproving",
+        "definition": "基于种族而对某些人抱有偏见、歧视或敌意的；也可形容体现这种偏见的言论、行为或制度。",
+        "phrases": [
+          {
+            "en": "racist remarks",
+            "cn": "种族歧视言论"
+          },
+          {
+            "en": "racist abuse",
+            "cn": "种族歧视性辱骂"
+          },
+          {
+            "en": "a racist joke",
+            "cn": "带种族歧视的笑话"
+          },
+          {
+            "en": "racist policies",
+            "cn": "种族歧视性政策"
+          }
+        ],
+        "sentence": {
+          "en": "The moderators removed the racist comments and suspended the account.",
+          "cn": "版主删除了那些种族歧视评论，并封禁了该账号。"
+        },
+        "synonyms": [
+          {
+            "en": "discriminatory",
+            "cn": "歧视性的"
+          },
+          {
+            "en": "prejudiced",
+            "cn": "有偏见的"
+          },
+          {
+            "en": "bigoted",
+            "cn": "偏执的；心胸狭隘的"
+          }
+        ],
+        "synonymNote": "discriminatory 和 prejudiced 可以针对任何群体，不一定与种族有关；racist 专指基于种族的偏见。bigoted 语气很重，强调固执、不容异见。",
+        "antonyms": [
+          {
+            "en": "anti-racist",
+            "cn": "反种族主义的"
+          },
+          {
+            "en": "inclusive",
+            "cn": "包容的"
+          }
+        ],
+        "antonymNote": "anti-racist 表示主动反对种族主义，是最直接的对照；inclusive 是更宽泛的“包容各类群体”，只在语境中形成对照。"
+      },
+      {
+        "meaning": "种族主义者",
+        "grammar": "n. [C]",
+        "definition": "认为某些种族天生优于其他种族，或因种族而歧视、敌视他人的人。",
+        "phrases": [
+          {
+            "en": "be called a racist",
+            "cn": "被称为种族主义者"
+          },
+          {
+            "en": "accuse someone of being a racist",
+            "cn": "指责某人是种族主义者"
+          }
+        ],
+        "sentence": {
+          "en": "He denied being a racist, but his posts told a different story.",
+          "cn": "他否认自己是种族主义者，但他发的帖子却表明并非如此。"
+        },
+        "synonyms": [
+          {
+            "en": "bigot",
+            "cn": "偏执的人；持严重偏见的人"
+          }
+        ],
+        "synonymNote": "bigot 的偏见对象可以是种族、宗教、性别等任何群体，范围比 racist 更广。",
+        "antonyms": [
+          {
+            "en": "anti-racist",
+            "cn": "反种族主义者"
+          }
+        ],
+        "antonymNote": "anti-racist 也可作名词，指积极反对种族主义的人。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/racist"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/racist"
+      },
+      {
+        "label": "Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/racist"
+      }
+    ]
+  },
+  {
     "word": "workstation",
     "phoneticUs": "/ˈwɝːkˌsteɪ.ʃən/",
     "pos": "n.",
