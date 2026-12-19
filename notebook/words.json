@@ -1,5 +1,1001 @@
 [
   {
+    "word": "workstation",
+    "phoneticUs": "/ˈwɝːkˌsteɪ.ʃən/",
+    "pos": "n.",
+    "summary": "工位（含桌椅和电脑设备）；（高性能）工作站电脑",
+    "note": "日常说“我的工位”通常用 my desk；workstation 更正式，多见于行政通知、工位规划和人体工学建议。在技术语境中，workstation 常指性能较强的专业电脑。",
+    "senses": [
+      {
+        "meaning": "工位；工作台",
+        "grammar": "n. [C]",
+        "definition": "分配给一个人使用的工作区域，通常配有桌子、椅子、电脑等完成工作所需的设备。",
+        "phrases": [
+          {
+            "en": "set up a workstation",
+            "cn": "布置工位"
+          },
+          {
+            "en": "an ergonomic workstation",
+            "cn": "符合人体工学的工位"
+          },
+          {
+            "en": "a shared workstation",
+            "cn": "共享工位"
+          },
+          {
+            "en": "leave your workstation",
+            "cn": "离开工位"
+          }
+        ],
+        "sentence": {
+          "en": "Please lock your screen before you leave your workstation.",
+          "cn": "离开工位前请锁屏。"
+        },
+        "synonyms": [
+          {
+            "en": "desk",
+            "cn": "办公桌；工位"
+          },
+          {
+            "en": "cubicle",
+            "cn": "隔间工位"
+          }
+        ],
+        "synonymNote": "desk 是最日常的说法，如 I'll be at my desk；cubicle 特指带挡板的隔间；workstation 强调整套工作设备，语气更正式。",
+        "antonyms": [],
+        "antonymNote": "表示场所或设备的名词，没有自然的反义词。"
+      },
+      {
+        "meaning": "工作站（高性能电脑）",
+        "grammar": "n. [C] · computing",
+        "definition": "性能较强的台式电脑，常用于图形设计、工程计算、开发或数据处理；也可指连入网络的终端电脑。",
+        "phrases": [
+          {
+            "en": "a high-end workstation",
+            "cn": "高端工作站"
+          },
+          {
+            "en": "a graphics workstation",
+            "cn": "图形工作站"
+          },
+          {
+            "en": "a Linux workstation",
+            "cn": "Linux 工作站"
+          }
+        ],
+        "sentence": {
+          "en": "We train smaller models on a local workstation before moving to the cluster.",
+          "cn": "我们先在本地工作站上训练较小的模型，然后再放到集群上运行。"
+        },
+        "synonyms": [
+          {
+            "en": "desktop computer",
+            "cn": "台式电脑"
+          }
+        ],
+        "synonymNote": "workstation 通常比普通 desktop computer 性能更强、面向专业用途，二者不完全等同。",
+        "antonyms": [
+          {
+            "en": "server",
+            "cn": "服务器"
+          }
+        ],
+        "antonymNote": "不是严格反义词。workstation 给个人直接使用，server 为多个用户或系统提供服务，二者在用途上形成对照。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/workstation"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/workstation"
+      },
+      {
+        "label": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/workstation"
+      }
+    ]
+  },
+  {
+    "word": "workspace",
+    "phoneticUs": "/ˈwɝːk.speɪs/",
+    "pos": "n.",
+    "summary": "工作空间，工作区域；（软件中的）工作区",
+    "note": "workspace 指用来工作的具体空间或区域；workplace /ˈwɝːk.pleɪs/ 指工作场所和职场环境，常说 in the workplace。两个词只差 space 和 place，可以记成：space 是“一块空间”，place 是“一个工作的地方”。",
+    "senses": [
+      {
+        "meaning": "工作空间；工作区域",
+        "grammar": "n. [C/U]",
+        "definition": "供人工作的空间或区域，可以是办公室中的一块区域，也可以是家里专门用来工作的地方。",
+        "phrases": [
+          {
+            "en": "a shared workspace",
+            "cn": "共享办公空间"
+          },
+          {
+            "en": "a dedicated workspace at home",
+            "cn": "家里专门的办公区"
+          },
+          {
+            "en": "a quiet workspace",
+            "cn": "安静的工作环境"
+          },
+          {
+            "en": "need more workspace",
+            "cn": "需要更多工作空间"
+          }
+        ],
+        "sentence": {
+          "en": "Working from home is easier when you have a dedicated workspace.",
+          "cn": "如果有一个专门的办公区，在家工作会更容易。"
+        },
+        "synonyms": [
+          {
+            "en": "workplace",
+            "cn": "工作场所；职场"
+          },
+          {
+            "en": "office space",
+            "cn": "办公空间"
+          },
+          {
+            "en": "work area",
+            "cn": "工作区域"
+          }
+        ],
+        "synonymNote": "workplace 不是具体的一块区域，而是工作场所和职场环境，常用 the workplace，如 safety in the workplace、workplace culture；office space 多指可租用的办公面积，如 rent office space；work area 是普通描述，较少作固定说法。",
+        "antonyms": [
+          {
+            "en": "living space",
+            "cn": "生活空间"
+          }
+        ],
+        "antonymNote": "不是严格反义词；在居家办公语境中，workspace 与 living space 形成“工作区 vs 生活区”的对照。"
+      },
+      {
+        "meaning": "（软件中的）工作区",
+        "grammar": "n. [C] · computing",
+        "definition": "软件里把项目、文件、设置或团队成员组织在一起的区域；在桌面系统中也可指虚拟桌面。",
+        "phrases": [
+          {
+            "en": "a Slack workspace",
+            "cn": "一个 Slack 工作区"
+          },
+          {
+            "en": "open a workspace in VS Code",
+            "cn": "在 VS Code 中打开工作区"
+          },
+          {
+            "en": "switch workspaces",
+            "cn": "切换工作区"
+          },
+          {
+            "en": "invite someone to the workspace",
+            "cn": "邀请某人加入工作区"
+          }
+        ],
+        "sentence": {
+          "en": "I created a separate workspace for the client project.",
+          "cn": "我为这个客户项目单独建了一个工作区。"
+        },
+        "synonyms": [
+          {
+            "en": "project",
+            "cn": "项目"
+          },
+          {
+            "en": "virtual desktop",
+            "cn": "虚拟桌面"
+          }
+        ],
+        "synonymNote": "两者都只在特定软件中接近 workspace：在 IDE 里，一个 workspace 可以包含多个 project；在操作系统里，workspace 有时就是 virtual desktop。",
+        "antonyms": [],
+        "antonymNote": "软件概念名词，没有自然的反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/workspace"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/workspace"
+      },
+      {
+        "label": "Merriam-Webster (workplace)",
+        "url": "https://www.merriam-webster.com/dictionary/workplace"
+      },
+      {
+        "label": "Dictionary.com (workplace)",
+        "url": "https://www.dictionary.com/browse/workplace"
+      }
+    ]
+  },
+  {
+    "word": "staff",
+    "phoneticUs": "/stæf/",
+    "pos": "n. / v.",
+    "summary": "全体员工，职员；为……配备人员",
+    "note": "staff 指整个员工群体，美式英语通常把 the staff 当单数，如 The staff is in a meeting；英式英语常用复数动词。说一个人用 a staff member 或 a member of staff，不说 a staff。staff 还有“棍，杖”“（美）五线谱”等义，这里先学员工义。",
+    "senses": [
+      {
+        "meaning": "全体员工；职员",
+        "grammar": "n. [C, usually singular] · US: singular verb",
+        "definition": "在某个组织、学校或机构里工作的所有人，作为一个整体看待。",
+        "phrases": [
+          {
+            "en": "staff members",
+            "cn": "员工；工作人员"
+          },
+          {
+            "en": "the support staff",
+            "cn": "支持人员；后勤人员"
+          },
+          {
+            "en": "join the staff",
+            "cn": "加入（某机构的）员工队伍"
+          },
+          {
+            "en": "a staff of 50",
+            "cn": "50 名员工"
+          },
+          {
+            "en": "on staff",
+            "cn": "（美）在编的；正式聘用的"
+          }
+        ],
+        "sentence": {
+          "en": "The engineering staff is spread across three time zones.",
+          "cn": "工程团队的员工分布在三个时区。"
+        },
+        "synonyms": [
+          {
+            "en": "employees",
+            "cn": "雇员"
+          },
+          {
+            "en": "personnel",
+            "cn": "人员（正式）"
+          },
+          {
+            "en": "team",
+            "cn": "团队"
+          }
+        ],
+        "synonymNote": "staff 是日常最常用的说法；personnel 更正式，多用于制度、通告和军队；employees 是可数名词，可以说 an employee；team 侧重一起协作的小组，不一定指全体员工。",
+        "antonyms": [
+          {
+            "en": "management",
+            "cn": "管理层"
+          },
+          {
+            "en": "customers",
+            "cn": "顾客"
+          }
+        ],
+        "antonymNote": "没有严格反义词。staff and management 是“员工与管理层”的对照；在门店等语境中，staff 与 customers 相对。"
+      },
+      {
+        "meaning": "为……配备人员；在……任职",
+        "grammar": "v. [T] · often passive",
+        "definition": "为某个部门、岗位或服务安排工作人员，使其能够运转。",
+        "phrases": [
+          {
+            "en": "be staffed by volunteers",
+            "cn": "由志愿者负责运作"
+          },
+          {
+            "en": "staff the help desk",
+            "cn": "安排人员值守服务台"
+          },
+          {
+            "en": "short-staffed",
+            "cn": "人手不足的"
+          },
+          {
+            "en": "understaffed",
+            "cn": "人员配备不足的"
+          }
+        ],
+        "sentence": {
+          "en": "The on-call rotation is fully staffed through the holidays.",
+          "cn": "假期期间的值班轮岗已经安排满人了。"
+        },
+        "synonyms": [
+          {
+            "en": "man",
+            "cn": "为……配备人员；值守"
+          },
+          {
+            "en": "crew",
+            "cn": "为……配备工作人员"
+          }
+        ],
+        "synonymNote": "man 作动词较常用于值守岗位或设备，如 man the phones，但带性别色彩，正式写作中常改用 staff；crew 多用于船、飞机或剧组。",
+        "antonyms": [
+          {
+            "en": "understaff",
+            "cn": "使人手不足"
+          }
+        ],
+        "antonymNote": "这是程度上的对照，常以形容词形式 understaffed 出现；fully staffed 与 understaffed / short-staffed 相对。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/staff_1"
+      },
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/staff"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/staff"
+      }
+    ]
+  },
+  {
+    "word": "workforce",
+    "phoneticUs": "/ˈwɝːk.fɔːrs/",
+    "pos": "n.",
+    "summary": "（公司的）全体员工；（国家或地区的）劳动力",
+    "note": "workforce 指“人”，不指地点。办公场地是 workplace（工作场所）、workspace（工作区）或 office space（办公空间）。workforce 后可接单数或复数动词。",
+    "senses": [
+      {
+        "meaning": "（某公司或组织的）全体员工",
+        "grammar": "n. [C, usually singular]",
+        "definition": "在某个公司、组织或行业中工作的全部人员，常用于谈规模、构成和增减。",
+        "phrases": [
+          {
+            "en": "cut the workforce",
+            "cn": "裁减员工"
+          },
+          {
+            "en": "a workforce of 2,000",
+            "cn": "两千名员工"
+          },
+          {
+            "en": "a remote workforce",
+            "cn": "远程办公的员工队伍"
+          },
+          {
+            "en": "a diverse workforce",
+            "cn": "多元化的员工队伍"
+          },
+          {
+            "en": "workforce planning",
+            "cn": "人力规划"
+          }
+        ],
+        "sentence": {
+          "en": "The company plans to cut its workforce by 10% next year.",
+          "cn": "公司计划明年裁员 10%。"
+        },
+        "synonyms": [
+          {
+            "en": "staff",
+            "cn": "全体员工"
+          },
+          {
+            "en": "headcount",
+            "cn": "人员编制；员工人数"
+          },
+          {
+            "en": "employees",
+            "cn": "雇员"
+          }
+        ],
+        "synonymNote": "workforce 侧重整体规模和构成，常用于裁员、扩招和人力规划；staff 是日常说法；headcount 强调人数本身，常见于 HR 和预算。",
+        "antonyms": [
+          {
+            "en": "management",
+            "cn": "管理层"
+          }
+        ],
+        "antonymNote": "没有严格反义词。management and the workforce 有时用来对照“管理层与一线员工”，但 workforce 也可以包含管理者。"
+      },
+      {
+        "meaning": "（国家或地区的）劳动力；劳动人口",
+        "grammar": "n. [C, usually singular]",
+        "definition": "某个国家或地区中可以工作或正在工作的所有人。",
+        "phrases": [
+          {
+            "en": "enter the workforce",
+            "cn": "进入职场；开始工作"
+          },
+          {
+            "en": "rejoin the workforce",
+            "cn": "重返职场"
+          },
+          {
+            "en": "a skilled workforce",
+            "cn": "技术熟练的劳动力"
+          },
+          {
+            "en": "the national workforce",
+            "cn": "全国劳动力"
+          }
+        ],
+        "sentence": {
+          "en": "More graduates are entering the workforce with coding skills.",
+          "cn": "越来越多毕业生在进入职场时已经具备编程技能。"
+        },
+        "synonyms": [
+          {
+            "en": "labor force",
+            "cn": "劳动力（经济学用语）"
+          },
+          {
+            "en": "working population",
+            "cn": "劳动人口"
+          }
+        ],
+        "synonymNote": "labor force 多用于经济统计，如 labor force participation rate（劳动参与率）；enter the workforce 是更日常的“参加工作”说法。",
+        "antonyms": [
+          {
+            "en": "retirees",
+            "cn": "退休人员"
+          }
+        ],
+        "antonymNote": "没有严格反义词；retirees 只是已退出劳动力群体的一类人，与 leave the workforce 相呼应。注意在经济统计中，正在找工作的失业者通常仍算作 labor force 的一部分。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/workforce"
+      },
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/workforce"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/workforce"
+      }
+    ]
+  },
+  {
+    "word": "personnel",
+    "phoneticUs": "/ˌpɝː.sənˈel/",
+    "pos": "n.",
+    "summary": "（全体）人员，员工；人事部门",
+    "note": "重音在最后一个音节 -nel，别和 personal /ˈpɝː.sən.əl/（个人的）混淆。表示“人员”时是复数概念，后接复数动词，一般不说 a personnel 或 personnels；说一个人用 a staff member、an employee。",
+    "senses": [
+      {
+        "meaning": "人员；全体员工",
+        "grammar": "n. [plural] · formal",
+        "definition": "某个组织、军队或部门中工作的所有人，常用于正式、军事、安全或技术语境。",
+        "phrases": [
+          {
+            "en": "military personnel",
+            "cn": "军事人员"
+          },
+          {
+            "en": "medical personnel",
+            "cn": "医护人员"
+          },
+          {
+            "en": "key personnel",
+            "cn": "关键人员；骨干"
+          },
+          {
+            "en": "authorized personnel only",
+            "cn": "非工作人员禁止入内"
+          }
+        ],
+        "sentence": {
+          "en": "Only authorized personnel can access the production database.",
+          "cn": "只有获得授权的人员才能访问生产数据库。"
+        },
+        "synonyms": [
+          {
+            "en": "staff",
+            "cn": "全体员工"
+          },
+          {
+            "en": "workforce",
+            "cn": "全体员工；劳动力"
+          },
+          {
+            "en": "employees",
+            "cn": "雇员"
+          }
+        ],
+        "synonymNote": "personnel 最正式，常见于制度、通告和军队语境；staff 是日常说法；workforce 侧重员工总规模，如 cut the workforce by 10%；employees 是可数名词，可以说 an employee。",
+        "antonyms": [
+          {
+            "en": "management",
+            "cn": "管理层"
+          },
+          {
+            "en": "outside contractors",
+            "cn": "外部承包人员"
+          }
+        ],
+        "antonymNote": "没有严格反义词。management 只在“普通员工 vs 管理层”的语境中对照，outside contractors 则与组织自己的人员相对。"
+      },
+      {
+        "meaning": "人事部门",
+        "grammar": "n. [U] · dated",
+        "definition": "负责招聘、培训、员工档案和薪酬等事务的部门，也说 the personnel department。",
+        "phrases": [
+          {
+            "en": "the personnel department",
+            "cn": "人事部"
+          },
+          {
+            "en": "a personnel manager",
+            "cn": "人事经理"
+          },
+          {
+            "en": "personnel records",
+            "cn": "人事档案"
+          }
+        ],
+        "sentence": {
+          "en": "Please send your updated contract to the personnel department.",
+          "cn": "请把更新后的合同发给人事部。"
+        },
+        "synonyms": [
+          {
+            "en": "human resources (HR)",
+            "cn": "人力资源部"
+          }
+        ],
+        "synonymNote": "现在公司里更常说 HR 或 human resources；personnel department 听起来较传统，但仍出现在政府、军队和部分机构中。",
+        "antonyms": [],
+        "antonymNote": "部门名称没有反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/personnel"
+      },
+      {
+        "label": "Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/personnel"
+      },
+      {
+        "label": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/personnel"
+      }
+    ]
+  },
+  {
+    "word": "redundant",
+    "phoneticUs": "/rɪˈdʌn.dənt/",
+    "pos": "adj.",
+    "summary": "多余的，冗余的；（系统）冗余备份的；（英）被裁员的",
+    "note": "同一个词在不同语境里褒贬不同：说代码、文字时是“多余、可删”；说服务器、电源等系统设计时是“有备份、更可靠”；在英式英语中 be made redundant 是“被裁员”，美式更常说 be laid off。名词是 redundancy。",
+    "senses": [
+      {
+        "meaning": "多余的；不必要的",
+        "grammar": "adj.",
+        "definition": "超出需要的，删掉也不会影响意思或功能，常用于代码、文字或步骤。",
+        "phrases": [
+          {
+            "en": "redundant code",
+            "cn": "冗余代码"
+          },
+          {
+            "en": "a redundant check",
+            "cn": "多余的检查"
+          },
+          {
+            "en": "make something redundant",
+            "cn": "使某物变得多余"
+          }
+        ],
+        "sentence": {
+          "en": "The null check is redundant because the value is validated earlier.",
+          "cn": "这个空值检查是多余的，因为前面已经校验过这个值。"
+        },
+        "synonyms": [
+          {
+            "en": "unnecessary",
+            "cn": "不必要的"
+          },
+          {
+            "en": "superfluous",
+            "cn": "多余的（较正式）"
+          }
+        ],
+        "synonymNote": "unnecessary 最通用；superfluous 较正式；redundant 常暗示内容与已有部分重复，所以可以删掉。",
+        "antonyms": [
+          {
+            "en": "necessary",
+            "cn": "必要的"
+          },
+          {
+            "en": "essential",
+            "cn": "必不可少的"
+          }
+        ],
+        "antonymNote": "necessary 是直接对照；essential 语气更强，表示缺了就不行。"
+      },
+      {
+        "meaning": "（系统）冗余备份的",
+        "grammar": "adj. · technical",
+        "definition": "作为备份的重复部件或系统，一个部分失效时另一个可以接替，避免整个系统停止工作。",
+        "phrases": [
+          {
+            "en": "redundant servers",
+            "cn": "冗余服务器"
+          },
+          {
+            "en": "a redundant power supply",
+            "cn": "冗余电源"
+          },
+          {
+            "en": "redundant copies of the data",
+            "cn": "数据的冗余副本"
+          }
+        ],
+        "sentence": {
+          "en": "We run redundant servers in two regions to avoid downtime.",
+          "cn": "我们在两个地区部署冗余服务器，以避免服务中断。"
+        },
+        "synonyms": [
+          {
+            "en": "backup",
+            "cn": "备用的；备份的"
+          },
+          {
+            "en": "duplicate",
+            "cn": "复制的；重复的"
+          }
+        ],
+        "synonymNote": "backup 作形容词只用在名词前，如 a backup server；redundant 是系统设计术语，强调多套同时存在，以提高可靠性。",
+        "antonyms": [
+          {
+            "en": "single point of failure",
+            "cn": "单点故障"
+          }
+        ],
+        "antonymNote": "这是概念对照，不是形容词反义词：没有冗余的部件就是 single point of failure，它一旦失效，整个系统就会停止工作。"
+      },
+      {
+        "meaning": "（英）被裁员的；失业的",
+        "grammar": "adj. · mainly UK",
+        "definition": "因为公司不再需要该岗位而失去工作，常用 be made redundant。",
+        "phrases": [
+          {
+            "en": "be made redundant",
+            "cn": "被裁员"
+          },
+          {
+            "en": "redundant workers",
+            "cn": "被裁的员工"
+          }
+        ],
+        "sentence": {
+          "en": "Fifty employees were made redundant when the factory closed.",
+          "cn": "工厂关闭后，五十名员工被裁员。"
+        },
+        "synonyms": [
+          {
+            "en": "laid off",
+            "cn": "被裁员的；被解雇的"
+          }
+        ],
+        "synonymNote": "美式英语通常说 be laid off；be fired 则多指因个人表现或过错被开除，和裁员不同。",
+        "antonyms": [
+          {
+            "en": "retained",
+            "cn": "被留用的"
+          }
+        ],
+        "antonymNote": "retained 在裁员语境中表示被留下；它是语境对照，不是 redundant 的通用反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/redundant"
+      },
+      {
+        "label": "Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/redundant"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/redundant"
+      }
+    ]
+  },
+  {
+    "word": "domestic",
+    "phoneticUs": "/dəˈmes.tɪk/",
+    "pos": "adj.",
+    "summary": "国内的，本国的；家庭的，家务的；（动物）驯养的",
+    "note": "先看语境：和 market、flight、demand 搭配多指“国内的”，和 chores、appliance 搭配多指“家庭的”，和 animal、cat 搭配则指“驯养的”。",
+    "senses": [
+      {
+        "meaning": "国内的；本国的",
+        "grammar": "adj. · usually before noun",
+        "definition": "与某个国家内部有关，或发生、生产于本国，与外国或国际相对。",
+        "phrases": [
+          {
+            "en": "the domestic market",
+            "cn": "国内市场"
+          },
+          {
+            "en": "domestic flights",
+            "cn": "国内航班"
+          },
+          {
+            "en": "domestic demand",
+            "cn": "国内需求"
+          },
+          {
+            "en": "domestic policy",
+            "cn": "国内政策；内政"
+          }
+        ],
+        "sentence": {
+          "en": "Domestic sales grew this quarter, while overseas revenue stayed flat.",
+          "cn": "本季度国内销售额有所增长，而海外收入持平。"
+        },
+        "synonyms": [
+          {
+            "en": "national",
+            "cn": "全国的；国家的"
+          },
+          {
+            "en": "internal",
+            "cn": "国内的；内部的"
+          },
+          {
+            "en": "home",
+            "cn": "本国的（如 home market）"
+          }
+        ],
+        "synonymNote": "home 作此义时只用在名词前，如 the home market；internal 多用于内政事务，如 internal affairs。national 强调全国范围或国家层面，不总能替换 domestic。",
+        "antonyms": [
+          {
+            "en": "foreign",
+            "cn": "外国的"
+          },
+          {
+            "en": "international",
+            "cn": "国际的"
+          },
+          {
+            "en": "overseas",
+            "cn": "海外的"
+          }
+        ],
+        "antonymNote": "foreign 与 domestic 直接相对；international 指跨越多个国家，overseas 指海外，侧重点略有不同。"
+      },
+      {
+        "meaning": "家庭的；家用的；家务的",
+        "grammar": "adj. · before noun",
+        "definition": "与家庭、住所或家庭生活有关，例如家务、家用电器或家庭关系。",
+        "phrases": [
+          {
+            "en": "domestic chores",
+            "cn": "家务活"
+          },
+          {
+            "en": "domestic appliances",
+            "cn": "家用电器"
+          },
+          {
+            "en": "domestic life",
+            "cn": "家庭生活"
+          },
+          {
+            "en": "domestic violence",
+            "cn": "家庭暴力"
+          }
+        ],
+        "sentence": {
+          "en": "After the baby was born, they split the domestic chores more evenly.",
+          "cn": "孩子出生后，他们把家务分配得更均衡了。"
+        },
+        "synonyms": [
+          {
+            "en": "household",
+            "cn": "家庭的；家用的"
+          },
+          {
+            "en": "home",
+            "cn": "家里的；家庭的"
+          }
+        ],
+        "synonymNote": "household 是名词作定语，如 household chores、household appliances，日常口语中比 domestic 更常见；domestic 稍正式。",
+        "antonyms": [
+          {
+            "en": "commercial",
+            "cn": "商用的"
+          },
+          {
+            "en": "industrial",
+            "cn": "工业用的"
+          }
+        ],
+        "antonymNote": "这一义项没有严格反义词；commercial、industrial 只在“家用 vs 商用 / 工业用”的设备语境中形成对照，如 domestic appliances 与 commercial equipment。"
+      },
+      {
+        "meaning": "（动物）驯养的；家养的",
+        "grammar": "adj. · before noun",
+        "definition": "指动物由人类饲养、驯化，而不是生活在野外。",
+        "phrases": [
+          {
+            "en": "domestic animals",
+            "cn": "家畜；家养动物"
+          },
+          {
+            "en": "the domestic cat",
+            "cn": "家猫"
+          }
+        ],
+        "sentence": {
+          "en": "The study compares the behavior of domestic cats and wild cats.",
+          "cn": "这项研究比较了家猫和野猫的行为。"
+        },
+        "synonyms": [
+          {
+            "en": "domesticated",
+            "cn": "被驯化的"
+          },
+          {
+            "en": "tame",
+            "cn": "驯服的；温顺的"
+          }
+        ],
+        "synonymNote": "domesticated 强调物种经过长期驯化；tame 描述个体动物不怕人、性情温顺，野生动物个体也可能是 tame 的。",
+        "antonyms": [
+          {
+            "en": "wild",
+            "cn": "野生的"
+          },
+          {
+            "en": "feral",
+            "cn": "（家养动物）重新野化的"
+          }
+        ],
+        "antonymNote": "wild 是直接对照；feral 特指原本家养、后来在野外生存的动物，如 feral cats。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/domestic"
+      },
+      {
+        "label": "Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/domestic"
+      },
+      {
+        "label": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/domestic"
+      }
+    ]
+  },
+  {
+    "word": "in-house",
+    "phoneticUs": "/ˈɪnˌhaʊs/",
+    "pos": "adj. / adv.",
+    "summary": "（组织）内部的，自有的；在内部（完成）",
+    "note": "作形容词放在名词前，常重读 in；作副词放在动词短语后，常重读 house。反义概念是 outsource（外包）或 third-party（第三方）。",
+    "senses": [
+      {
+        "meaning": "内部的；（公司）自有的",
+        "grammar": "adj. · before noun",
+        "definition": "由组织自己的员工或资源完成、提供或拥有，而不是来自外部公司。",
+        "phrases": [
+          {
+            "en": "an in-house team",
+            "cn": "内部团队"
+          },
+          {
+            "en": "in-house tools",
+            "cn": "自研工具；内部工具"
+          },
+          {
+            "en": "in-house training",
+            "cn": "内部培训"
+          },
+          {
+            "en": "an in-house lawyer",
+            "cn": "公司内部律师；法务"
+          }
+        ],
+        "sentence": {
+          "en": "We replaced the third-party dashboard with an in-house tool.",
+          "cn": "我们用自研工具替换了第三方仪表盘。"
+        },
+        "synonyms": [
+          {
+            "en": "internal",
+            "cn": "内部的"
+          },
+          {
+            "en": "homegrown",
+            "cn": "本土的；自己开发的"
+          }
+        ],
+        "synonymNote": "internal 范围更广，可指任何内部事务；in-house 强调由组织自己的人员完成或拥有。homegrown 较口语，强调自己培养或开发。",
+        "antonyms": [
+          {
+            "en": "outsourced",
+            "cn": "外包的"
+          },
+          {
+            "en": "third-party",
+            "cn": "第三方的"
+          },
+          {
+            "en": "external",
+            "cn": "外部的"
+          }
+        ],
+        "antonymNote": "outsourced 强调交给外部公司完成；third-party 常指外部厂商提供的产品或服务，如 third-party libraries。"
+      },
+      {
+        "meaning": "在内部；由内部（完成）",
+        "grammar": "adv.",
+        "phoneticUs": "/ˌɪnˈhaʊs/",
+        "definition": "在组织内部，由自己的员工完成，不交给外部公司。",
+        "phrases": [
+          {
+            "en": "build something in-house",
+            "cn": "在内部开发某物"
+          },
+          {
+            "en": "be developed in-house",
+            "cn": "由内部开发"
+          },
+          {
+            "en": "keep the work in-house",
+            "cn": "把工作留在内部完成"
+          }
+        ],
+        "sentence": {
+          "en": "The payment module was built in-house rather than outsourced.",
+          "cn": "支付模块是内部开发的，而不是外包出去的。"
+        },
+        "synonyms": [
+          {
+            "en": "internally",
+            "cn": "在内部"
+          }
+        ],
+        "synonymNote": "internally 也可表示“在内部”，但还可指“体内”“心里”等；描述由公司自己做时，in-house 更具体。",
+        "antonyms": [
+          {
+            "en": "externally",
+            "cn": "在外部"
+          }
+        ],
+        "antonymNote": "副词没有很常用的直接反义词；实际表达中常改用动词 outsource，如 outsource the work，或说 use an outside vendor。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/in-house"
+      },
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/in-house"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/in-house"
+      }
+    ]
+  },
+  {
     "word": "straw",
     "phoneticUs": "/strɑː/",
     "pos": "n.",
