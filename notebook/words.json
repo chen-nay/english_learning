@@ -1,5 +1,539 @@
 [
   {
+    "word": "elevate",
+    "phoneticUs": "/ˈel.ə.veɪt/",
+    "pos": "v.",
+    "summary": "提升；提高；抬高",
+    "note": "较正式的用词，可以指实际抬高，也可以指提升质量、地位或重要性。elevated 也可表示升高的状态。",
+    "senses": [
+      {
+        "meaning": "提升；提高",
+        "grammar": "v. [T]",
+        "definition": "使质量、地位或重要性达到更高水平。",
+        "phrases": [
+          {
+            "en": "elevate the quality",
+            "cn": "提升质量"
+          },
+          {
+            "en": "elevate someone to a position",
+            "cn": "把某人提升到某个职位"
+          },
+          {
+            "en": "elevate the discussion",
+            "cn": "提升讨论的层次"
+          }
+        ],
+        "sentence": {
+          "en": "Clear documentation can elevate the quality of a project.",
+          "cn": "清晰的文档可以提升项目质量。"
+        },
+        "synonyms": [
+          {
+            "en": "improve",
+            "cn": "改善；提高"
+          },
+          {
+            "en": "raise",
+            "cn": "提高"
+          }
+        ],
+        "antonyms": [
+          {
+            "en": "lower",
+            "cn": "降低"
+          },
+          {
+            "en": "diminish",
+            "cn": "削弱；降低"
+          }
+        ],
+        "synonymNote": "improve 主要指改善；raise 适用范围更广，具体宾语搭配不完全相同。",
+        "antonymNote": "lower 侧重降低水平；diminish 侧重减弱重要性、程度等。"
+      },
+      {
+        "meaning": "抬高；举起",
+        "grammar": "v. [T]",
+        "definition": "把物体从较低位置移到较高位置。",
+        "phrases": [
+          {
+            "en": "elevate a platform",
+            "cn": "升高平台"
+          },
+          {
+            "en": "elevate the screen",
+            "cn": "抬高屏幕"
+          }
+        ],
+        "sentence": {
+          "en": "The adjustable stand allows you to elevate the screen.",
+          "cn": "这个可调节支架可以让你抬高屏幕。"
+        },
+        "synonyms": [
+          {
+            "en": "raise",
+            "cn": "抬高"
+          },
+          {
+            "en": "lift",
+            "cn": "举起"
+          }
+        ],
+        "antonyms": [
+          {
+            "en": "lower",
+            "cn": "放低"
+          }
+        ],
+        "synonymNote": "",
+        "antonymNote": ""
+      }
+    ],
+    "sources": [
+      {
+        "label": "Cambridge",
+        "url": "https://dictionary.cambridge.org/dictionary/english/elevate"
+      }
+    ]
+  },
+  {
+    "word": "competitive",
+    "phoneticUs": "/kəmˈpet̬.ə.t̬ɪv/",
+    "pos": "adj.",
+    "summary": "竞争激烈的；有竞争力的；好胜的",
+    "note": "拼写是 compet-i-tive，中间是 i 不是 e，别写成 competetive。动词 compete /kəmˈpiːt/ 变成 competitive 后，元音和重音都变了。相关词：competition /ˌkɑːm.pəˈtɪʃ.ən/（竞争；比赛）、competitor（竞争对手）。",
+    "senses": [
+      {
+        "meaning": "竞争激烈的；竞争性的",
+        "grammar": "adj.",
+        "definition": "涉及竞争、需要与他人争夺的，常形容市场、行业或选拔过程。",
+        "phrases": [
+          {
+            "en": "a highly competitive market",
+            "cn": "竞争非常激烈的市场"
+          },
+          {
+            "en": "a competitive industry",
+            "cn": "竞争激烈的行业"
+          },
+          {
+            "en": "competitive sports",
+            "cn": "竞技体育"
+          },
+          {
+            "en": "a competitive hiring process",
+            "cn": "竞争激烈的招聘流程"
+          }
+        ],
+        "sentence": {
+          "en": "The job market for junior developers is highly competitive right now.",
+          "cn": "目前初级开发者的就业市场竞争非常激烈。"
+        },
+        "synonyms": [
+          {
+            "en": "fierce",
+            "cn": "激烈的"
+          },
+          {
+            "en": "cutthroat",
+            "cn": "残酷竞争的；你死我活的"
+          }
+        ],
+        "synonymNote": "fierce competition 是常见搭配；cutthroat 语气很重，强调不择手段的残酷竞争；competitive 是中性描述。",
+        "antonyms": [
+          {
+            "en": "noncompetitive",
+            "cn": "非竞争性的"
+          },
+          {
+            "en": "cooperative",
+            "cn": "合作的"
+          }
+        ],
+        "antonymNote": "noncompetitive 是直接的否定形式；cooperative 是“竞争 vs 合作”的概念对照。"
+      },
+      {
+        "meaning": "有竞争力的（价格、薪酬、产品等）",
+        "grammar": "adj.",
+        "definition": "和同类相比同样好或更好，因而能吸引顾客或人才。",
+        "phrases": [
+          {
+            "en": "a competitive salary",
+            "cn": "有竞争力的薪水"
+          },
+          {
+            "en": "competitive prices",
+            "cn": "有竞争力的价格"
+          },
+          {
+            "en": "a competitive advantage",
+            "cn": "竞争优势"
+          },
+          {
+            "en": "stay competitive",
+            "cn": "保持竞争力"
+          }
+        ],
+        "sentence": {
+          "en": "We offer competitive compensation and flexible remote work.",
+          "cn": "我们提供有竞争力的薪酬和灵活的远程办公安排。"
+        },
+        "synonyms": [
+          {
+            "en": "attractive",
+            "cn": "有吸引力的"
+          },
+          {
+            "en": "affordable",
+            "cn": "价格实惠的"
+          }
+        ],
+        "synonymNote": "attractive 可用于薪酬或条件；affordable 只指价格便宜、负担得起；competitive 强调与市场同类相比不吃亏。",
+        "antonyms": [
+          {
+            "en": "uncompetitive",
+            "cn": "缺乏竞争力的"
+          }
+        ],
+        "antonymNote": "uncompetitive 是直接反义词，如 uncompetitive prices（缺乏竞争力的价格）。"
+      },
+      {
+        "meaning": "好胜的；争强好胜的",
+        "grammar": "adj.",
+        "definition": "形容人非常想赢、喜欢与人比较或竞争。",
+        "phrases": [
+          {
+            "en": "a competitive person",
+            "cn": "好胜的人"
+          },
+          {
+            "en": "be very competitive",
+            "cn": "非常好胜"
+          },
+          {
+            "en": "a competitive streak",
+            "cn": "好胜的一面"
+          }
+        ],
+        "sentence": {
+          "en": "She's so competitive that even code reviews feel like a race.",
+          "cn": "她好胜心太强了，连代码评审都像在比赛。"
+        },
+        "synonyms": [
+          {
+            "en": "ambitious",
+            "cn": "有雄心的"
+          },
+          {
+            "en": "driven",
+            "cn": "有干劲的；进取心强的"
+          }
+        ],
+        "synonymNote": "ambitious 和 driven 强调想取得成就；competitive 强调想赢过别人，有时带贬义。",
+        "antonyms": [
+          {
+            "en": "easygoing",
+            "cn": "随和的"
+          },
+          {
+            "en": "laid-back",
+            "cn": "悠闲的；不争的"
+          }
+        ],
+        "antonymNote": "这里是性格上的对照，easygoing 和 laid-back 都表示不爱争、比较随和。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/competitive"
+      },
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/us/definition/english/competitive"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/competitive"
+      }
+    ]
+  },
+  {
+    "word": "cutting-edge",
+    "phoneticUs": "/ˌkʌt̬.ɪŋˈedʒ/",
+    "pos": "adj. / n.",
+    "summary": "最前沿的，最先进的；（the cutting edge）最前沿",
+    "note": "作形容词放在名词前时加连字符：cutting-edge technology；作名词时不加连字符，常说 at / on the cutting edge of something。字面意思是“刀刃”，比喻领先的最前端。",
+    "senses": [
+      {
+        "meaning": "最前沿的；最先进的",
+        "grammar": "adj. · usually before noun",
+        "definition": "处于某个领域最新、最先进水平的，常用于技术、研究或设计。",
+        "phrases": [
+          {
+            "en": "cutting-edge technology",
+            "cn": "尖端技术"
+          },
+          {
+            "en": "cutting-edge research",
+            "cn": "前沿研究"
+          },
+          {
+            "en": "a cutting-edge design",
+            "cn": "前卫的设计"
+          }
+        ],
+        "sentence": {
+          "en": "The lab uses cutting-edge hardware to train large models.",
+          "cn": "这个实验室使用尖端硬件来训练大模型。"
+        },
+        "synonyms": [
+          {
+            "en": "state-of-the-art",
+            "cn": "最先进的"
+          },
+          {
+            "en": "leading-edge",
+            "cn": "领先的"
+          },
+          {
+            "en": "advanced",
+            "cn": "先进的"
+          }
+        ],
+        "synonymNote": "state-of-the-art 强调达到当前最高水平，常用于设备和设施；leading-edge 与 cutting-edge 意思很接近；advanced 只是“先进的”，不一定是最新。",
+        "antonyms": [
+          {
+            "en": "outdated",
+            "cn": "过时的"
+          },
+          {
+            "en": "obsolete",
+            "cn": "被淘汰的"
+          }
+        ],
+        "antonymNote": "outdated 指已经不新；obsolete 语气更重，指已被淘汰、不再使用。"
+      },
+      {
+        "meaning": "（the cutting edge）最前沿；领先地位",
+        "grammar": "n. [singular] · the cutting edge",
+        "definition": "某个领域中最新、最先进的发展阶段或位置。",
+        "phrases": [
+          {
+            "en": "at the cutting edge of something",
+            "cn": "处于某领域的最前沿"
+          },
+          {
+            "en": "on the cutting edge",
+            "cn": "走在最前沿"
+          },
+          {
+            "en": "stay on the cutting edge",
+            "cn": "保持领先"
+          }
+        ],
+        "sentence": {
+          "en": "The team works at the cutting edge of speech recognition.",
+          "cn": "这个团队在语音识别领域处于最前沿。"
+        },
+        "synonyms": [
+          {
+            "en": "the forefront",
+            "cn": "最前沿；最前列"
+          },
+          {
+            "en": "the vanguard",
+            "cn": "先锋；先驱"
+          }
+        ],
+        "synonymNote": "at the forefront of 与 at the cutting edge of 用法相近；the vanguard 较正式，常指引领潮流的人或团体。",
+        "antonyms": [
+          {
+            "en": "behind the times",
+            "cn": "落伍；跟不上时代"
+          }
+        ],
+        "antonymNote": "behind the times 是短语，不是严格反义词，表示落后于时代。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/cutting-edge"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/cutting-edge"
+      },
+      {
+        "label": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/cutting_edge"
+      }
+    ]
+  },
+  {
+    "word": "hierarchy",
+    "phoneticUs": "/ˈhaɪ.ə.rɑːr.ki/",
+    "pos": "n.",
+    "summary": "等级制度，层级；层次结构；领导层",
+    "note": "重音在第一个音节 hi-，也常读成三个音节 /ˈhaɪ.rɑːr.ki/。形容词是 hierarchical /ˌhaɪ.əˈrɑːr.kɪ.kəl/（等级的；分层的），重音移到 -rar-。",
+    "senses": [
+      {
+        "meaning": "等级制度；（组织的）层级",
+        "grammar": "n. [C/U]",
+        "definition": "组织或社会中按权力、地位或职位高低排列的等级体系。",
+        "phrases": [
+          {
+            "en": "the corporate hierarchy",
+            "cn": "公司的层级结构"
+          },
+          {
+            "en": "move up the hierarchy",
+            "cn": "在等级中晋升"
+          },
+          {
+            "en": "at the top of the hierarchy",
+            "cn": "处于等级顶端"
+          },
+          {
+            "en": "a rigid hierarchy",
+            "cn": "森严的等级制度"
+          }
+        ],
+        "sentence": {
+          "en": "The startup has very little hierarchy, so anyone can propose a change.",
+          "cn": "这家初创公司几乎没有层级之分，所以任何人都可以提出改动建议。"
+        },
+        "synonyms": [
+          {
+            "en": "chain of command",
+            "cn": "指挥链；上下级关系"
+          },
+          {
+            "en": "ranking",
+            "cn": "排名；等级"
+          },
+          {
+            "en": "pecking order",
+            "cn": "（非正式）尊卑次序"
+          }
+        ],
+        "synonymNote": "chain of command 强调上下级之间的汇报与指挥关系；pecking order 较口语，常带调侃意味；hierarchy 是中性的正式说法。",
+        "antonyms": [
+          {
+            "en": "flat structure",
+            "cn": "扁平化结构"
+          },
+          {
+            "en": "equality",
+            "cn": "平等"
+          }
+        ],
+        "antonymNote": "这里是语境对照：flat structure 指层级很少的组织形式，equality 指地位平等，都不是严格反义词。"
+      },
+      {
+        "meaning": "层次结构；分级体系",
+        "grammar": "n. [C]",
+        "definition": "把事物按上下级或重要程度分层排列的结构，常见于技术、分类和概念体系。",
+        "phrases": [
+          {
+            "en": "a class hierarchy",
+            "cn": "类层次结构"
+          },
+          {
+            "en": "a folder hierarchy",
+            "cn": "文件夹层级"
+          },
+          {
+            "en": "a visual hierarchy",
+            "cn": "视觉层次"
+          },
+          {
+            "en": "the hierarchy of needs",
+            "cn": "（马斯洛）需求层次"
+          }
+        ],
+        "sentence": {
+          "en": "A deep class hierarchy can make the code hard to follow.",
+          "cn": "层次过深的类继承结构会让代码难以理解。"
+        },
+        "synonyms": [
+          {
+            "en": "tree structure",
+            "cn": "树形结构"
+          },
+          {
+            "en": "nesting",
+            "cn": "嵌套"
+          }
+        ],
+        "synonymNote": "tree structure 是技术上描述层级的说法；nesting 侧重一层套一层的嵌套关系，不一定强调上下级。",
+        "antonyms": [
+          {
+            "en": "flat list",
+            "cn": "扁平列表"
+          }
+        ],
+        "antonymNote": "flat list 指没有层级的平铺结构，与 hierarchy 形成结构上的对照。"
+      },
+      {
+        "meaning": "领导层；统治集团",
+        "grammar": "n. [C, + sing./pl. verb]",
+        "definition": "掌握权力的一群高层人物，常用于教会、政党或大型组织。",
+        "phrases": [
+          {
+            "en": "the party hierarchy",
+            "cn": "党内高层"
+          },
+          {
+            "en": "the church hierarchy",
+            "cn": "教会领导层"
+          },
+          {
+            "en": "the company hierarchy",
+            "cn": "公司高层"
+          }
+        ],
+        "sentence": {
+          "en": "The plan was approved by the company hierarchy without much debate.",
+          "cn": "这个计划没经过多少讨论就获得了公司高层的批准。"
+        },
+        "synonyms": [
+          {
+            "en": "leadership",
+            "cn": "领导层"
+          },
+          {
+            "en": "the establishment",
+            "cn": "当权派；权力集团"
+          }
+        ],
+        "synonymNote": "leadership 是中性的“领导层”；the establishment 指社会上的既得权力集团，常带批评意味。",
+        "antonyms": [
+          {
+            "en": "rank and file",
+            "cn": "普通成员"
+          }
+        ],
+        "antonymNote": "rank and file 指组织中的普通成员，与高层形成对照。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/hierarchy"
+      },
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/hierarchy"
+      },
+      {
+        "label": "Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/hierarchy"
+      }
+    ]
+  },
+  {
     "word": "compensation",
     "phoneticUs": "/ˌkɑːm.pənˈseɪ.ʃən/",
     "pos": "n.",
@@ -3437,103 +3971,6 @@
       {
         "label": "Cambridge",
         "url": "https://dictionary.cambridge.org/dictionary/english/underlying"
-      }
-    ]
-  },
-  {
-    "word": "elevate",
-    "phoneticUs": "/ˈel.ə.veɪt/",
-    "pos": "v.",
-    "summary": "提升；提高；抬高",
-    "note": "较正式的用词，可以指实际抬高，也可以指提升质量、地位或重要性。elevated 也可表示升高的状态。",
-    "senses": [
-      {
-        "meaning": "提升；提高",
-        "grammar": "v. [T]",
-        "definition": "使质量、地位或重要性达到更高水平。",
-        "phrases": [
-          {
-            "en": "elevate the quality",
-            "cn": "提升质量"
-          },
-          {
-            "en": "elevate someone to a position",
-            "cn": "把某人提升到某个职位"
-          },
-          {
-            "en": "elevate the discussion",
-            "cn": "提升讨论的层次"
-          }
-        ],
-        "sentence": {
-          "en": "Clear documentation can elevate the quality of a project.",
-          "cn": "清晰的文档可以提升项目质量。"
-        },
-        "synonyms": [
-          {
-            "en": "improve",
-            "cn": "改善；提高"
-          },
-          {
-            "en": "raise",
-            "cn": "提高"
-          }
-        ],
-        "antonyms": [
-          {
-            "en": "lower",
-            "cn": "降低"
-          },
-          {
-            "en": "diminish",
-            "cn": "削弱；降低"
-          }
-        ],
-        "synonymNote": "improve 主要指改善；raise 适用范围更广，具体宾语搭配不完全相同。",
-        "antonymNote": "lower 侧重降低水平；diminish 侧重减弱重要性、程度等。"
-      },
-      {
-        "meaning": "抬高；举起",
-        "grammar": "v. [T]",
-        "definition": "把物体从较低位置移到较高位置。",
-        "phrases": [
-          {
-            "en": "elevate a platform",
-            "cn": "升高平台"
-          },
-          {
-            "en": "elevate the screen",
-            "cn": "抬高屏幕"
-          }
-        ],
-        "sentence": {
-          "en": "The adjustable stand allows you to elevate the screen.",
-          "cn": "这个可调节支架可以让你抬高屏幕。"
-        },
-        "synonyms": [
-          {
-            "en": "raise",
-            "cn": "抬高"
-          },
-          {
-            "en": "lift",
-            "cn": "举起"
-          }
-        ],
-        "antonyms": [
-          {
-            "en": "lower",
-            "cn": "放低"
-          }
-        ],
-        "synonymNote": "",
-        "antonymNote": ""
-      }
-    ],
-    "sources": [
-      {
-        "label": "Cambridge",
-        "url": "https://dictionary.cambridge.org/dictionary/english/elevate"
       }
     ]
   },
