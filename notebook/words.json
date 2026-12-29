@@ -1,5 +1,1189 @@
 [
   {
+    "word": "premise",
+    "phoneticUs": "/ˈprem.ɪs/",
+    "pos": "n.",
+    "summary": "前提，假设；（premises）房屋及其场地，营业场所",
+    "note": "单数 premise 是“前提”；复数 premises 除了指“多个前提”，还常指“房屋及其所在场地”，这个义项总用复数。技术语境中 on-premises（常简写 on-prem）指“本地部署”，与 cloud（云端）相对；口语里也常见 on-premise 的写法。",
+    "senses": [
+      {
+        "meaning": "前提；假设",
+        "grammar": "n. [C] · formal",
+        "definition": "论证、计划或理论所依据的基本观点或假定。",
+        "phrases": [
+          {
+            "en": "the basic premise",
+            "cn": "基本前提"
+          },
+          {
+            "en": "be based on the premise that…",
+            "cn": "基于……的前提"
+          },
+          {
+            "en": "a false premise",
+            "cn": "错误的前提"
+          },
+          {
+            "en": "start from the premise that…",
+            "cn": "从……这一前提出发"
+          }
+        ],
+        "sentence": {
+          "en": "The design is based on the premise that most users read far more than they write.",
+          "cn": "这个设计基于一个前提：大多数用户读的远比写的多。"
+        },
+        "synonyms": [
+          {
+            "en": "assumption",
+            "cn": "假设"
+          },
+          {
+            "en": "basis",
+            "cn": "基础；依据"
+          }
+        ],
+        "synonymNote": "assumption 是日常常用的“假设”，不一定经过论证；premise 偏正式，强调作为推理起点的前提；basis 侧重依据和基础。",
+        "antonyms": [
+          {
+            "en": "conclusion",
+            "cn": "结论"
+          }
+        ],
+        "antonymNote": "不是严格反义词；在逻辑推理中，premise 是起点，conclusion 是推出的结果，二者形成对照。"
+      },
+      {
+        "meaning": "（premises）房屋及其场地；营业场所",
+        "grammar": "n. [plural] · premises",
+        "definition": "某个机构或企业使用的建筑物及其所在的土地。",
+        "phrases": [
+          {
+            "en": "on the premises",
+            "cn": "在场所内；在店内"
+          },
+          {
+            "en": "off the premises",
+            "cn": "在场所外"
+          },
+          {
+            "en": "business premises",
+            "cn": "营业场所"
+          },
+          {
+            "en": "on-premises deployment",
+            "cn": "本地部署"
+          }
+        ],
+        "sentence": {
+          "en": "Some banks still keep their servers on the premises instead of in the cloud.",
+          "cn": "一些银行仍然把服务器放在自己的场所里，而不是放在云端。"
+        },
+        "synonyms": [
+          {
+            "en": "property",
+            "cn": "房产；地产"
+          },
+          {
+            "en": "site",
+            "cn": "场地；地点"
+          }
+        ],
+        "synonymNote": "property 强调产权归属；site 指用于某种用途的地点，如 construction site；premises 是正式说法，常见于告示、合同和法律文件，如 No smoking on the premises。",
+        "antonyms": [
+          {
+            "en": "off-site",
+            "cn": "场外的；异地的"
+          }
+        ],
+        "antonymNote": "off-site 是位置上的对照，如 off-site backup（异地备份），不是 premises 的严格反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/premise"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/premise"
+      },
+      {
+        "label": "Britannica Learner's",
+        "url": "https://learnersdictionary.com/definition/premise"
+      }
+    ]
+  },
+  {
+    "word": "org chart",
+    "phoneticUs": "/ˈɔːrɡ ˌtʃɑːrt/",
+    "pos": "n.",
+    "summary": "组织结构图",
+    "note": "org chart 是 organizational chart / organization chart 的口语简称，org 是 organization 的缩写。它画出的就是公司的 hierarchy（层级）和汇报关系。",
+    "senses": [
+      {
+        "meaning": "组织结构图",
+        "grammar": "n. [C] · informal",
+        "definition": "展示组织中各部门、职位及上下级汇报关系的图表。",
+        "phrases": [
+          {
+            "en": "the company org chart",
+            "cn": "公司组织结构图"
+          },
+          {
+            "en": "update the org chart",
+            "cn": "更新组织结构图"
+          },
+          {
+            "en": "at the top of the org chart",
+            "cn": "在组织结构图的顶端"
+          },
+          {
+            "en": "look someone up on the org chart",
+            "cn": "在组织结构图上查某人"
+          }
+        ],
+        "sentence": {
+          "en": "I checked the org chart to see who the new team reports to.",
+          "cn": "我查了组织结构图，看看新团队向谁汇报。"
+        },
+        "synonyms": [
+          {
+            "en": "organizational chart",
+            "cn": "组织结构图（全称）"
+          },
+          {
+            "en": "organigram",
+            "cn": "组织结构图（较少用）"
+          }
+        ],
+        "synonymNote": "organizational chart 是正式全称；organigram 多见于英式英语和部分欧洲公司，美式职场一般直接说 org chart。",
+        "antonyms": [],
+        "antonymNote": "表示图表的名词没有自然的反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/organizational%20chart"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/organization-chart"
+      }
+    ]
+  },
+  {
+    "word": "set up",
+    "type": "phrase",
+    "phoneticUs": "/ˌset̬ ˈʌp/",
+    "pos": "phrasal v.",
+    "summary": "设置，搭建；建立，创立；安排（会议等）",
+    "note": "动词短语写成两个词 set up；名词“设置；配置”写成一个词 setup（英式也写 set-up）。前面能加 a / the 的是名词 setup，如 the setup is simple；作动词时不要写成 setup the server。set 的过去式和过去分词都是 set。",
+    "senses": [
+      {
+        "meaning": "设置；搭建；配置",
+        "grammar": "",
+        "definition": "把设备、软件、环境或账户准备好，使其可以使用。",
+        "structure": "set up + noun; set + noun / pronoun + up",
+        "phrases": [
+          {
+            "en": "set up a development environment",
+            "cn": "搭建开发环境"
+          },
+          {
+            "en": "set up CI for the repo",
+            "cn": "为仓库配置持续集成"
+          },
+          {
+            "en": "set up an account",
+            "cn": "开设账户"
+          }
+        ],
+        "sentence": {
+          "en": "It took me an hour to set up the new laptop.",
+          "cn": "我花了一个小时才把新笔记本电脑设置好。"
+        },
+        "usageNotes": [
+          "这是可分的短语动词：名词宾语可放在 up 前或后，如 set up the server / set the server up。",
+          "宾语是代词时必须放在中间：set it up，不能说 set up it。",
+          "名词 setup 表示“配置；设置方式”，如 my desk setup、the initial setup。"
+        ],
+        "relatedExpressions": [
+          {
+            "en": "configure",
+            "cn": "配置"
+          },
+          {
+            "en": "install",
+            "cn": "安装"
+          }
+        ],
+        "relatedNote": "configure 侧重调整参数和选项；install 指把软件装到系统上；set up 范围更广，涵盖安装、配置和准备好可用的全过程。"
+      },
+      {
+        "meaning": "建立；创立",
+        "grammar": "",
+        "definition": "创建公司、组织、机制或制度。",
+        "structure": "set up + noun (a company / committee / system)",
+        "phrases": [
+          {
+            "en": "set up a company",
+            "cn": "创办公司"
+          },
+          {
+            "en": "set up a committee",
+            "cn": "成立委员会"
+          },
+          {
+            "en": "set up a process",
+            "cn": "建立流程"
+          }
+        ],
+        "sentence": {
+          "en": "They set up their own consulting firm after leaving the bank.",
+          "cn": "他们离开银行后创办了自己的咨询公司。"
+        },
+        "usageNotes": [
+          "set up 比 establish、found 更口语。",
+          "set (yourself) up as + 职业，表示“开始从事……”，如 set up as a freelance designer。"
+        ],
+        "relatedExpressions": [
+          {
+            "en": "establish",
+            "cn": "建立；设立"
+          },
+          {
+            "en": "found",
+            "cn": "创立；创办"
+          }
+        ],
+        "relatedNote": "establish 较正式，常用于机构、制度和关系；found 指创立组织或公司，常见于 founded in 2010。"
+      },
+      {
+        "meaning": "安排（会议、通话等）",
+        "grammar": "",
+        "definition": "安排好会议、面试或通话的时间和相关事宜。",
+        "structure": "set up + a meeting / call / interview (with someone)",
+        "phrases": [
+          {
+            "en": "set up a meeting",
+            "cn": "安排会议"
+          },
+          {
+            "en": "set up a call with the client",
+            "cn": "安排与客户通话"
+          },
+          {
+            "en": "set up an interview",
+            "cn": "安排面试"
+          }
+        ],
+        "sentence": {
+          "en": "Can you set up a quick call with the design team tomorrow?",
+          "cn": "你能安排明天和设计团队简短通个电话吗？"
+        },
+        "usageNotes": [
+          "与某人安排用 with：set up a meeting with someone。",
+          "set someone up 在口语中还可指“陷害某人”或“给某人介绍对象”（set someone up with someone），要看语境。"
+        ],
+        "relatedExpressions": [
+          {
+            "en": "arrange",
+            "cn": "安排"
+          },
+          {
+            "en": "schedule",
+            "cn": "安排时间；排期"
+          }
+        ],
+        "relatedNote": "arrange 较正式；schedule 强调定在具体时间，如 schedule a meeting for 3 p.m.。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/set%20up"
+      },
+      {
+        "label": "Merriam-Webster (setup)",
+        "url": "https://www.merriam-webster.com/dictionary/setup"
+      }
+    ]
+  },
+  {
+    "word": "presume",
+    "phoneticUs": "/prɪˈzuːm/",
+    "pos": "v.",
+    "summary": "推测，假定；冒昧（做某事）",
+    "note": "presume 与 assume 都可表示“假定”：presume 通常有一定依据，把握较大；assume 可以没什么依据。相关词：presumably（大概，可能）、presumption（推定；冒昧）、presumptuous（自以为是的；冒昧的）。",
+    "senses": [
+      {
+        "meaning": "推测；假定；认为",
+        "grammar": "v. [T]",
+        "definition": "根据已有迹象，认为某事很可能是真的，虽然还没有得到证实。",
+        "phrases": [
+          {
+            "en": "I presume (that)…",
+            "cn": "我猜想……"
+          },
+          {
+            "en": "be presumed dead",
+            "cn": "被推定死亡"
+          },
+          {
+            "en": "be presumed innocent",
+            "cn": "被推定无罪"
+          },
+          {
+            "en": "presume something to be true",
+            "cn": "推定某事为真"
+          }
+        ],
+        "sentence": {
+          "en": "I presume the tests passed, since the build is green.",
+          "cn": "构建显示通过了，我猜测测试都过了。"
+        },
+        "synonyms": [
+          {
+            "en": "assume",
+            "cn": "假定"
+          },
+          {
+            "en": "suppose",
+            "cn": "猜想；认为"
+          }
+        ],
+        "synonymNote": "assume 的依据可以很少；presume 暗示有合理依据；suppose 较口语，常用于 I suppose so。",
+        "antonyms": [
+          {
+            "en": "know for certain",
+            "cn": "确切知道"
+          },
+          {
+            "en": "doubt",
+            "cn": "怀疑"
+          }
+        ],
+        "antonymNote": "这里是语境对照：know for certain 指已经确证，doubt 指倾向于不信，都不是严格反义词。"
+      },
+      {
+        "meaning": "冒昧（做某事）；擅自",
+        "grammar": "v. [T] · formal · presume to do sth",
+        "definition": "在没有资格或未经允许的情况下做某事，常用于否定句，表示谦虚或批评。",
+        "phrases": [
+          {
+            "en": "I wouldn't presume to…",
+            "cn": "我不敢冒昧……"
+          },
+          {
+            "en": "presume to speak for someone",
+            "cn": "擅自代表某人发言"
+          },
+          {
+            "en": "presume on someone's kindness",
+            "cn": "利用某人的好意"
+          }
+        ],
+        "sentence": {
+          "en": "I wouldn't presume to tell you how to run your team.",
+          "cn": "我可不敢对你怎么带团队指手画脚。"
+        },
+        "synonyms": [
+          {
+            "en": "dare",
+            "cn": "敢于"
+          },
+          {
+            "en": "venture",
+            "cn": "冒昧地说或做"
+          }
+        ],
+        "synonymNote": "dare 强调有胆量；venture 带谦逊语气，如 venture an opinion；presume to 常含“越界、不够格”的意味。",
+        "antonyms": [
+          {
+            "en": "defer to",
+            "cn": "听从；尊重（某人的意见）"
+          }
+        ],
+        "antonymNote": "defer to 表示尊重对方的权限或判断，与“擅自越权”形成对照，不是严格反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/grammar/assume-vs-presume"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/presume"
+      }
+    ]
+  },
+  {
+    "word": "sidewalk",
+    "phoneticUs": "/ˈsaɪd.wɑːk/",
+    "pos": "n.",
+    "summary": "（美）人行道",
+    "note": "sidewalk 是美式说法，英式说 pavement。注意：在美式英语里 pavement 通常指铺过的路面（马路），不是人行道。",
+    "senses": [
+      {
+        "meaning": "人行道",
+        "grammar": "n. [C] · US",
+        "definition": "街道一侧供行人行走的铺砌道路，通常比车行道略高。",
+        "phrases": [
+          {
+            "en": "on the sidewalk",
+            "cn": "在人行道上"
+          },
+          {
+            "en": "walk along the sidewalk",
+            "cn": "沿着人行道走"
+          },
+          {
+            "en": "a sidewalk café",
+            "cn": "路边咖啡馆"
+          },
+          {
+            "en": "a crowded sidewalk",
+            "cn": "拥挤的人行道"
+          }
+        ],
+        "sentence": {
+          "en": "Scooters parked on the sidewalk make it hard for people to walk.",
+          "cn": "停在人行道上的滑板车让人很难通行。"
+        },
+        "synonyms": [
+          {
+            "en": "pavement",
+            "cn": "（英）人行道"
+          },
+          {
+            "en": "footpath",
+            "cn": "小路；步行道"
+          }
+        ],
+        "synonymNote": "pavement 只在英式英语中表示人行道；footpath 多指乡间或公园里的步行小路。",
+        "antonyms": [
+          {
+            "en": "road",
+            "cn": "马路；车行道"
+          },
+          {
+            "en": "street",
+            "cn": "街道"
+          }
+        ],
+        "antonymNote": "不是严格反义词；sidewalk 供行人使用，road 供车辆通行，二者在街道布局中形成对照。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/sidewalk"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/sidewalk"
+      },
+      {
+        "label": "Dictionary.com (pavement)",
+        "url": "https://www.dictionary.com/browse/pavement"
+      }
+    ]
+  },
+  {
+    "word": "a handful of",
+    "type": "phrase",
+    "phoneticUs": "/ə ˈhænd.fʊl əv/",
+    "pos": "det. phrase",
+    "summary": "少数，几个；一把（的量）",
+    "note": "a handful of 常强调“数量很少”，前面常加 only、just。单独说 a handful 形容人时，意思完全不同，指“难管的人”，如 The kids are a real handful（孩子们真难管）。",
+    "senses": [
+      {
+        "meaning": "少数；几个",
+        "grammar": "",
+        "definition": "数量很少的人或事物，比 a few 更强调“寥寥无几”。",
+        "structure": "a handful of + plural noun (+ plural verb)",
+        "phrases": [
+          {
+            "en": "only a handful of users",
+            "cn": "只有少数几个用户"
+          },
+          {
+            "en": "a handful of companies",
+            "cn": "少数几家公司"
+          },
+          {
+            "en": "a handful of times",
+            "cn": "寥寥几次"
+          }
+        ],
+        "sentence": {
+          "en": "Only a handful of customers have reported the bug so far.",
+          "cn": "到目前为止，只有少数几位客户报告了这个 bug。"
+        },
+        "usageNotes": [
+          "后接可数名词复数，谓语用复数：A handful of people were late.",
+          "常与 only、just 连用，强调数量少。"
+        ],
+        "relatedExpressions": [
+          {
+            "en": "a few",
+            "cn": "几个"
+          },
+          {
+            "en": "a small number of",
+            "cn": "少量的"
+          },
+          {
+            "en": "a couple of",
+            "cn": "两三个"
+          }
+        ],
+        "relatedNote": "a few 是中性的“几个”；a small number of 更正式；a couple of 通常指两个或两三个；a handful of 更有“屈指可数”的意味。"
+      },
+      {
+        "meaning": "一把（的量）",
+        "grammar": "",
+        "definition": "一只手能抓住的数量。",
+        "structure": "a handful of + noun (uncountable or plural)",
+        "phrases": [
+          {
+            "en": "a handful of nuts",
+            "cn": "一把坚果"
+          },
+          {
+            "en": "a handful of rice",
+            "cn": "一把米"
+          }
+        ],
+        "sentence": {
+          "en": "She grabbed a handful of almonds on her way to the meeting.",
+          "cn": "她去开会的路上抓了一把杏仁。"
+        },
+        "usageNotes": [
+          "可接不可数名词或可数名词复数，如 a handful of sand、a handful of coins。",
+          "复数形式是 handfuls，如 two handfuls of flour。"
+        ],
+        "relatedExpressions": [
+          {
+            "en": "a pinch of",
+            "cn": "一撮"
+          }
+        ],
+        "relatedNote": "a pinch of 是用手指捏起的一小撮，量比 a handful of 少得多，如 a pinch of salt。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/handful"
+      },
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/handful"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/handful"
+      }
+    ]
+  },
+  {
+    "word": "protester",
+    "phoneticUs": "/prəˈtes.tɚ/",
+    "pos": "n.",
+    "summary": "抗议者；示威者",
+    "note": "也拼作 protestor，但 protester 更常见。美式也常读 /ˈproʊ.tes.tɚ/。动词 protest 重音在后 /prəˈtest/，名词 protest 重音在前 /ˈproʊ.test/。美式英语可直接说 protest the decision，英式更常说 protest against something。",
+    "senses": [
+      {
+        "meaning": "抗议者；示威者",
+        "grammar": "n. [C]",
+        "definition": "公开表达反对意见的人，尤其指参加游行、集会等抗议活动的人。",
+        "phrases": [
+          {
+            "en": "peaceful protesters",
+            "cn": "和平抗议者"
+          },
+          {
+            "en": "a crowd of protesters",
+            "cn": "一群抗议者"
+          },
+          {
+            "en": "anti-war protesters",
+            "cn": "反战抗议者"
+          },
+          {
+            "en": "protesters gathered outside…",
+            "cn": "抗议者聚集在……外面"
+          }
+        ],
+        "sentence": {
+          "en": "Hundreds of protesters gathered outside city hall to oppose the new policy.",
+          "cn": "数百名抗议者聚集在市政厅外，反对这项新政策。"
+        },
+        "synonyms": [
+          {
+            "en": "demonstrator",
+            "cn": "示威者"
+          },
+          {
+            "en": "activist",
+            "cn": "活动人士"
+          }
+        ],
+        "synonymNote": "demonstrator 专指参加示威游行的人；activist 指长期积极推动某项事业的人，不一定在抗议现场。",
+        "antonyms": [
+          {
+            "en": "supporter",
+            "cn": "支持者"
+          }
+        ],
+        "antonymNote": "supporter 是立场上的对照；参加集会支持对立一方的人也叫 counter-protesters。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/protester"
+      },
+      {
+        "label": "Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/protester"
+      },
+      {
+        "label": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/protestor"
+      }
+    ]
+  },
+  {
+    "word": "eschew",
+    "phoneticUs": "/esˈtʃuː/",
+    "pos": "v.",
+    "summary": "（有意）避开，回避；戒绝",
+    "note": "eschew 是正式书面词，语气比 avoid 强，表示出于原则或习惯而刻意不用、不做。重音在第二个音节，chew 读作“咀嚼”的 chew；也有人读成 /esˈʃuː/。",
+    "senses": [
+      {
+        "meaning": "（有意）避开；回避；戒绝",
+        "grammar": "v. [T] · formal",
+        "definition": "出于原则、道德或习惯，刻意不做某事或不使用某物。",
+        "phrases": [
+          {
+            "en": "eschew violence",
+            "cn": "摒弃暴力"
+          },
+          {
+            "en": "eschew jargon",
+            "cn": "避免使用行话"
+          },
+          {
+            "en": "eschew the spotlight",
+            "cn": "回避聚光灯；不爱出风头"
+          },
+          {
+            "en": "eschew frameworks",
+            "cn": "刻意不用框架"
+          }
+        ],
+        "sentence": {
+          "en": "The style guide asks writers to eschew jargon in user-facing docs.",
+          "cn": "写作规范要求作者在面向用户的文档中避免使用行话。"
+        },
+        "synonyms": [
+          {
+            "en": "avoid",
+            "cn": "避免"
+          },
+          {
+            "en": "shun",
+            "cn": "回避；避开"
+          },
+          {
+            "en": "abstain from",
+            "cn": "戒除；放弃"
+          }
+        ],
+        "synonymNote": "avoid 最通用；shun 常用于刻意疏远人或事物；abstain from 常指戒除饮酒等行为或在投票中弃权。eschew 最正式，强调有意识的选择。",
+        "antonyms": [
+          {
+            "en": "embrace",
+            "cn": "欣然接受"
+          },
+          {
+            "en": "adopt",
+            "cn": "采用"
+          }
+        ],
+        "antonymNote": "embrace 强调主动、热情地接受；adopt 指采用某种方法或做法。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/eschew"
+      },
+      {
+        "label": "Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/eschew"
+      },
+      {
+        "label": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/eschew"
+      }
+    ]
+  },
+  {
+    "word": "conceive",
+    "phoneticUs": "/kənˈsiːv/",
+    "pos": "v.",
+    "summary": "构想，想出；设想，想象；怀孕",
+    "note": "拼写注意 c 后面是 ei：conceive，同类还有 receive、deceive。相关词：concept（概念）、conception（构想；受孕）、conceivable（可想象的）、inconceivable（不可思议的）。",
+    "senses": [
+      {
+        "meaning": "构想；想出（计划、主意）",
+        "grammar": "v. [T]",
+        "definition": "在头脑中形成计划、想法或设计。",
+        "phrases": [
+          {
+            "en": "conceive a plan",
+            "cn": "构想一个计划"
+          },
+          {
+            "en": "conceive an idea",
+            "cn": "想出一个主意"
+          },
+          {
+            "en": "be originally conceived as…",
+            "cn": "最初被设想为……"
+          }
+        ],
+        "sentence": {
+          "en": "The tool was originally conceived as a weekend side project.",
+          "cn": "这个工具最初只是被设想成一个周末业余项目。"
+        },
+        "synonyms": [
+          {
+            "en": "devise",
+            "cn": "设计；想出"
+          },
+          {
+            "en": "come up with",
+            "cn": "想出"
+          }
+        ],
+        "synonymNote": "come up with 最口语；devise 强调精心设计出方法或方案；conceive 较正式，强调想法的最初形成。",
+        "antonyms": [],
+        "antonymNote": "这个义项没有自然的反义词。"
+      },
+      {
+        "meaning": "设想；想象（常用于否定）",
+        "grammar": "v. [I/T] · conceive of sth",
+        "definition": "能够在头脑中想象或理解某种情况，常用于 can't conceive of / that。",
+        "phrases": [
+          {
+            "en": "conceive of something",
+            "cn": "想象某事"
+          },
+          {
+            "en": "can't conceive of…",
+            "cn": "无法想象……"
+          },
+          {
+            "en": "conceive of something as…",
+            "cn": "把某事想象成……"
+          }
+        ],
+        "sentence": {
+          "en": "Ten years ago, few people could conceive of AI writing working code.",
+          "cn": "十年前，很少有人能想象 AI 会写出可运行的代码。"
+        },
+        "synonyms": [
+          {
+            "en": "imagine",
+            "cn": "想象"
+          },
+          {
+            "en": "envision",
+            "cn": "展望；设想"
+          }
+        ],
+        "synonymNote": "imagine 最常用；envision 常指对未来的设想；conceive of 较正式，常用于否定，强调“超出想象”。",
+        "antonyms": [],
+        "antonymNote": "这个义项没有自然的反义词。"
+      },
+      {
+        "meaning": "怀孕；受孕",
+        "grammar": "v. [I/T]",
+        "definition": "开始怀上孩子。",
+        "phrases": [
+          {
+            "en": "conceive a child",
+            "cn": "怀上孩子"
+          },
+          {
+            "en": "have trouble conceiving",
+            "cn": "难以受孕"
+          }
+        ],
+        "sentence": {
+          "en": "The couple tried for years before they were able to conceive.",
+          "cn": "这对夫妇努力了好几年才怀上孩子。"
+        },
+        "synonyms": [
+          {
+            "en": "become pregnant",
+            "cn": "怀孕"
+          }
+        ],
+        "synonymNote": "become pregnant / get pregnant 是日常说法；conceive 更正式，常见于医学语境。",
+        "antonyms": [],
+        "antonymNote": "这个义项没有自然的反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/conceive"
+      },
+      {
+        "label": "Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/conceive"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/conceive"
+      }
+    ]
+  },
+  {
+    "word": "profound",
+    "phoneticUs": "/prəˈfaʊnd/",
+    "pos": "adj.",
+    "summary": "深刻的，巨大的；深奥的，有见地的；（感情）深切的",
+    "note": "profound 来自拉丁语 profundus（深的），核心意思是“深”：影响深远、思想深刻、感情深切。副词 profoundly（深刻地；极其），名词 profundity（深刻；深奥）。",
+    "senses": [
+      {
+        "meaning": "深刻的；巨大的（影响、变化）",
+        "grammar": "adj.",
+        "definition": "程度很大、影响深远的，常形容影响、变化或后果。",
+        "phrases": [
+          {
+            "en": "a profound impact",
+            "cn": "深远的影响"
+          },
+          {
+            "en": "profound changes",
+            "cn": "深刻的变化"
+          },
+          {
+            "en": "profound implications",
+            "cn": "深远的意义；重大影响"
+          }
+        ],
+        "sentence": {
+          "en": "Cloud computing has had a profound impact on how software is built.",
+          "cn": "云计算对软件的开发方式产生了深远的影响。"
+        },
+        "synonyms": [
+          {
+            "en": "significant",
+            "cn": "重大的"
+          },
+          {
+            "en": "far-reaching",
+            "cn": "影响深远的"
+          }
+        ],
+        "synonymNote": "significant 是常用的“重大的”；far-reaching 强调影响范围广、持续久；profound 语气更强，强调触及根本。",
+        "antonyms": [
+          {
+            "en": "minor",
+            "cn": "次要的；较小的"
+          },
+          {
+            "en": "superficial",
+            "cn": "表面的"
+          }
+        ],
+        "antonymNote": "minor 指影响小；superficial 指只停留在表面、没有触及根本。"
+      },
+      {
+        "meaning": "深奥的；有见地的",
+        "grammar": "adj.",
+        "definition": "形容思想、观点或问题有深度、需要深入思考。",
+        "phrases": [
+          {
+            "en": "a profound insight",
+            "cn": "深刻的见解"
+          },
+          {
+            "en": "a profound question",
+            "cn": "深奥的问题"
+          },
+          {
+            "en": "a profound thinker",
+            "cn": "思想深刻的人"
+          }
+        ],
+        "sentence": {
+          "en": "Her talk offered a profound insight into why large projects fail.",
+          "cn": "她的演讲对大型项目失败的原因提出了深刻的见解。"
+        },
+        "synonyms": [
+          {
+            "en": "insightful",
+            "cn": "有洞察力的"
+          },
+          {
+            "en": "deep",
+            "cn": "深刻的"
+          }
+        ],
+        "synonymNote": "insightful 强调看得透彻；deep 较口语；profound 更正式，语气更重。",
+        "antonyms": [
+          {
+            "en": "shallow",
+            "cn": "肤浅的"
+          },
+          {
+            "en": "trivial",
+            "cn": "琐碎的；无关紧要的"
+          }
+        ],
+        "antonymNote": "shallow 指思想肤浅；trivial 指内容琐碎、不值一提。"
+      },
+      {
+        "meaning": "（感情）深切的；（程度）极度的",
+        "grammar": "adj.",
+        "definition": "形容感情非常强烈，或某种状态程度极深。",
+        "phrases": [
+          {
+            "en": "profound gratitude",
+            "cn": "深深的感激"
+          },
+          {
+            "en": "profound sadness",
+            "cn": "深切的悲伤"
+          },
+          {
+            "en": "profound deafness",
+            "cn": "重度耳聋"
+          }
+        ],
+        "sentence": {
+          "en": "We owe a profound debt of gratitude to the open-source contributors.",
+          "cn": "我们对开源贡献者深怀感激。"
+        },
+        "synonyms": [
+          {
+            "en": "intense",
+            "cn": "强烈的"
+          },
+          {
+            "en": "deep",
+            "cn": "深切的"
+          }
+        ],
+        "synonymNote": "intense 强调强度大；deep 常用于感情，如 deep sorrow；profound 更正式。",
+        "antonyms": [
+          {
+            "en": "mild",
+            "cn": "轻微的"
+          },
+          {
+            "en": "slight",
+            "cn": "微小的"
+          }
+        ],
+        "antonymNote": "mild 和 slight 表示程度轻，在程度上与 profound 相对。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/profound"
+      },
+      {
+        "label": "Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/profound"
+      },
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/profound"
+      }
+    ]
+  },
+  {
+    "word": "gain",
+    "phoneticUs": "/ɡeɪn/",
+    "pos": "v. / n.",
+    "summary": "获得，赢得；增加（体重、速度等）；增加，收益",
+    "note": "常见搭配：gain traction（获得关注、开始见效）、gain ground（取得进展；逐渐普及）、gain momentum（势头增强）。no pain, no gain 意为“不劳无获”。",
+    "senses": [
+      {
+        "meaning": "获得；赢得",
+        "grammar": "v. [T]",
+        "definition": "通过努力或经历得到有价值的东西，如经验、信任、支持或权限。",
+        "phrases": [
+          {
+            "en": "gain experience",
+            "cn": "积累经验"
+          },
+          {
+            "en": "gain access to something",
+            "cn": "获得对某物的访问权限"
+          },
+          {
+            "en": "gain someone's trust",
+            "cn": "赢得某人的信任"
+          },
+          {
+            "en": "gain traction",
+            "cn": "获得关注；开始见效"
+          }
+        ],
+        "sentence": {
+          "en": "I joined the open-source project to gain experience with Rust.",
+          "cn": "我加入这个开源项目是为了积累 Rust 方面的经验。"
+        },
+        "synonyms": [
+          {
+            "en": "acquire",
+            "cn": "获得；习得"
+          },
+          {
+            "en": "obtain",
+            "cn": "获得"
+          },
+          {
+            "en": "earn",
+            "cn": "赢得；挣得"
+          }
+        ],
+        "synonymNote": "acquire 常用于技能和知识；obtain 较正式，常用于获得文件、许可；earn 强调凭努力或表现赢得，如 earn trust。",
+        "antonyms": [
+          {
+            "en": "lose",
+            "cn": "失去"
+          }
+        ],
+        "antonymNote": "lose 是直接反义词，如 gain trust 与 lose trust。"
+      },
+      {
+        "meaning": "增加（体重、速度、价值等）",
+        "grammar": "v. [T/I]",
+        "definition": "在数量、程度或价值上逐渐增加。",
+        "phrases": [
+          {
+            "en": "gain weight",
+            "cn": "体重增加"
+          },
+          {
+            "en": "gain speed",
+            "cn": "加速"
+          },
+          {
+            "en": "gain momentum",
+            "cn": "势头增强"
+          },
+          {
+            "en": "gain 5%",
+            "cn": "上涨 5%"
+          }
+        ],
+        "sentence": {
+          "en": "The project gained momentum after the first stable release.",
+          "cn": "第一个稳定版本发布后，这个项目的势头越来越强。"
+        },
+        "synonyms": [
+          {
+            "en": "increase",
+            "cn": "增加"
+          },
+          {
+            "en": "put on",
+            "cn": "增加（体重）"
+          }
+        ],
+        "synonymNote": "increase 最通用；put on 多用于体重，如 put on weight；gain 常用于体重、速度、价值，也可用于股价。",
+        "antonyms": [
+          {
+            "en": "lose",
+            "cn": "减少；失去"
+          },
+          {
+            "en": "drop",
+            "cn": "下降"
+          }
+        ],
+        "antonymNote": "lose weight 与 gain weight 相对；drop 常用于数值或价格下降。"
+      },
+      {
+        "meaning": "增加；收益；好处",
+        "grammar": "n. [C/U]",
+        "definition": "数量、程度或质量上的提升；也指获得的利益或利润。",
+        "phrases": [
+          {
+            "en": "performance gains",
+            "cn": "性能提升"
+          },
+          {
+            "en": "a gain in efficiency",
+            "cn": "效率的提高"
+          },
+          {
+            "en": "financial gain",
+            "cn": "经济利益"
+          },
+          {
+            "en": "capital gains",
+            "cn": "资本利得"
+          }
+        ],
+        "sentence": {
+          "en": "Switching to the new parser gave us a 30% performance gain.",
+          "cn": "换用新的解析器后，性能提升了 30%。"
+        },
+        "synonyms": [
+          {
+            "en": "improvement",
+            "cn": "改进；提高"
+          },
+          {
+            "en": "benefit",
+            "cn": "好处"
+          },
+          {
+            "en": "profit",
+            "cn": "利润"
+          }
+        ],
+        "synonymNote": "improvement 强调变得更好；benefit 指带来的好处；profit 专指经济上的利润；gain 可泛指各种增加或收益。",
+        "antonyms": [
+          {
+            "en": "loss",
+            "cn": "损失；减少"
+          }
+        ],
+        "antonymNote": "loss 是直接反义词，如 gains and losses（得失；盈亏）。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/gain"
+      },
+      {
+        "label": "Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/gain"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/gain"
+      }
+    ]
+  },
+  {
     "word": "elevate",
     "phoneticUs": "/ˈel.ə.veɪt/",
     "pos": "v.",
