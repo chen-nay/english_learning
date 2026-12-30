@@ -1,10 +1,1946 @@
 [
   {
+    "word": "pioneer",
+    "phoneticUs": "/ˌpaɪ.əˈnɪr/",
+    "pos": "n. / v.",
+    "summary": "先驱，开拓者；拓荒者；开创，率先开发",
+    "note": "重音在最后一个音节 -neer。形容词常用 pioneering /ˌpaɪ.əˈnɪr.ɪŋ/（开创性的；先驱的），如 pioneering work、pioneering research。pioneer 也可直接作定语，如 pioneer settlers（拓荒移民）。",
+    "forms": [
+      {
+        "pos": "adj.",
+        "en": "pioneering",
+        "phoneticUs": "/ˌpaɪ.əˈnɪr.ɪŋ/",
+        "cn": "开创性的；先驱的"
+      }
+    ],
+    "senses": [
+      {
+        "meaning": "先驱；开拓者",
+        "grammar": "n. [C]",
+        "definition": "在某个领域最早开展工作、开发新方法或新思想，并为后人开辟道路的人或机构。",
+        "phrases": [
+          {
+            "en": "a pioneer in the field",
+            "cn": "该领域的先驱"
+          },
+          {
+            "en": "a pioneer of machine learning",
+            "cn": "机器学习的先驱"
+          },
+          {
+            "en": "an early pioneer",
+            "cn": "早期开拓者"
+          }
+        ],
+        "sentence": {
+          "en": "She was a pioneer in open-source security tooling.",
+          "cn": "她是开源安全工具领域的先驱。"
+        },
+        "synonyms": [
+          {
+            "en": "trailblazer",
+            "cn": "开路先锋"
+          },
+          {
+            "en": "innovator",
+            "cn": "创新者"
+          },
+          {
+            "en": "forerunner",
+            "cn": "先行者；前身"
+          }
+        ],
+        "synonymNote": "trailblazer 较口语，强调开辟新路；innovator 强调带来新东西；forerunner 也可指事物的“前身”，如 the forerunner of the modern smartphone。",
+        "antonyms": [
+          {
+            "en": "follower",
+            "cn": "追随者"
+          },
+          {
+            "en": "latecomer",
+            "cn": "后来者"
+          }
+        ],
+        "antonymNote": "follower 指跟随别人的人，latecomer 指后来加入的人，都是语境对照，不是严格反义词。"
+      },
+      {
+        "meaning": "拓荒者；早期移民开拓者",
+        "grammar": "n. [C]",
+        "definition": "最早进入并定居在某个新地区的人，常指美国西部开发时期的拓荒者。",
+        "phrases": [
+          {
+            "en": "American pioneers",
+            "cn": "美国拓荒者"
+          },
+          {
+            "en": "pioneer settlers",
+            "cn": "拓荒移民"
+          },
+          {
+            "en": "pioneer days",
+            "cn": "拓荒时代"
+          }
+        ],
+        "sentence": {
+          "en": "The museum shows how pioneers lived on the Great Plains.",
+          "cn": "这座博物馆展示了拓荒者在大平原上的生活方式。"
+        },
+        "synonyms": [
+          {
+            "en": "settler",
+            "cn": "移居者；定居者"
+          },
+          {
+            "en": "frontiersman",
+            "cn": "边疆居民"
+          }
+        ],
+        "synonymNote": "settler 泛指移居到新地方定居的人；frontiersman 特指生活在边疆地带的人，较少用。",
+        "antonyms": [
+          {
+            "en": "native",
+            "cn": "当地人；原住民"
+          }
+        ],
+        "antonymNote": "native 指原本就住在那里的人，与外来拓荒者形成对照。"
+      },
+      {
+        "meaning": "开创；率先使用或开发",
+        "grammar": "v. [T]",
+        "definition": "最先提出、开发或使用某种方法、技术或产品。",
+        "phrases": [
+          {
+            "en": "pioneer a technique",
+            "cn": "开创一种技术"
+          },
+          {
+            "en": "pioneer the use of something",
+            "cn": "率先使用某物"
+          },
+          {
+            "en": "pioneer a new approach",
+            "cn": "开创新方法"
+          }
+        ],
+        "sentence": {
+          "en": "The company pioneered the use of containers in production.",
+          "cn": "这家公司率先在生产环境中使用容器。"
+        },
+        "synonyms": [
+          {
+            "en": "introduce",
+            "cn": "引入"
+          },
+          {
+            "en": "spearhead",
+            "cn": "带头；领导"
+          },
+          {
+            "en": "launch",
+            "cn": "发起；推出"
+          }
+        ],
+        "synonymNote": "introduce 只说引入，不一定是第一个；spearhead 强调带头推动某项运动或计划；pioneer 强调“第一个做”。",
+        "antonyms": [
+          {
+            "en": "adopt",
+            "cn": "采用（别人已有的）"
+          }
+        ],
+        "antonymNote": "不是严格反义词；adopt 指采用别人已有的做法，与“最先开创”形成对照。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/pioneer"
+      },
+      {
+        "label": "Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/pioneer"
+      },
+      {
+        "label": "Britannica Learner's",
+        "url": "https://learnersdictionary.com/definition/pioneer"
+      }
+    ]
+  },
+  {
+    "word": "if any at all",
+    "type": "pattern",
+    "phoneticUs": "/ɪf ˈen.i ət̬ ˈɑːl/",
+    "pos": "parenthetical phrase",
+    "summary": "即使有，也（极少）；如果有的话",
+    "note": "if any 修饰名词的数量；at all 加强语气，表示“哪怕一点”。所以 if any at all 比 if any 语气更强。注意区分 if at all：它修饰动作或程度，如 He rarely, if at all, joins the meetings（他就算参加会议也很少）。",
+    "senses": [
+      {
+        "meaning": "即使有，也（极少）",
+        "grammar": "",
+        "definition": "跟在 few、little、very few 等后面，表示数量极少，甚至可能完全没有。",
+        "structure": "few / little + noun, if any (at all), …",
+        "phrases": [
+          {
+            "en": "few, if any at all,",
+            "cn": "即使有也寥寥无几"
+          },
+          {
+            "en": "little, if any at all,",
+            "cn": "即使有也微乎其微"
+          },
+          {
+            "en": "very few teams, if any at all,",
+            "cn": "即使有，也只有极少数团队"
+          }
+        ],
+        "sentence": {
+          "en": "Very few teams, if any at all, test their backups regularly.",
+          "cn": "即使有团队定期测试备份，也是极少数。"
+        },
+        "usageNotes": [
+          "通常作插入语，前后用逗号隔开。",
+          "few 接可数名词复数，little 接不可数名词：few bugs, if any；little impact, if any。",
+          "at all 可以省略，省略后语气稍弱：few, if any。"
+        ],
+        "relatedExpressions": [
+          {
+            "en": "if any",
+            "cn": "即使有（也很少）"
+          },
+          {
+            "en": "if at all",
+            "cn": "即使有（这个动作）也很少"
+          },
+          {
+            "en": "hardly any",
+            "cn": "几乎没有"
+          }
+        ],
+        "relatedNote": "if any 修饰名词数量；if at all 修饰动作、频率或程度，如 rarely, if at all；hardly any 直接说“几乎没有”，不用插入语。"
+      },
+      {
+        "meaning": "如果有的话（哪怕一点）",
+        "grammar": "",
+        "definition": "用在问句或中性陈述中，表示不确定是否存在，承认可能一个也没有。",
+        "structure": "What / Which + noun, if any (at all), …?",
+        "phrases": [
+          {
+            "en": "What changes, if any at all, …?",
+            "cn": "有哪些改动（如果有的话）？"
+          },
+          {
+            "en": "list the risks, if any",
+            "cn": "列出风险（如果有的话）"
+          }
+        ],
+        "sentence": {
+          "en": "What changes, if any at all, should we make before the release?",
+          "cn": "发布前我们需要做哪些改动——如果有的话？"
+        },
+        "usageNotes": [
+          "这种用法不预设数量少，只是承认“可能一个也没有”。",
+          "正式文件中常见 if any，如 Please list allergies, if any。"
+        ],
+        "relatedExpressions": [
+          {
+            "en": "if applicable",
+            "cn": "如适用"
+          }
+        ],
+        "relatedNote": "if applicable 常用于表格，意为“如果适用的话”，与 if any 的“如果有的话”相近，但强调是否适用而不是有无。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/few%20if%20any"
+      },
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/if%20any"
+      },
+      {
+        "label": "Grammarphobia",
+        "url": "https://grammarphobia.com/blog/2017/07/few.html"
+      }
+    ]
+  },
+  {
+    "word": "reality",
+    "phoneticUs": "/riˈæl.ə.t̬i/",
+    "pos": "n.",
+    "summary": "现实，实际情况；（具体的）现实问题",
+    "note": "常见对照 in theory … in reality（理论上……实际上）。技术词：virtual reality（VR，虚拟现实）、augmented reality（AR，增强现实）。相关词：real、realistic（现实的）、realize（意识到；实现）。",
+    "forms": [
+      {
+        "pos": "v.",
+        "en": "realize",
+        "phoneticUs": "/ˈriː.ə.laɪz/",
+        "cn": "意识到；实现"
+      },
+      {
+        "pos": "adj.",
+        "en": "real",
+        "cn": "真实的；真正的"
+      },
+      {
+        "pos": "adj.",
+        "en": "realistic",
+        "phoneticUs": "/ˌriː.əˈlɪs.tɪk/",
+        "cn": "现实的；切合实际的"
+      },
+      {
+        "pos": "adv.",
+        "en": "realistically",
+        "cn": "现实地；实际上"
+      }
+    ],
+    "senses": [
+      {
+        "meaning": "现实；实际情况",
+        "grammar": "n. [U]",
+        "definition": "事物真实存在的状态，与想象、期望或理论相对。",
+        "phrases": [
+          {
+            "en": "in reality",
+            "cn": "实际上"
+          },
+          {
+            "en": "face reality",
+            "cn": "面对现实"
+          },
+          {
+            "en": "the reality is that…",
+            "cn": "现实情况是……"
+          },
+          {
+            "en": "become a reality",
+            "cn": "成为现实"
+          },
+          {
+            "en": "a reality check",
+            "cn": "认清现实的提醒"
+          }
+        ],
+        "sentence": {
+          "en": "In theory the migration takes an hour; in reality it took all weekend.",
+          "cn": "理论上迁移只要一小时，实际上却花了整个周末。"
+        },
+        "synonyms": [
+          {
+            "en": "fact",
+            "cn": "事实"
+          },
+          {
+            "en": "actuality",
+            "cn": "实际情况（正式）"
+          }
+        ],
+        "synonymNote": "fact 指具体的事实；actuality 很正式；reality 强调与想象、期望相对的真实状态。",
+        "antonyms": [
+          {
+            "en": "fantasy",
+            "cn": "幻想"
+          },
+          {
+            "en": "illusion",
+            "cn": "错觉；幻觉"
+          }
+        ],
+        "antonymNote": "fantasy 是想象出来的情景；illusion 是误以为真的错觉。in theory 与 in reality 也常成对出现。"
+      },
+      {
+        "meaning": "（具体的）现实问题；实际情况",
+        "grammar": "n. [C, usually plural]",
+        "definition": "某种处境中必须面对的具体现实，常指困难或不理想的一面。",
+        "phrases": [
+          {
+            "en": "the realities of running a startup",
+            "cn": "经营初创公司的种种现实"
+          },
+          {
+            "en": "harsh realities",
+            "cn": "残酷的现实"
+          },
+          {
+            "en": "economic realities",
+            "cn": "经济现实"
+          }
+        ],
+        "sentence": {
+          "en": "Remote work sounds easy until you face the realities of time zones.",
+          "cn": "远程办公听起来很轻松，直到你面对时差的种种现实问题。"
+        },
+        "synonyms": [
+          {
+            "en": "facts of life",
+            "cn": "生活中无法回避的事实"
+          }
+        ],
+        "synonymNote": "facts of life 较口语，指无法改变、只能接受的现实。",
+        "antonyms": [
+          {
+            "en": "ideal",
+            "cn": "理想"
+          }
+        ],
+        "antonymNote": "ideal 指理想状态，与具体的现实处境形成对照，不是严格反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/reality"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/reality"
+      }
+    ]
+  },
+  {
+    "word": "wipe out",
+    "type": "phrase",
+    "phoneticUs": "/ˌwaɪp ˈaʊt/",
+    "pos": "phrasal v.",
+    "summary": "彻底摧毁，消灭；清空，抹掉；（口语）使筋疲力尽",
+    "note": "wipe 本义是“擦”，wipe out 就是“擦得一干二净”。名词 wipeout 指冲浪或滑雪时摔倒，也指惨败。形容词 wiped out 表示“累垮了”。",
+    "senses": [
+      {
+        "meaning": "彻底摧毁；消灭",
+        "grammar": "",
+        "definition": "完全毁掉或消除某个群体、物种、疾病或市场。",
+        "structure": "wipe out + noun; wipe + noun / pronoun + out; be wiped out",
+        "phrases": [
+          {
+            "en": "wipe out a species",
+            "cn": "使一个物种灭绝"
+          },
+          {
+            "en": "wipe out a disease",
+            "cn": "消灭一种疾病"
+          },
+          {
+            "en": "wipe out the competition",
+            "cn": "击垮竞争对手"
+          }
+        ],
+        "sentence": {
+          "en": "Cheap cloud storage wiped out the market for many backup products.",
+          "cn": "廉价的云存储让许多备份产品的市场消失了。"
+        },
+        "usageNotes": [
+          "可分的短语动词：宾语是代词时放中间，如 wipe them out。",
+          "被动语态很常见：The town was nearly wiped out by the flood。"
+        ],
+        "relatedExpressions": [
+          {
+            "en": "eliminate",
+            "cn": "消除"
+          },
+          {
+            "en": "eradicate",
+            "cn": "根除"
+          }
+        ],
+        "relatedNote": "eliminate 较中性，指去掉；eradicate 很正式，常用于疾病、贫困等；wipe out 更口语，语气更强烈。"
+      },
+      {
+        "meaning": "清空；抹掉；完全抵消",
+        "grammar": "",
+        "definition": "删除全部数据，或让收益、积蓄等完全化为乌有。",
+        "structure": "wipe out + data / gains / savings",
+        "phrases": [
+          {
+            "en": "wipe out the data",
+            "cn": "清空数据"
+          },
+          {
+            "en": "wipe out the gains",
+            "cn": "使收益化为乌有"
+          },
+          {
+            "en": "wipe out someone's savings",
+            "cn": "耗光某人的积蓄"
+          }
+        ],
+        "sentence": {
+          "en": "A bad migration script wiped out a week of production data.",
+          "cn": "一个有问题的迁移脚本清空了一周的生产数据。"
+        },
+        "usageNotes": [
+          "用于收益时表示“完全抵消”，如 The losses wiped out last year's profits。",
+          "清空设备也可只说 wipe，如 wipe a laptop before returning it。"
+        ],
+        "relatedExpressions": [
+          {
+            "en": "erase",
+            "cn": "擦除"
+          },
+          {
+            "en": "offset",
+            "cn": "抵消"
+          }
+        ],
+        "relatedNote": "erase 指擦除内容；offset 指部分或全部抵消，语气比 wipe out 温和。"
+      },
+      {
+        "meaning": "（口语）使筋疲力尽",
+        "grammar": "",
+        "definition": "让人累得精疲力竭，常用被动或形容词 wiped out。",
+        "structure": "be / feel wiped out; something wipes someone out",
+        "phrases": [
+          {
+            "en": "feel wiped out",
+            "cn": "感觉累垮了"
+          },
+          {
+            "en": "the trip wiped me out",
+            "cn": "这趟行程把我累坏了"
+          }
+        ],
+        "sentence": {
+          "en": "After the all-night incident call, the whole team was wiped out.",
+          "cn": "通宵处理完故障后，整个团队都累垮了。"
+        },
+        "usageNotes": [
+          "这是非正式说法，多用于口语。",
+          "形容长期过劳导致身心俱疲用 burned out，不用 wiped out。"
+        ],
+        "relatedExpressions": [
+          {
+            "en": "exhausted",
+            "cn": "精疲力竭的"
+          },
+          {
+            "en": "worn out",
+            "cn": "累坏了的"
+          }
+        ],
+        "relatedNote": "exhausted 较中性；worn out 也较口语；wiped out 语气最强，有“一点力气都不剩”的感觉。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/wipe-out"
+      },
+      {
+        "label": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/wipe_out"
+      },
+      {
+        "label": "Merriam-Webster (wiped out)",
+        "url": "https://www.merriam-webster.com/dictionary/wiped-out"
+      }
+    ]
+  },
+  {
+    "word": "integral",
+    "phoneticUs": "/ˈɪn.t̬ə.ɡrəl/",
+    "pos": "adj. / n.",
+    "summary": "不可或缺的，构成整体的；内置的；（数学）积分",
+    "note": "美式有两种读法：/ˈɪn.t̬ə.ɡrəl/（数学中常用）和 /ɪnˈteɡ.rəl/，都正确。常用 an integral part of 和 integral to。相关词：integrate（整合）、integration（集成）；integrity 意思不同，指“正直；完整性”，如 data integrity（数据完整性）。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "integration",
+        "phoneticUs": "/ˌɪn.t̬əˈɡreɪ.ʃən/",
+        "cn": "整合；集成；（数学）积分法"
+      },
+      {
+        "pos": "v.",
+        "en": "integrate",
+        "phoneticUs": "/ˈɪn.t̬ə.ɡreɪt/",
+        "cn": "整合；集成；使融入"
+      },
+      {
+        "pos": "adv.",
+        "en": "integrally",
+        "cn": "不可分割地；作为整体地"
+      }
+    ],
+    "senses": [
+      {
+        "meaning": "不可或缺的；构成整体所必需的",
+        "grammar": "adj.",
+        "definition": "作为整体的重要组成部分，缺了它就不完整。",
+        "phrases": [
+          {
+            "en": "an integral part of something",
+            "cn": "某事物不可或缺的一部分"
+          },
+          {
+            "en": "be integral to something",
+            "cn": "对某事物至关重要"
+          },
+          {
+            "en": "play an integral role",
+            "cn": "发挥不可或缺的作用"
+          }
+        ],
+        "sentence": {
+          "en": "Code review is an integral part of our development process.",
+          "cn": "代码评审是我们开发流程中不可或缺的一部分。"
+        },
+        "synonyms": [
+          {
+            "en": "essential",
+            "cn": "必不可少的"
+          },
+          {
+            "en": "intrinsic",
+            "cn": "固有的；内在的"
+          },
+          {
+            "en": "fundamental",
+            "cn": "根本的"
+          }
+        ],
+        "synonymNote": "essential 最通用；intrinsic 强调本身固有的属性；integral 强调作为整体的组成部分。",
+        "antonyms": [
+          {
+            "en": "peripheral",
+            "cn": "次要的；外围的"
+          },
+          {
+            "en": "optional",
+            "cn": "可选的"
+          }
+        ],
+        "antonymNote": "peripheral 指处于边缘、不重要；optional 指可有可无。"
+      },
+      {
+        "meaning": "内置的；一体的",
+        "grammar": "adj. · before noun",
+        "definition": "作为产品的一部分包含在内，而不是单独提供。",
+        "phrases": [
+          {
+            "en": "an integral power supply",
+            "cn": "内置电源"
+          },
+          {
+            "en": "integral components",
+            "cn": "一体化部件"
+          }
+        ],
+        "sentence": {
+          "en": "The router has an integral battery, so it keeps running during short power cuts.",
+          "cn": "这台路由器内置电池，短时间断电时也能继续工作。"
+        },
+        "synonyms": [
+          {
+            "en": "built-in",
+            "cn": "内置的"
+          }
+        ],
+        "synonymNote": "built-in 是日常说法；integral 更正式，多见于产品说明。",
+        "antonyms": [
+          {
+            "en": "external",
+            "cn": "外置的"
+          },
+          {
+            "en": "detachable",
+            "cn": "可拆卸的"
+          }
+        ],
+        "antonymNote": "external 指外接的设备；detachable 指可拆下来的部件。"
+      },
+      {
+        "meaning": "（数学）积分",
+        "grammar": "n. [C] · mathematics",
+        "definition": "微积分中表示面积、累积量等的运算结果。",
+        "phrases": [
+          {
+            "en": "a definite integral",
+            "cn": "定积分"
+          },
+          {
+            "en": "an indefinite integral",
+            "cn": "不定积分"
+          },
+          {
+            "en": "calculate the integral",
+            "cn": "求积分"
+          }
+        ],
+        "sentence": {
+          "en": "The area under the curve is given by the integral of the function.",
+          "cn": "曲线下方的面积由该函数的积分求得。"
+        },
+        "synonyms": [
+          {
+            "en": "antiderivative",
+            "cn": "原函数"
+          }
+        ],
+        "synonymNote": "antiderivative 指不定积分对应的原函数，与 integral 相关但不完全相同。",
+        "antonyms": [
+          {
+            "en": "derivative",
+            "cn": "导数"
+          }
+        ],
+        "antonymNote": "积分与求导是互逆运算，所以 integral 与 derivative 形成数学上的对照。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/integral"
+      },
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/integral"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/integral"
+      }
+    ]
+  },
+  {
+    "word": "frightening",
+    "phoneticUs": "/ˈfraɪ.tən.ɪŋ/",
+    "pos": "adj.",
+    "summary": "令人恐惧的，吓人的；（速度、程度）惊人的",
+    "note": "-ing 与 -ed 形容词要区分：frightening 指“令人害怕的”（形容事物），frightened 指“感到害怕的”（形容人）。如 a frightening story 与 a frightened child。动词 frighten，名词 fright。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "fright",
+        "cn": "惊吓；恐惧"
+      },
+      {
+        "pos": "v.",
+        "en": "frighten",
+        "phoneticUs": "/ˈfraɪ.tən/",
+        "cn": "使惊吓；使害怕"
+      },
+      {
+        "pos": "adj.",
+        "en": "frightened",
+        "cn": "（人）感到害怕的"
+      },
+      {
+        "pos": "adv.",
+        "en": "frighteningly",
+        "cn": "吓人地；惊人地"
+      }
+    ],
+    "senses": [
+      {
+        "meaning": "令人恐惧的；吓人的",
+        "grammar": "adj.",
+        "definition": "使人感到害怕或紧张不安的。",
+        "phrases": [
+          {
+            "en": "a frightening experience",
+            "cn": "可怕的经历"
+          },
+          {
+            "en": "a frightening thought",
+            "cn": "令人害怕的想法"
+          },
+          {
+            "en": "find something frightening",
+            "cn": "觉得某事很可怕"
+          }
+        ],
+        "sentence": {
+          "en": "Losing all your data without a backup is a frightening experience.",
+          "cn": "没有备份而丢失所有数据是一种可怕的经历。"
+        },
+        "synonyms": [
+          {
+            "en": "scary",
+            "cn": "吓人的"
+          },
+          {
+            "en": "terrifying",
+            "cn": "极其可怕的"
+          },
+          {
+            "en": "alarming",
+            "cn": "令人担忧的"
+          }
+        ],
+        "synonymNote": "scary 更口语；terrifying 程度最强；alarming 侧重让人警觉和担忧。",
+        "antonyms": [
+          {
+            "en": "reassuring",
+            "cn": "令人安心的"
+          },
+          {
+            "en": "comforting",
+            "cn": "令人宽慰的"
+          }
+        ],
+        "antonymNote": "reassuring 指消除疑虑、让人放心；comforting 指带来安慰。"
+      },
+      {
+        "meaning": "（速度、程度）惊人的；令人担忧的",
+        "grammar": "adj.",
+        "definition": "速度、规模或程度大得惊人，让人有些不安。",
+        "phrases": [
+          {
+            "en": "at a frightening pace",
+            "cn": "以惊人的速度"
+          },
+          {
+            "en": "at a frightening rate",
+            "cn": "以惊人的速度"
+          },
+          {
+            "en": "frighteningly fast",
+            "cn": "快得吓人"
+          }
+        ],
+        "sentence": {
+          "en": "AI tools are improving at a frightening pace.",
+          "cn": "AI 工具正以惊人的速度进步。"
+        },
+        "synonyms": [
+          {
+            "en": "alarming",
+            "cn": "惊人的；令人担忧的"
+          },
+          {
+            "en": "staggering",
+            "cn": "惊人的"
+          }
+        ],
+        "synonymNote": "alarming 强调让人担忧；staggering 强调数量或程度大得惊人，不一定带负面情绪。",
+        "antonyms": [
+          {
+            "en": "gradual",
+            "cn": "逐渐的"
+          },
+          {
+            "en": "modest",
+            "cn": "适度的"
+          }
+        ],
+        "antonymNote": "gradual 与惊人的速度相对；modest 与惊人的规模、程度相对。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/frightening"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/frightening"
+      }
+    ]
+  },
+  {
+    "word": "potential",
+    "phoneticUs": "/poʊˈten.ʃəl/",
+    "pos": "adj. / n.",
+    "summary": "潜在的，可能的；潜力，潜能；可能性",
+    "note": "形容词放在名词前，如 potential customers；名词常见 have potential（有潜力）和 the potential for / to do something（有……的可能）。副词 potentially（可能地）很常用，如 potentially dangerous。",
+    "forms": [
+      {
+        "pos": "adv.",
+        "en": "potentially",
+        "cn": "可能地；潜在地"
+      }
+    ],
+    "senses": [
+      {
+        "meaning": "潜在的；可能的",
+        "grammar": "adj. · before noun",
+        "definition": "现在还不是，但将来有可能成为或发生的。",
+        "phrases": [
+          {
+            "en": "potential customers",
+            "cn": "潜在客户"
+          },
+          {
+            "en": "potential risks",
+            "cn": "潜在风险"
+          },
+          {
+            "en": "a potential problem",
+            "cn": "可能出现的问题"
+          },
+          {
+            "en": "potential candidates",
+            "cn": "可能的候选人"
+          }
+        ],
+        "sentence": {
+          "en": "We need to flag potential security risks before the release.",
+          "cn": "我们需要在发布前标出潜在的安全风险。"
+        },
+        "synonyms": [
+          {
+            "en": "possible",
+            "cn": "可能的"
+          },
+          {
+            "en": "prospective",
+            "cn": "预期的；未来的"
+          }
+        ],
+        "synonymNote": "possible 最通用；prospective 多用于人，如 prospective employees（未来的员工）；potential 强调“有可能成为”。",
+        "antonyms": [
+          {
+            "en": "actual",
+            "cn": "实际的"
+          },
+          {
+            "en": "existing",
+            "cn": "现有的"
+          }
+        ],
+        "antonymNote": "actual 和 existing 指已经存在的，与“尚未成为现实的潜在可能”相对，如 potential customers 与 existing customers。"
+      },
+      {
+        "meaning": "潜力；潜能",
+        "grammar": "n. [U]",
+        "definition": "某人或某物尚未完全发挥、将来可以发展出的能力或品质。",
+        "phrases": [
+          {
+            "en": "have potential",
+            "cn": "有潜力"
+          },
+          {
+            "en": "show great potential",
+            "cn": "展现出巨大潜力"
+          },
+          {
+            "en": "reach your full potential",
+            "cn": "充分发挥潜能"
+          },
+          {
+            "en": "untapped potential",
+            "cn": "尚未开发的潜力"
+          }
+        ],
+        "sentence": {
+          "en": "The prototype is rough, but it has huge potential.",
+          "cn": "这个原型还很粗糙，但潜力巨大。"
+        },
+        "synonyms": [
+          {
+            "en": "promise",
+            "cn": "前途；希望"
+          },
+          {
+            "en": "capability",
+            "cn": "能力"
+          }
+        ],
+        "synonymNote": "promise 也可表示“有前途”，如 show promise；capability 指已经具备的能力，potential 指尚待发挥的能力。",
+        "antonyms": [],
+        "antonymNote": "这个义项没有自然的反义词；说“没有潜力”可以用 have no potential。"
+      },
+      {
+        "meaning": "可能性",
+        "grammar": "n. [U] · the potential for / to do sth",
+        "definition": "某事发生或发展的可能性，可以是好事，也可以是坏事。",
+        "phrases": [
+          {
+            "en": "the potential for growth",
+            "cn": "增长的可能性"
+          },
+          {
+            "en": "the potential for misuse",
+            "cn": "被滥用的可能"
+          },
+          {
+            "en": "have the potential to do something",
+            "cn": "有可能做某事"
+          }
+        ],
+        "sentence": {
+          "en": "Any admin tool has the potential for misuse.",
+          "cn": "任何管理工具都有被滥用的可能。"
+        },
+        "synonyms": [
+          {
+            "en": "possibility",
+            "cn": "可能性"
+          },
+          {
+            "en": "risk",
+            "cn": "风险"
+          }
+        ],
+        "synonymNote": "possibility 较中性；risk 只指坏事发生的可能；potential 可指好的或坏的可能。",
+        "antonyms": [],
+        "antonymNote": "这个义项没有自然的反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/potential"
+      },
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/potential_1"
+      }
+    ]
+  },
+  {
+    "word": "critical",
+    "phoneticUs": "/ˈkrɪt̬.ɪ.kəl/",
+    "pos": "adj.",
+    "summary": "关键的；批评的，挑剔的；危急的；批判性的",
+    "note": "义项要看搭配：critical to 是“对……至关重要”，critical of 是“批评……”。技术语境常见 critical path（关键路径）、mission-critical（关键任务的）、a critical bug（严重 bug）。相关词：critic（评论家）、criticize（批评）、criticism（批评）。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "critic",
+        "phoneticUs": "/ˈkrɪt̬.ɪk/",
+        "cn": "批评者；评论家"
+      },
+      {
+        "pos": "n.",
+        "en": "criticism",
+        "phoneticUs": "/ˈkrɪt̬.ɪ.sɪ.zəm/",
+        "cn": "批评；评论"
+      },
+      {
+        "pos": "v.",
+        "en": "criticize",
+        "phoneticUs": "/ˈkrɪt̬.ɪ.saɪz/",
+        "cn": "批评；评论"
+      },
+      {
+        "pos": "adv.",
+        "en": "critically",
+        "cn": "批判地；严重地；关键地"
+      }
+    ],
+    "senses": [
+      {
+        "meaning": "关键的；至关重要的",
+        "grammar": "adj.",
+        "definition": "对结果有决定性影响、非常重要的。",
+        "phrases": [
+          {
+            "en": "be critical to something",
+            "cn": "对某事至关重要"
+          },
+          {
+            "en": "a critical bug",
+            "cn": "严重的 bug"
+          },
+          {
+            "en": "the critical path",
+            "cn": "关键路径"
+          },
+          {
+            "en": "mission-critical systems",
+            "cn": "关键任务系统"
+          }
+        ],
+        "sentence": {
+          "en": "Fast rollback is critical to a safe release process.",
+          "cn": "快速回滚对于安全的发布流程至关重要。"
+        },
+        "synonyms": [
+          {
+            "en": "crucial",
+            "cn": "关键的"
+          },
+          {
+            "en": "vital",
+            "cn": "至关重要的"
+          },
+          {
+            "en": "essential",
+            "cn": "必不可少的"
+          }
+        ],
+        "synonymNote": "crucial 强调决定成败的关键；vital 强调生死攸关般的重要；critical 常用于技术和管理语境。",
+        "antonyms": [
+          {
+            "en": "minor",
+            "cn": "次要的"
+          },
+          {
+            "en": "non-critical",
+            "cn": "非关键的"
+          }
+        ],
+        "antonymNote": "minor 指影响小；non-critical 常用于技术语境，如 non-critical services。"
+      },
+      {
+        "meaning": "批评的；挑剔的",
+        "grammar": "adj. · critical of",
+        "definition": "指出缺点或表示不赞成的。",
+        "phrases": [
+          {
+            "en": "be critical of something",
+            "cn": "对某事持批评态度"
+          },
+          {
+            "en": "critical feedback",
+            "cn": "批评性反馈"
+          },
+          {
+            "en": "highly critical",
+            "cn": "强烈批评的"
+          }
+        ],
+        "sentence": {
+          "en": "The postmortem was critical of how the alert was handled.",
+          "cn": "事后复盘报告批评了这次告警的处理方式。"
+        },
+        "synonyms": [
+          {
+            "en": "disapproving",
+            "cn": "不赞成的"
+          },
+          {
+            "en": "judgmental",
+            "cn": "爱评判的"
+          }
+        ],
+        "synonymNote": "disapproving 表示不赞同的态度；judgmental 带贬义，指动不动就评判别人。",
+        "antonyms": [
+          {
+            "en": "supportive",
+            "cn": "支持的"
+          },
+          {
+            "en": "complimentary",
+            "cn": "赞扬的"
+          }
+        ],
+        "antonymNote": "supportive 指支持、鼓励；complimentary 指称赞。"
+      },
+      {
+        "meaning": "危急的；严重的",
+        "grammar": "adj.",
+        "definition": "情况非常危险或严重，可能马上变坏。",
+        "phrases": [
+          {
+            "en": "in critical condition",
+            "cn": "病情危急"
+          },
+          {
+            "en": "a critical situation",
+            "cn": "危急的局面"
+          },
+          {
+            "en": "reach a critical level",
+            "cn": "达到危险水平"
+          }
+        ],
+        "sentence": {
+          "en": "Disk usage reached a critical level overnight.",
+          "cn": "一夜之间，磁盘使用率达到了危险水平。"
+        },
+        "synonyms": [
+          {
+            "en": "serious",
+            "cn": "严重的"
+          },
+          {
+            "en": "dire",
+            "cn": "极其严重的"
+          }
+        ],
+        "synonymNote": "serious 是通用的“严重”；dire 语气更重，常说 dire consequences。",
+        "antonyms": [
+          {
+            "en": "stable",
+            "cn": "稳定的"
+          }
+        ],
+        "antonymNote": "stable 常与 critical 对照，如病情 in stable condition。"
+      },
+      {
+        "meaning": "批判性的；评论性的",
+        "grammar": "adj. · before noun",
+        "definition": "经过仔细分析和判断的；与文艺评论有关的。",
+        "phrases": [
+          {
+            "en": "critical thinking",
+            "cn": "批判性思维"
+          },
+          {
+            "en": "a critical analysis",
+            "cn": "批判性分析"
+          },
+          {
+            "en": "critical acclaim",
+            "cn": "评论界的赞誉"
+          }
+        ],
+        "sentence": {
+          "en": "Critical thinking matters more than memorizing syntax.",
+          "cn": "批判性思维比死记语法更重要。"
+        },
+        "synonyms": [
+          {
+            "en": "analytical",
+            "cn": "分析性的"
+          }
+        ],
+        "synonymNote": "analytical 强调分析能力；critical 强调审视、质疑和判断。",
+        "antonyms": [
+          {
+            "en": "uncritical",
+            "cn": "不加批判的"
+          }
+        ],
+        "antonymNote": "uncritical 指不加思考就接受，如 uncritical acceptance。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/critical"
+      },
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/critical"
+      }
+    ]
+  },
+  {
+    "word": "exponential leap",
+    "type": "phrase",
+    "phoneticUs": "/ˌek.spəˈnen.ʃəl ˈliːp/",
+    "pos": "adj. + noun",
+    "summary": "指数级飞跃；巨大的跃升",
+    "note": "exponential 本义是数学上的“指数的”，日常常被用来泛指“极快的、急剧的”增长。一些写作指南认为，变化不是真正的指数级时这样用不够严谨。leap 作名词指“飞跃；跃升”。",
+    "senses": [
+      {
+        "meaning": "指数级飞跃；巨大的跃升",
+        "grammar": "",
+        "definition": "某方面在短时间内出现极大、远超以往的进步或增长。",
+        "structure": "an exponential leap in + noun; make / take an exponential leap (forward)",
+        "phrases": [
+          {
+            "en": "an exponential leap in performance",
+            "cn": "性能的指数级提升"
+          },
+          {
+            "en": "an exponential leap in capability",
+            "cn": "能力的巨大飞跃"
+          },
+          {
+            "en": "make an exponential leap forward",
+            "cn": "实现巨大的飞跃"
+          }
+        ],
+        "sentence": {
+          "en": "The new model represents an exponential leap in reasoning ability.",
+          "cn": "新模型在推理能力上实现了巨大的飞跃。"
+        },
+        "usageNotes": [
+          "leap 是可数名词，用 an exponential leap；后接 in + 名词说明哪方面提升。",
+          "exponential 重音在 -nen-；副词 exponentially 常见于 grow exponentially（呈指数增长）。",
+          "leap 作动词的过去式可用 leaped（美式常用）或 leapt。"
+        ],
+        "relatedExpressions": [
+          {
+            "en": "quantum leap",
+            "cn": "巨大飞跃；突破性进展"
+          },
+          {
+            "en": "exponential growth",
+            "cn": "指数级增长"
+          },
+          {
+            "en": "a giant leap",
+            "cn": "巨大的飞跃"
+          },
+          {
+            "en": "step change",
+            "cn": "跨越式变化"
+          }
+        ],
+        "relatedNote": "quantum leap 强调突然的重大突破；exponential growth 强调持续加速的增长；step change 多见于商务语境，指一次性的明显提升。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/exponential"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/exponential"
+      },
+      {
+        "label": "Merriam-Webster (quantum leap)",
+        "url": "https://www.merriam-webster.com/dictionary/quantum%20leap"
+      }
+    ]
+  },
+  {
+    "word": "self-declared referee",
+    "type": "phrase",
+    "phoneticUs": "/ˌself.dɪˈklerd ˌref.əˈriː/",
+    "pos": "adj. + noun",
+    "summary": "自封的裁判；自命为评判者的人",
+    "note": "self-declared 意为“自称的、自封的”，暗示没有得到他人认可，常带讽刺意味。referee 的重音在最后一个音节 -ree。",
+    "senses": [
+      {
+        "meaning": "自封的裁判；自命为评判者的人",
+        "grammar": "",
+        "definition": "没有被任何人授权，却主动出来评判他人对错、裁决争端的人或机构。",
+        "structure": "a / the self-declared + noun (referee / expert / leader); act as a self-declared referee of + noun",
+        "phrases": [
+          {
+            "en": "the self-declared referee of the debate",
+            "cn": "这场争论的自封裁判"
+          },
+          {
+            "en": "act as a self-declared referee",
+            "cn": "以自封裁判的身份行事"
+          },
+          {
+            "en": "a self-declared expert",
+            "cn": "自封的专家"
+          }
+        ],
+        "sentence": {
+          "en": "He set himself up as the self-declared referee of every code-style argument.",
+          "cn": "每次争论代码风格，他都自封为裁判。"
+        },
+        "usageNotes": [
+          "self-declared 可以替换后面的名词，如 a self-declared genius（自称天才）。",
+          "体育中 referee 用于足球、篮球、拳击等；网球、棒球的裁判叫 umpire。",
+          "referee 也可指学术论文的审稿人，英式英语里还可指求职推荐人。"
+        ],
+        "relatedExpressions": [
+          {
+            "en": "self-appointed judge",
+            "cn": "自封的评判者"
+          },
+          {
+            "en": "self-proclaimed expert",
+            "cn": "自称的专家"
+          },
+          {
+            "en": "arbiter",
+            "cn": "仲裁者；裁决者"
+          },
+          {
+            "en": "gatekeeper",
+            "cn": "把关人"
+          }
+        ],
+        "relatedNote": "self-appointed 强调自己任命自己；self-proclaimed 强调自己宣称；arbiter 较正式，指有权或被公认可以做裁决的人；gatekeeper 指控制准入的把关人。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/self-declared"
+      },
+      {
+        "label": "Vocabulary.com (self-proclaimed)",
+        "url": "https://www.vocabulary.com/dictionary/self-proclaimed"
+      },
+      {
+        "label": "Merriam-Webster (referee)",
+        "url": "https://www.merriam-webster.com/dictionary/referee"
+      }
+    ]
+  },
+  {
+    "word": "dizzy",
+    "phoneticUs": "/ˈdɪz.i/",
+    "pos": "adj.",
+    "summary": "头晕的，眩晕的；（速度、高度）令人眼花缭乱的",
+    "note": "形容人“头晕”用 dizzy；形容事物“令人眼花缭乱”更常用 dizzying，如 a dizzying array of options（多得让人眼花缭乱的选项）。名词 dizziness（头晕）。dizzy 形容人时还有“糊涂、轻率”的旧用法。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "dizziness",
+        "cn": "头晕；眩晕"
+      },
+      {
+        "pos": "adj.",
+        "en": "dizzying",
+        "cn": "令人眼花缭乱的；令人眩晕的"
+      },
+      {
+        "pos": "adv.",
+        "en": "dizzily",
+        "cn": "头晕目眩地"
+      }
+    ],
+    "senses": [
+      {
+        "meaning": "头晕的；眩晕的",
+        "grammar": "adj.",
+        "definition": "感觉周围在旋转、站不稳，好像要摔倒。",
+        "phrases": [
+          {
+            "en": "feel dizzy",
+            "cn": "感到头晕"
+          },
+          {
+            "en": "a dizzy spell",
+            "cn": "一阵头晕"
+          },
+          {
+            "en": "make someone dizzy",
+            "cn": "让某人头晕"
+          }
+        ],
+        "sentence": {
+          "en": "I felt dizzy after staring at the screen for ten hours.",
+          "cn": "盯着屏幕十个小时后，我感到头晕。"
+        },
+        "synonyms": [
+          {
+            "en": "lightheaded",
+            "cn": "头晕的；头重脚轻的"
+          },
+          {
+            "en": "giddy",
+            "cn": "头晕的；（因兴奋）飘飘然的"
+          }
+        ],
+        "synonymNote": "lightheaded 常指快要晕倒的感觉；giddy 还可表示兴奋得飘飘然；dizzy 强调天旋地转的感觉。",
+        "antonyms": [
+          {
+            "en": "steady",
+            "cn": "稳的"
+          },
+          {
+            "en": "clear-headed",
+            "cn": "头脑清醒的"
+          }
+        ],
+        "antonymNote": "steady 指站得稳；clear-headed 指头脑清醒，都只是语境对照。"
+      },
+      {
+        "meaning": "（速度、高度）令人眼花缭乱的；令人眩晕的",
+        "grammar": "adj. · before noun",
+        "definition": "速度极快、高度极高或数量极多，让人难以跟上。",
+        "phrases": [
+          {
+            "en": "at a dizzy pace",
+            "cn": "以令人眼花缭乱的速度"
+          },
+          {
+            "en": "the dizzy heights of success",
+            "cn": "成功的巅峰"
+          },
+          {
+            "en": "a dizzying array of choices",
+            "cn": "令人眼花缭乱的选择"
+          }
+        ],
+        "sentence": {
+          "en": "New JavaScript frameworks appeared at a dizzy pace in the 2010s.",
+          "cn": "2010 年代，新的 JavaScript 框架层出不穷，令人眼花缭乱。"
+        },
+        "synonyms": [
+          {
+            "en": "dizzying",
+            "cn": "令人眼花缭乱的"
+          },
+          {
+            "en": "breakneck",
+            "cn": "极快的；飞速的"
+          }
+        ],
+        "synonymNote": "dizzying 比 dizzy 更常用来形容事物；breakneck 常说 at breakneck speed，强调速度快到危险。",
+        "antonyms": [
+          {
+            "en": "leisurely",
+            "cn": "从容不迫的"
+          },
+          {
+            "en": "gradual",
+            "cn": "逐渐的"
+          }
+        ],
+        "antonymNote": "leisurely 和 gradual 在速度上与之对照。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/dizzy"
+      },
+      {
+        "label": "Vocabulary.com",
+        "url": "https://www.vocabulary.com/dictionary/dizzy"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/dizzy"
+      }
+    ]
+  },
+  {
+    "word": "hinge point",
+    "type": "phrase",
+    "phoneticUs": "/ˈhɪndʒ ˌpɔɪnt/",
+    "pos": "noun + noun",
+    "summary": "关键转折点；关键节点",
+    "note": "hinge 本义是“铰链”，门绕着它转动。hinge point 比喻事情走向所系的关键节点，不是词典里的固定词条，而是由这个比喻形成的搭配。相关短语动词 hinge on / upon something 表示“完全取决于”。",
+    "senses": [
+      {
+        "meaning": "关键转折点；关键节点",
+        "grammar": "",
+        "definition": "事情的发展方向由此改变，或整体结果取决于它的那个时刻或环节。",
+        "structure": "a / the hinge point in / for + noun; be a hinge point",
+        "phrases": [
+          {
+            "en": "a hinge point in history",
+            "cn": "历史的转折点"
+          },
+          {
+            "en": "a hinge point for the industry",
+            "cn": "这个行业的转折点"
+          },
+          {
+            "en": "the hinge point of the argument",
+            "cn": "论证的关键节点"
+          }
+        ],
+        "sentence": {
+          "en": "The launch of the iPhone was a hinge point for the mobile industry.",
+          "cn": "iPhone 的发布是移动行业的一个转折点。"
+        },
+        "usageNotes": [
+          "hinge point 是可数名词，单数要加冠词。",
+          "hinge on + 名词或 wh- 从句，表示“取决于”：The deal hinges on the final price。",
+          "在工程语境中，hinge point 也可指字面意义的“铰接点”。"
+        ],
+        "relatedExpressions": [
+          {
+            "en": "turning point",
+            "cn": "转折点"
+          },
+          {
+            "en": "inflection point",
+            "cn": "拐点"
+          },
+          {
+            "en": "pivotal moment",
+            "cn": "关键时刻"
+          },
+          {
+            "en": "tipping point",
+            "cn": "临界点"
+          }
+        ],
+        "relatedNote": "turning point 是最常用的“转折点”；inflection point 来自数学，商业和科技语境常用；tipping point 指量变积累到引发质变的临界点；pivotal moment 强调关键时刻。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Oxford (hinge on)",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/hinge-on"
+      },
+      {
+        "label": "Britannica Learner's (hinge)",
+        "url": "https://learnersdictionary.com/definition/hinge"
+      }
+    ]
+  },
+  {
+    "word": "prophet",
+    "phoneticUs": "/ˈprɑː.fɪt/",
+    "pos": "n.",
+    "summary": "先知；预言者，（新思想的）倡导者",
+    "note": "prophet 与 profit（利润）读音相同，都是 /ˈprɑː.fɪt/，靠拼写区分。相关词：prophecy /ˈprɑː.fə.si/（预言，名词）、prophesy /ˈprɑː.fə.saɪ/（预言，动词）、prophetic（有预见性的）。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "prophecy",
+        "phoneticUs": "/ˈprɑː.fə.si/",
+        "cn": "预言"
+      },
+      {
+        "pos": "v.",
+        "en": "prophesy",
+        "phoneticUs": "/ˈprɑː.fə.saɪ/",
+        "cn": "预言"
+      },
+      {
+        "pos": "adj.",
+        "en": "prophetic",
+        "phoneticUs": "/prəˈfet̬.ɪk/",
+        "cn": "有预见性的；先知的"
+      }
+    ],
+    "senses": [
+      {
+        "meaning": "先知",
+        "grammar": "n. [C]",
+        "definition": "宗教中被认为受神启示、传达神意或预言未来的人。the Prophet（大写）在伊斯兰教中特指穆罕默德。",
+        "phrases": [
+          {
+            "en": "an Old Testament prophet",
+            "cn": "《旧约》中的先知"
+          },
+          {
+            "en": "the Prophet",
+            "cn": "（伊斯兰教）先知穆罕默德"
+          }
+        ],
+        "sentence": {
+          "en": "In the story, the prophet warns the king of a coming famine.",
+          "cn": "故事里，先知警告国王饥荒即将来临。"
+        },
+        "synonyms": [
+          {
+            "en": "seer",
+            "cn": "预言家；先知"
+          },
+          {
+            "en": "oracle",
+            "cn": "神谕；圣贤"
+          }
+        ],
+        "synonymNote": "seer 较文学化；oracle 原指传达神谕的人或地方，也比喻权威的智者。",
+        "antonyms": [],
+        "antonymNote": "这个义项没有自然的反义词。"
+      },
+      {
+        "meaning": "预言者；（新思想的）倡导者",
+        "grammar": "n. [C]",
+        "definition": "预言未来趋势的人，或积极宣扬某种新思想、新技术的人。",
+        "phrases": [
+          {
+            "en": "a prophet of doom",
+            "cn": "总预言坏事的人"
+          },
+          {
+            "en": "a prophet of the digital age",
+            "cn": "数字时代的预言家"
+          },
+          {
+            "en": "tech prophets",
+            "cn": "科技预言家"
+          }
+        ],
+        "sentence": {
+          "en": "Early internet prophets predicted that every business would move online.",
+          "cn": "早期的互联网预言家曾预测，所有企业都会转到线上。"
+        },
+        "synonyms": [
+          {
+            "en": "forecaster",
+            "cn": "预测者"
+          },
+          {
+            "en": "visionary",
+            "cn": "有远见的人"
+          }
+        ],
+        "synonymNote": "forecaster 多指基于数据做预测的人，如天气预报员；visionary 强调有远见，带褒义；prophet 用于非宗教语境时常带一点夸张或讽刺。",
+        "antonyms": [
+          {
+            "en": "skeptic",
+            "cn": "怀疑论者"
+          }
+        ],
+        "antonymNote": "在新思想、新技术的语境中，宣扬者与 skeptic（怀疑者）形成对照，不是严格反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/prophet"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/prophet"
+      },
+      {
+        "label": "Merriam-Webster (prophet of doom)",
+        "url": "https://www.merriam-webster.com/dictionary/prophet%20of%20doom"
+      }
+    ]
+  },
+  {
+    "word": "embody its contradiction",
+    "type": "pattern",
+    "phoneticUs": "/ɪmˈbɑː.di ɪts ˌkɑːn.trəˈdɪk.ʃən/",
+    "pos": "v. + obj.",
+    "summary": "体现（某事物）自身的矛盾",
+    "note": "embody 意为“具体体现；是……的化身”；contradiction 意为“矛盾”。its 指代前文提到的事物，表示某人或某物本身就把那个事物的矛盾集中表现了出来。常见变体是复数 embody its contradictions 或 embody the contradictions of something。",
+    "senses": [
+      {
+        "meaning": "体现（某事物）自身的矛盾",
+        "grammar": "",
+        "definition": "某人或某物身上同时存在对立的特征，正好集中反映出所属事物、时代或体系内部的矛盾。",
+        "structure": "somebody / something + embody / embodies + its (own) contradiction(s); embody the contradictions of + noun",
+        "phrases": [
+          {
+            "en": "embody its contradictions",
+            "cn": "体现其自身的矛盾"
+          },
+          {
+            "en": "embody the contradictions of modern life",
+            "cn": "体现现代生活的种种矛盾"
+          },
+          {
+            "en": "embody a contradiction",
+            "cn": "体现一种矛盾"
+          }
+        ],
+        "sentence": {
+          "en": "The company embodies its contradiction: it preaches open source but keeps its best tools closed.",
+          "cn": "这家公司本身就体现了它的矛盾：一边宣扬开源，一边把最好的工具闭源。"
+        },
+        "usageNotes": [
+          "its 必须指代前文出现过的事物，也可换成 the contradictions of + 名词，把指代对象说清楚。",
+          "contradiction 可数，表示具体的矛盾，常用复数 contradictions。",
+          "embody 是及物动词，主语为单数时用 embodies，过去式是 embodied。"
+        ],
+        "relatedExpressions": [
+          {
+            "en": "personify",
+            "cn": "是……的化身"
+          },
+          {
+            "en": "epitomize",
+            "cn": "是……的典型"
+          },
+          {
+            "en": "a living contradiction",
+            "cn": "活生生的矛盾体"
+          },
+          {
+            "en": "paradox",
+            "cn": "悖论；自相矛盾的人或事"
+          }
+        ],
+        "relatedNote": "personify 和 epitomize 都表示“体现；是……的典型”，但通常接正面或中性的品质，如 epitomize good design；a living contradiction 直接把人或物称为矛盾体；paradox 指表面矛盾、实则可能成立的情况。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster (embody)",
+        "url": "https://www.merriam-webster.com/dictionary/embody"
+      },
+      {
+        "label": "Dictionary.com (embody)",
+        "url": "https://www.dictionary.com/browse/embody"
+      },
+      {
+        "label": "Merriam-Webster (contradiction)",
+        "url": "https://www.merriam-webster.com/dictionary/contradiction"
+      }
+    ]
+  },
+  {
+    "word": "atmosphere",
+    "phoneticUs": "/ˈæt.mə.sfɪr/",
+    "pos": "n.",
+    "summary": "气氛，氛围；大气（层）",
+    "note": "重音在第一个音节 at-。表示“气氛”时常说 the atmosphere in/at + 地点，或 an atmosphere of + 名词（如 an atmosphere of trust）。不可数用法 have a lot of atmosphere 指“很有情调、很有感染力”。形容词 atmospheric（大气的；有氛围感的）。",
+    "forms": [
+      {
+        "pos": "adj.",
+        "en": "atmospheric",
+        "phoneticUs": "/ˌæt.məsˈfer.ɪk/",
+        "cn": "大气的；有氛围感的"
+      }
+    ],
+    "senses": [
+      {
+        "meaning": "气氛；氛围",
+        "grammar": "n. [C, usually singular]",
+        "definition": "某个地方、群体或场合给人的整体感觉和情绪。",
+        "phrases": [
+          {
+            "en": "a relaxed atmosphere",
+            "cn": "轻松的氛围"
+          },
+          {
+            "en": "a tense atmosphere",
+            "cn": "紧张的气氛"
+          },
+          {
+            "en": "the atmosphere in the office",
+            "cn": "办公室里的气氛"
+          },
+          {
+            "en": "an atmosphere of trust",
+            "cn": "信任的氛围"
+          },
+          {
+            "en": "create a friendly atmosphere",
+            "cn": "营造友好的氛围"
+          }
+        ],
+        "sentence": {
+          "en": "The atmosphere in the office changed after the layoffs were announced.",
+          "cn": "裁员消息公布后，办公室里的气氛变了。"
+        },
+        "synonyms": [
+          {
+            "en": "mood",
+            "cn": "情绪；气氛"
+          },
+          {
+            "en": "vibe",
+            "cn": "（口语）感觉；氛围"
+          },
+          {
+            "en": "ambience",
+            "cn": "（场所的）环境氛围"
+          }
+        ],
+        "synonymNote": "mood 偏向人的情绪或群体的情绪；vibe 很口语；ambience 多指餐厅、酒店等场所的装饰、灯光营造出的氛围；atmosphere 最通用。",
+        "antonyms": [],
+        "antonymNote": "表示氛围的名词没有自然的反义词，通常用形容词区分，如 relaxed 与 tense。"
+      },
+      {
+        "meaning": "大气（层）；空气",
+        "grammar": "n. [C, usually singular]",
+        "definition": "包围地球或其他星球的气体层；也可指某个空间里的空气。",
+        "phrases": [
+          {
+            "en": "the earth's atmosphere",
+            "cn": "地球的大气层"
+          },
+          {
+            "en": "release CO2 into the atmosphere",
+            "cn": "向大气中排放二氧化碳"
+          },
+          {
+            "en": "the upper atmosphere",
+            "cn": "高层大气"
+          }
+        ],
+        "sentence": {
+          "en": "Data centers release large amounts of heat and carbon into the atmosphere.",
+          "cn": "数据中心向大气中排放大量的热量和碳。"
+        },
+        "synonyms": [
+          {
+            "en": "air",
+            "cn": "空气"
+          }
+        ],
+        "synonymNote": "air 是日常说的“空气”；atmosphere 强调包围星球的整个气体层，多用于科学语境。",
+        "antonyms": [
+          {
+            "en": "outer space",
+            "cn": "外太空"
+          }
+        ],
+        "antonymNote": "不是严格反义词；outer space 指大气层以外的空间，二者在位置上形成对照。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/atmosphere"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/atmosphere"
+      },
+      {
+        "label": "Wiktionary",
+        "url": "https://en.wiktionary.org/wiki/atmosphere"
+      }
+    ]
+  },
+  {
+    "word": "tense work environment",
+    "type": "phrase",
+    "phoneticUs": "/ˌtens ˈwɝːk ɪnˌvaɪ.rən.mənt/",
+    "pos": "adj. + noun",
+    "summary": "紧张的工作环境；气氛压抑的职场",
+    "note": "tense 本义是“绷紧的”，形容气氛时指人与人之间关系紧绷、大家不敢放松。别和名词 tense（时态）混淆。work environment 指工作中的整体环境和氛围，与之前学的 workplace（工作场所）意思接近。",
+    "senses": [
+      {
+        "meaning": "紧张的工作环境；气氛压抑的职场",
+        "grammar": "",
+        "definition": "同事之间关系紧绷、压力大或冲突多，让人难以放松的工作氛围。",
+        "structure": "a tense + work environment / atmosphere / meeting; the work environment is / feels / becomes tense",
+        "phrases": [
+          {
+            "en": "create a tense work environment",
+            "cn": "造成紧张的工作环境"
+          },
+          {
+            "en": "work in a tense environment",
+            "cn": "在紧张的环境中工作"
+          },
+          {
+            "en": "the atmosphere became tense",
+            "cn": "气氛变得紧张"
+          },
+          {
+            "en": "a tense meeting",
+            "cn": "气氛紧张的会议"
+          }
+        ],
+        "sentence": {
+          "en": "Constant deadline pressure and blame created a tense work environment.",
+          "cn": "持续的截止日期压力和相互指责造成了紧张的工作环境。"
+        },
+        "usageNotes": [
+          "tense 作形容词既可放在名词前（a tense meeting），也可放在系动词后（The meeting was tense）。",
+          "tense 形容人时表示“紧张、放不开”，如 He looked tense；形容场合时表示“气氛紧张”。",
+          "work environment 是可数名词，单数前要加冠词：a tense work environment / the work environment。"
+        ],
+        "relatedExpressions": [
+          {
+            "en": "stressful work environment",
+            "cn": "压力很大的工作环境"
+          },
+          {
+            "en": "toxic work environment",
+            "cn": "有害的职场环境"
+          },
+          {
+            "en": "high-pressure environment",
+            "cn": "高压环境"
+          },
+          {
+            "en": "relaxed / supportive work environment",
+            "cn": "轻松 / 互相支持的工作环境"
+          }
+        ],
+        "relatedNote": "stressful 强调工作本身带来压力；tense 强调人际关系和气氛的紧绷；toxic 语气最重，指充满排挤、刁难或不公、损害身心的环境；relaxed、supportive 是相反的积极说法。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/tense"
+      },
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/tense_1"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/tense"
+      }
+    ]
+  },
+  {
     "word": "premise",
     "phoneticUs": "/ˈprem.ɪs/",
     "pos": "n.",
     "summary": "前提，假设；（premises）房屋及其场地，营业场所",
     "note": "单数 premise 是“前提”；复数 premises 除了指“多个前提”，还常指“房屋及其所在场地”，这个义项总用复数。技术语境中 on-premises（常简写 on-prem）指“本地部署”，与 cloud（云端）相对；口语里也常见 on-premise 的写法。",
+    "forms": [
+      {
+        "pos": "v.",
+        "en": "be premised on",
+        "cn": "以……为前提"
+      }
+    ],
     "senses": [
       {
         "meaning": "前提；假设",
@@ -315,6 +2251,26 @@
     "pos": "v.",
     "summary": "推测，假定；冒昧（做某事）",
     "note": "presume 与 assume 都可表示“假定”：presume 通常有一定依据，把握较大；assume 可以没什么依据。相关词：presumably（大概，可能）、presumption（推定；冒昧）、presumptuous（自以为是的；冒昧的）。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "presumption",
+        "phoneticUs": "/prɪˈzʌmp.ʃən/",
+        "cn": "推定；假定；冒昧"
+      },
+      {
+        "pos": "adj.",
+        "en": "presumptuous",
+        "phoneticUs": "/prɪˈzʌmp.tʃu.əs/",
+        "cn": "自以为是的；冒昧的"
+      },
+      {
+        "pos": "adv.",
+        "en": "presumably",
+        "phoneticUs": "/prɪˈzuː.mə.bli/",
+        "cn": "大概；想必"
+      }
+    ],
     "senses": [
       {
         "meaning": "推测；假定；认为",
@@ -594,6 +2550,20 @@
     "pos": "n.",
     "summary": "抗议者；示威者",
     "note": "也拼作 protestor，但 protester 更常见。美式也常读 /ˈproʊ.tes.tɚ/。动词 protest 重音在后 /prəˈtest/，名词 protest 重音在前 /ˈproʊ.test/。美式英语可直接说 protest the decision，英式更常说 protest against something。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "protest",
+        "phoneticUs": "/ˈproʊ.test/",
+        "cn": "抗议；抗议活动"
+      },
+      {
+        "pos": "v.",
+        "en": "protest",
+        "phoneticUs": "/prəˈtest/",
+        "cn": "抗议；反对"
+      }
+    ],
     "senses": [
       {
         "meaning": "抗议者；示威者",
@@ -738,6 +2708,36 @@
     "pos": "v.",
     "summary": "构想，想出；设想，想象；怀孕",
     "note": "拼写注意 c 后面是 ei：conceive，同类还有 receive、deceive。相关词：concept（概念）、conception（构想；受孕）、conceivable（可想象的）、inconceivable（不可思议的）。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "concept",
+        "phoneticUs": "/ˈkɑːn.sept/",
+        "cn": "概念"
+      },
+      {
+        "pos": "n.",
+        "en": "conception",
+        "phoneticUs": "/kənˈsep.ʃən/",
+        "cn": "构想；概念；受孕"
+      },
+      {
+        "pos": "adj.",
+        "en": "conceivable",
+        "phoneticUs": "/kənˈsiː.və.bəl/",
+        "cn": "可以想象的；可能的"
+      },
+      {
+        "pos": "adj.",
+        "en": "inconceivable",
+        "cn": "不可思议的；难以想象的"
+      },
+      {
+        "pos": "adv.",
+        "en": "conceivably",
+        "cn": "可以想象地；有可能"
+      }
+    ],
     "senses": [
       {
         "meaning": "构想；想出（计划、主意）",
@@ -861,6 +2861,19 @@
     "pos": "adj.",
     "summary": "深刻的，巨大的；深奥的，有见地的；（感情）深切的",
     "note": "profound 来自拉丁语 profundus（深的），核心意思是“深”：影响深远、思想深刻、感情深切。副词 profoundly（深刻地；极其），名词 profundity（深刻；深奥）。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "profundity",
+        "phoneticUs": "/prəˈfʌn.də.t̬i/",
+        "cn": "深刻；深奥"
+      },
+      {
+        "pos": "adv.",
+        "en": "profoundly",
+        "cn": "深刻地；极其"
+      }
+    ],
     "senses": [
       {
         "meaning": "深刻的；巨大的（影响、变化）",
@@ -1019,6 +3032,13 @@
     "pos": "v. / n.",
     "summary": "获得，赢得；增加（体重、速度等）；增加，收益",
     "note": "常见搭配：gain traction（获得关注、开始见效）、gain ground（取得进展；逐渐普及）、gain momentum（势头增强）。no pain, no gain 意为“不劳无获”。",
+    "forms": [
+      {
+        "pos": "adj.",
+        "en": "gainful",
+        "cn": "有报酬的；有收益的，如 gainful employment"
+      }
+    ],
     "senses": [
       {
         "meaning": "获得；赢得",
@@ -1189,6 +3209,25 @@
     "pos": "v.",
     "summary": "提升；提高；抬高",
     "note": "较正式的用词，可以指实际抬高，也可以指提升质量、地位或重要性。elevated 也可表示升高的状态。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "elevation",
+        "phoneticUs": "/ˌel.əˈveɪ.ʃən/",
+        "cn": "海拔；提升"
+      },
+      {
+        "pos": "n.",
+        "en": "elevator",
+        "phoneticUs": "/ˈel.ə.veɪ.t̬ɚ/",
+        "cn": "（美）电梯"
+      },
+      {
+        "pos": "adj.",
+        "en": "elevated",
+        "cn": "升高的；（水平）偏高的"
+      }
+    ],
     "senses": [
       {
         "meaning": "提升；提高",
@@ -1286,6 +3325,36 @@
     "pos": "adj.",
     "summary": "竞争激烈的；有竞争力的；好胜的",
     "note": "拼写是 compet-i-tive，中间是 i 不是 e，别写成 competetive。动词 compete /kəmˈpiːt/ 变成 competitive 后，元音和重音都变了。相关词：competition /ˌkɑːm.pəˈtɪʃ.ən/（竞争；比赛）、competitor（竞争对手）。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "competition",
+        "phoneticUs": "/ˌkɑːm.pəˈtɪʃ.ən/",
+        "cn": "竞争；比赛"
+      },
+      {
+        "pos": "n.",
+        "en": "competitor",
+        "phoneticUs": "/kəmˈpet̬.ə.t̬ɚ/",
+        "cn": "竞争对手"
+      },
+      {
+        "pos": "n.",
+        "en": "competitiveness",
+        "cn": "竞争力"
+      },
+      {
+        "pos": "v.",
+        "en": "compete",
+        "phoneticUs": "/kəmˈpiːt/",
+        "cn": "竞争；参赛"
+      },
+      {
+        "pos": "adv.",
+        "en": "competitively",
+        "cn": "有竞争力地；竞争性地"
+      }
+    ],
     "senses": [
       {
         "meaning": "竞争激烈的；竞争性的",
@@ -1561,6 +3630,19 @@
     "pos": "n.",
     "summary": "等级制度，层级；层次结构；领导层",
     "note": "重音在第一个音节 hi-，也常读成三个音节 /ˈhaɪ.rɑːr.ki/。形容词是 hierarchical /ˌhaɪ.əˈrɑːr.kɪ.kəl/（等级的；分层的），重音移到 -rar-。",
+    "forms": [
+      {
+        "pos": "adj.",
+        "en": "hierarchical",
+        "phoneticUs": "/ˌhaɪ.əˈrɑːr.kɪ.kəl/",
+        "cn": "等级的；分层的"
+      },
+      {
+        "pos": "adv.",
+        "en": "hierarchically",
+        "cn": "按等级地；分层地"
+      }
+    ],
     "senses": [
       {
         "meaning": "等级制度；（组织的）层级",
@@ -1723,6 +3805,20 @@
     "pos": "n.",
     "summary": "赔偿（金），补偿；（美）薪酬，报酬；弥补",
     "note": "在美国职场中，compensation 常指包括工资、奖金、股票和福利在内的整体薪酬，比 salary 范围更广。workers' compensation 是“工伤赔偿”。动词是 compensate，常用 compensate for something（弥补；赔偿）。",
+    "forms": [
+      {
+        "pos": "v.",
+        "en": "compensate",
+        "phoneticUs": "/ˈkɑːm.pən.seɪt/",
+        "cn": "补偿；弥补（常用 compensate for）"
+      },
+      {
+        "pos": "adj.",
+        "en": "compensatory",
+        "phoneticUs": "/kəmˈpen.sə.tɔːr.i/",
+        "cn": "补偿性的"
+      }
+    ],
     "senses": [
       {
         "meaning": "赔偿（金）；补偿",
@@ -1880,6 +3976,14 @@
     "pos": "n. / v.",
     "summary": "危险，危害（物）；冒险提出（猜测等）",
     "note": "hazard 指“危险源”，risk 指“发生危害的可能性”：电线裸露是 hazard，因此触电的可能性是 risk。形容词 hazardous（危险的；有害的），常见于 hazardous substances（有害物质）、hazardous waste（危险废物）。",
+    "forms": [
+      {
+        "pos": "adj.",
+        "en": "hazardous",
+        "phoneticUs": "/ˈhæz.ɚ.dəs/",
+        "cn": "危险的；有害的"
+      }
+    ],
     "senses": [
       {
         "meaning": "危险；危害（物）",
@@ -1988,6 +4092,35 @@
     "pos": "adj.",
     "summary": "工业的，产业的；劳资（关系）的",
     "note": "别和 industrious /ɪnˈdʌs.tri.əs/（勤奋的）混淆，两个词都来自 industry，但 industrious 取的是 industry 的“勤劳”义。industrial relations 指“劳资关系”，industrial action 在英式英语中指罢工、怠工等劳工抗议行动。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "industry",
+        "phoneticUs": "/ˈɪn.də.stri/",
+        "cn": "工业；行业"
+      },
+      {
+        "pos": "n.",
+        "en": "industrialization",
+        "cn": "工业化"
+      },
+      {
+        "pos": "v.",
+        "en": "industrialize",
+        "cn": "使工业化"
+      },
+      {
+        "pos": "adj.",
+        "en": "industrious",
+        "phoneticUs": "/ɪnˈdʌs.tri.əs/",
+        "cn": "勤奋的（意思不同，易混）"
+      },
+      {
+        "pos": "adv.",
+        "en": "industrially",
+        "cn": "在工业上"
+      }
+    ],
     "senses": [
       {
         "meaning": "工业的；产业的",
@@ -2100,6 +4233,24 @@
     "pos": "n.",
     "summary": "物质；实质，要点；事实根据",
     "note": "形容词 substantial（大量的；实质性的）就来自 substance，单词本里已有该词。substance abuse 指“药物滥用”，controlled substance 指“受管制药物”。",
+    "forms": [
+      {
+        "pos": "v.",
+        "en": "substantiate",
+        "phoneticUs": "/səbˈstæn.ʃi.eɪt/",
+        "cn": "证实；提供证据支持"
+      },
+      {
+        "pos": "adj.",
+        "en": "substantial",
+        "cn": "大量的；实质性的"
+      },
+      {
+        "pos": "adv.",
+        "en": "substantially",
+        "cn": "大幅地；大体上"
+      }
+    ],
     "senses": [
       {
         "meaning": "物质",
@@ -2224,6 +4375,18 @@
     "pos": "n. / v.",
     "summary": "压力，负担；拉伤，劳损；使承受压力；（病毒等的）毒株，品种",
     "note": "核心意象是“被拉得太紧”：对人是压力，对肌肉是拉伤，对系统或预算是不堪重负。常见组合 repetitive strain injury（RSI，重复性劳损），指长期重复同一动作造成的手腕、手臂等损伤。strain 作动词还可表示“过滤”，如 strain the pasta（把意面沥干）。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "strainer",
+        "cn": "过滤器；滤网"
+      },
+      {
+        "pos": "adj.",
+        "en": "strained",
+        "cn": "紧张的；勉强的，如 strained relations"
+      }
+    ],
     "senses": [
       {
         "meaning": "压力；负担；重压",
@@ -2421,6 +4584,29 @@
     "pos": "adj.",
     "summary": "重复的，反复的（常含单调乏味）",
     "note": "repetitive 和 repeated 都与“重复”有关：repeated 是中性的“多次发生的”，如 repeated requests；repetitive 常带“单调、没新意”的意味，如 repetitive tasks。常见组合 repetitive strain injury（RSI，重复性劳损）。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "repetition",
+        "phoneticUs": "/ˌrep.əˈtɪʃ.ən/",
+        "cn": "重复"
+      },
+      {
+        "pos": "v.",
+        "en": "repeat",
+        "cn": "重复"
+      },
+      {
+        "pos": "adj.",
+        "en": "repeated",
+        "cn": "反复的；多次的"
+      },
+      {
+        "pos": "adv.",
+        "en": "repetitively",
+        "cn": "重复地；单调地"
+      }
+    ],
     "senses": [
       {
         "meaning": "重复的；反复的；单调的",
@@ -2497,6 +4683,18 @@
     "pos": "adj.",
     "summary": "口头的；言语的，语言上的",
     "note": "verbal 的核心是“用词语的”。与 written 对比时指“口头的”，如 a verbal agreement；与 nonverbal、physical 对比时指“言语上的”，如 verbal abuse（言语辱骂）。在语法中，verbal 还可表示“动词的”，如 a verbal noun。",
+    "forms": [
+      {
+        "pos": "v.",
+        "en": "verbalize",
+        "cn": "用言语表达"
+      },
+      {
+        "pos": "adv.",
+        "en": "verbally",
+        "cn": "口头上；用言语"
+      }
+    ],
     "senses": [
       {
         "meaning": "口头的",
@@ -2610,6 +4808,30 @@
     "pos": "adj. / n.",
     "summary": "种族主义的，种族歧视的；种族主义者",
     "note": "racist 带强烈负面评价，别和中性的 racial（种族的）混淆：racial diversity 是“种族多样性”，racist remarks 是“种族歧视言论”。名词 racism 指种族主义、种族歧视。同类后缀词还有 sexist（性别歧视的）、ageist（年龄歧视的）。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "racism",
+        "phoneticUs": "/ˈreɪ.sɪ.zəm/",
+        "cn": "种族主义；种族歧视"
+      },
+      {
+        "pos": "n.",
+        "en": "race",
+        "cn": "种族"
+      },
+      {
+        "pos": "adj.",
+        "en": "racial",
+        "phoneticUs": "/ˈreɪ.ʃəl/",
+        "cn": "种族的（中性）"
+      },
+      {
+        "pos": "adv.",
+        "en": "racially",
+        "cn": "在种族上"
+      }
+    ],
     "senses": [
       {
         "meaning": "种族主义的；种族歧视的",
@@ -2935,6 +5157,18 @@
     "pos": "n. / v.",
     "summary": "全体员工，职员；为……配备人员",
     "note": "staff 指整个员工群体，美式英语通常把 the staff 当单数，如 The staff is in a meeting；英式英语常用复数动词。说一个人用 a staff member 或 a member of staff，不说 a staff。staff 还有“棍，杖”“（美）五线谱”等义，这里先学员工义。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "staffing",
+        "cn": "人员配备"
+      },
+      {
+        "pos": "adj.",
+        "en": "understaffed",
+        "cn": "人手不足的"
+      }
+    ],
     "senses": [
       {
         "meaning": "全体员工；职员",
@@ -3289,6 +5523,19 @@
     "pos": "adj.",
     "summary": "多余的，冗余的；（系统）冗余备份的；（英）被裁员的",
     "note": "同一个词在不同语境里褒贬不同：说代码、文字时是“多余、可删”；说服务器、电源等系统设计时是“有备份、更可靠”；在英式英语中 be made redundant 是“被裁员”，美式更常说 be laid off。名词是 redundancy。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "redundancy",
+        "phoneticUs": "/rɪˈdʌn.dən.si/",
+        "cn": "冗余；（英）裁员"
+      },
+      {
+        "pos": "adv.",
+        "en": "redundantly",
+        "cn": "冗余地；多余地"
+      }
+    ],
     "senses": [
       {
         "meaning": "多余的；不必要的",
@@ -3431,6 +5678,24 @@
     "pos": "adj.",
     "summary": "国内的，本国的；家庭的，家务的；（动物）驯养的",
     "note": "先看语境：和 market、flight、demand 搭配多指“国内的”，和 chores、appliance 搭配多指“家庭的”，和 animal、cat 搭配则指“驯养的”。",
+    "forms": [
+      {
+        "pos": "v.",
+        "en": "domesticate",
+        "phoneticUs": "/dəˈmes.tɪ.keɪt/",
+        "cn": "驯化；驯养"
+      },
+      {
+        "pos": "adj.",
+        "en": "domesticated",
+        "cn": "驯化的；家养的"
+      },
+      {
+        "pos": "adv.",
+        "en": "domestically",
+        "cn": "在国内；在家庭方面"
+      }
+    ],
     "senses": [
       {
         "meaning": "国内的；本国的",
@@ -3789,6 +6054,25 @@
     "pos": "adj.",
     "summary": "持怀疑态度的；不轻信的",
     "note": "skeptical 是常见美式拼写，英式通常写作 sceptical。常用 be skeptical about/of something，表示对真实性、价值或效果存疑。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "skeptic",
+        "phoneticUs": "/ˈskep.tɪk/",
+        "cn": "怀疑论者；持怀疑态度的人"
+      },
+      {
+        "pos": "n.",
+        "en": "skepticism",
+        "phoneticUs": "/ˈskep.tɪ.sɪ.zəm/",
+        "cn": "怀疑态度"
+      },
+      {
+        "pos": "adv.",
+        "en": "skeptically",
+        "cn": "怀疑地"
+      }
+    ],
     "senses": [
       {
         "meaning": "怀疑的；不轻信的",
@@ -3849,6 +6133,18 @@
     "pos": "adv.",
     "summary": "不断地；一直；频繁地",
     "note": "constantly 可以表示一直持续，也可以表示反复发生、频率很高。与进行时搭配时有时表达不满，但并非总带负面意味。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "constant",
+        "cn": "常量；不变的事物"
+      },
+      {
+        "pos": "adj.",
+        "en": "constant",
+        "cn": "持续不断的；恒定的"
+      }
+    ],
     "senses": [
       {
         "meaning": "不断地；经常反复地",
@@ -3909,6 +6205,24 @@
     "pos": "adj.",
     "summary": "解释性的；说明性的",
     "note": "explanatory 常修饰 note、text、diagram 等，表示用于解释说明。self-explanatory 则表示不言自明、无需额外解释。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "explanation",
+        "phoneticUs": "/ˌek.spləˈneɪ.ʃən/",
+        "cn": "解释；说明"
+      },
+      {
+        "pos": "v.",
+        "en": "explain",
+        "cn": "解释；说明"
+      },
+      {
+        "pos": "adj.",
+        "en": "self-explanatory",
+        "cn": "不言自明的"
+      }
+    ],
     "senses": [
       {
         "meaning": "解释性的；说明性的",
@@ -3956,6 +6270,25 @@
     "pos": "v.",
     "summary": "说服；劝服；使相信",
     "note": "常用 persuade someone to do something。与 convince 的意义有交叉，两者都可以表示使人相信或说服人采取行动。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "persuasion",
+        "phoneticUs": "/pɚˈsweɪ.ʒən/",
+        "cn": "说服；劝说"
+      },
+      {
+        "pos": "adj.",
+        "en": "persuasive",
+        "phoneticUs": "/pɚˈsweɪ.sɪv/",
+        "cn": "有说服力的"
+      },
+      {
+        "pos": "adv.",
+        "en": "persuasively",
+        "cn": "有说服力地"
+      }
+    ],
     "senses": [
       {
         "meaning": "说服；劝服某人做某事",
@@ -4040,6 +6373,18 @@
     "pos": "adj.",
     "summary": "相当大的；重要的；大体上的",
     "note": "substantial 和 considerable 都可表示数量或程度可观，很多语境中接近。注意 substantial agreement 表示大体上一致。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "substance",
+        "cn": "物质；实质"
+      },
+      {
+        "pos": "adv.",
+        "en": "substantially",
+        "cn": "大幅地；大体上"
+      }
+    ],
     "senses": [
       {
         "meaning": "相当大的；重要的",
@@ -4128,6 +6473,29 @@
     "pos": "adj.",
     "summary": "相当大的；可观的；重要的",
     "note": "considerable 是形容词，considerably 是副词。注意与 considerate（体贴的）区分。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "consideration",
+        "cn": "考虑；体谅"
+      },
+      {
+        "pos": "v.",
+        "en": "consider",
+        "cn": "考虑；认为"
+      },
+      {
+        "pos": "adj.",
+        "en": "considerate",
+        "phoneticUs": "/kənˈsɪd.ɚ.ət/",
+        "cn": "体贴的（意思不同，易混）"
+      },
+      {
+        "pos": "adv.",
+        "en": "considerably",
+        "cn": "相当大地；非常"
+      }
+    ],
     "senses": [
       {
         "meaning": "相当大的；可观的",
@@ -4188,6 +6556,29 @@
     "pos": "v.",
     "summary": "使确信；使信服；说服",
     "note": "常见结构是 convince someone that/of…。现代英语也使用 convince someone to do something。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "conviction",
+        "phoneticUs": "/kənˈvɪk.ʃən/",
+        "cn": "坚定的信念；定罪"
+      },
+      {
+        "pos": "adj.",
+        "en": "convinced",
+        "cn": "确信的"
+      },
+      {
+        "pos": "adj.",
+        "en": "convincing",
+        "cn": "令人信服的"
+      },
+      {
+        "pos": "adv.",
+        "en": "convincingly",
+        "cn": "令人信服地"
+      }
+    ],
     "senses": [
       {
         "meaning": "使相信；使确信",
@@ -4272,6 +6663,13 @@
     "pos": "v. / n.",
     "summary": "购买；购买行为；购得的物品",
     "note": "purchase 较正式，在商务和交易页面中常见。日常交流常用 buy。动词与名词读音相同。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "purchaser",
+        "cn": "买方；购买者"
+      }
+    ],
     "senses": [
       {
         "meaning": "购买",
@@ -4365,6 +6763,19 @@
     "pos": "adj.",
     "summary": "密集的；浓密的；密度大的",
     "note": "dense 描述紧密聚集或高密度。副词是 densely，如 densely populated（人口稠密的）。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "density",
+        "phoneticUs": "/ˈden.sə.t̬i/",
+        "cn": "密度；稠密"
+      },
+      {
+        "pos": "adv.",
+        "en": "densely",
+        "cn": "密集地；稠密地"
+      }
+    ],
     "senses": [
       {
         "meaning": "密集的；浓密的",
@@ -4458,6 +6869,13 @@
     "pos": "n. / v.",
     "summary": "有组织的活动；运动；开展活动",
     "note": "campaign 通常是一系列围绕目标开展的活动。常见于宣传、商业、选举和公益语境，也可指军事战役。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "campaigner",
+        "cn": "活动人士；运动参与者"
+      }
+    ],
     "senses": [
       {
         "meaning": "有组织的活动；运动",
@@ -4541,6 +6959,18 @@
     "pos": "v.",
     "summary": "发起；促成；引发",
     "note": "较正式的用词，强调使一系列行动或过程开始。它可用于启动措施，也可能用于引发冲突，语气取决于宾语。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "instigation",
+        "cn": "发起；唆使"
+      },
+      {
+        "pos": "n.",
+        "en": "instigator",
+        "cn": "发起者；煽动者"
+      }
+    ],
     "senses": [
       {
         "meaning": "发起；促成某事开始",
@@ -4601,6 +7031,25 @@
     "pos": "adj.",
     "summary": "机器人的；机器人技术的；机械呆板的",
     "note": "与 robust（稳健的；强壮的）不是同一个词。robotic 可描述机器人设备，也可形容人的表达缺少自然情感。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "robot",
+        "phoneticUs": "/ˈroʊ.bɑːt/",
+        "cn": "机器人"
+      },
+      {
+        "pos": "n.",
+        "en": "robotics",
+        "phoneticUs": "/roʊˈbɑː.t̬ɪks/",
+        "cn": "机器人学；机器人技术"
+      },
+      {
+        "pos": "adv.",
+        "en": "robotically",
+        "cn": "机械地；呆板地"
+      }
+    ],
     "senses": [
       {
         "meaning": "机器人的；机器人技术的",
@@ -4693,6 +7142,18 @@
     "pos": "adj.",
     "summary": "稳健的；结实耐用的；强壮的",
     "note": "开发语境中常译作“稳健的”或“鲁棒的”，指系统在压力或异常情况下仍能良好运作。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "robustness",
+        "cn": "稳健性；鲁棒性"
+      },
+      {
+        "pos": "adv.",
+        "en": "robustly",
+        "cn": "稳健地；强有力地"
+      }
+    ],
     "senses": [
       {
         "meaning": "稳健的；不易失效的",
@@ -5164,6 +7625,18 @@
     "pos": "n. / v.",
     "summary": "小径；踪迹，记录；落后，跟在后面",
     "note": "注意 trail 与 trial（试验；审判）的字母顺序。开发语境中的 audit trail 指一系列可追踪操作的记录。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "trailer",
+        "cn": "拖车；预告片"
+      },
+      {
+        "pos": "adj.",
+        "en": "trailing",
+        "cn": "拖尾的；末尾的，如 trailing whitespace"
+      }
+    ],
     "senses": [
       {
         "meaning": "小径；路线",
@@ -5284,6 +7757,23 @@
     "pos": "adv.",
     "summary": "稳步地；持续而有规律地；平稳地",
     "note": "steadily 强调过程或趋势稳定、有规律，并不必然表示速度很慢。形容词是 steady。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "steadiness",
+        "cn": "稳定；平稳"
+      },
+      {
+        "pos": "v.",
+        "en": "steady",
+        "cn": "使稳定"
+      },
+      {
+        "pos": "adj.",
+        "en": "steady",
+        "cn": "稳定的；平稳的"
+      }
+    ],
     "senses": [
       {
         "meaning": "稳步地；持续而有规律地",
@@ -5511,6 +8001,13 @@
     "pos": "n.",
     "summary": "投诉；抱怨；不满的意见",
     "note": "complaint 是名词，complain 是动词。常用 make/file a complaint，或 complain about something。",
+    "forms": [
+      {
+        "pos": "v.",
+        "en": "complain",
+        "cn": "抱怨；投诉"
+      }
+    ],
     "senses": [
       {
         "meaning": "投诉；抱怨",
@@ -5571,6 +8068,13 @@
     "pos": "v. / n.",
     "summary": "责备；归咎于；责任，责备",
     "note": "两种常用结构：blame someone for something 和 blame something on someone。be to blame 表示应对某事负责。",
+    "forms": [
+      {
+        "pos": "adj.",
+        "en": "blameless",
+        "cn": "无可指责的，如 blameless postmortem"
+      }
+    ],
     "senses": [
       {
         "meaning": "责备；把问题归咎于",
@@ -5724,6 +8228,23 @@
     "pos": "n.",
     "summary": "腐败；贪腐；数据损坏",
     "note": "在公共事务中常指腐败行为；在计算机语境中常指数据损坏。要结合宾语、领域和搭配判断。",
+    "forms": [
+      {
+        "pos": "v.",
+        "en": "corrupt",
+        "cn": "使腐败；损坏（数据）"
+      },
+      {
+        "pos": "adj.",
+        "en": "corrupt",
+        "cn": "腐败的；（数据）损坏的"
+      },
+      {
+        "pos": "adj.",
+        "en": "corrupted",
+        "cn": "已损坏的"
+      }
+    ],
     "senses": [
       {
         "meaning": "腐败；贪腐",
@@ -5821,6 +8342,18 @@
     "pos": "n.",
     "summary": "可负担性；价格可承受程度",
     "note": "强调费用在人们的经济能力范围内，需结合价格和支付能力理解。对应的形容词是 affordable。",
+    "forms": [
+      {
+        "pos": "v.",
+        "en": "afford",
+        "cn": "买得起；负担得起"
+      },
+      {
+        "pos": "adj.",
+        "en": "affordable",
+        "cn": "负担得起的；价格实惠的"
+      }
+    ],
     "senses": [
       {
         "meaning": "可负担性；价格可承受程度",
@@ -6293,6 +8826,18 @@
     "pos": "adv.",
     "summary": "尤其，特别是；明显地",
     "note": "notably 既可引出突出的例子，也可强调变化或特征很明显。注意它与 notable（形容词）的词性区别。",
+    "forms": [
+      {
+        "pos": "v.",
+        "en": "note",
+        "cn": "注意到；指出"
+      },
+      {
+        "pos": "adj.",
+        "en": "notable",
+        "cn": "值得注意的；显著的"
+      }
+    ],
     "senses": [
       {
         "meaning": "尤其；特别是",
@@ -6377,6 +8922,13 @@
     "pos": "n.",
     "summary": "养老金；退休金",
     "note": "pension 指退休等情况下定期领取的款项；retirement 指退休这一阶段或行为。它也不等于所有种类的福利或补贴。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "pensioner",
+        "cn": "领养老金的人"
+      }
+    ],
     "senses": [
       {
         "meaning": "养老金；退休金",
@@ -6580,6 +9132,24 @@
     "pos": "adj.",
     "summary": "微不足道的；小到可以忽略的",
     "note": "negligible 表示某事物的数量或影响很小，不等于 negligent（疏忽的；失职的）。也不一定表示数值为零。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "negligence",
+        "phoneticUs": "/ˈneɡ.lɪ.dʒəns/",
+        "cn": "疏忽；过失（意思不同）"
+      },
+      {
+        "pos": "v.",
+        "en": "neglect",
+        "cn": "忽视；疏忽"
+      },
+      {
+        "pos": "adj.",
+        "en": "negligent",
+        "cn": "疏忽大意的（意思不同，易混）"
+      }
+    ],
     "senses": [
       {
         "meaning": "微不足道的；可忽略的",
@@ -6640,6 +9210,19 @@
     "pos": "v.",
     "summary": "加剧；升级；上报处理",
     "note": "escalate into 常描述问题发展成更严重的局面；escalate something to someone 常用于把问题交给更高层级处理。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "escalation",
+        "phoneticUs": "/ˌes.kəˈleɪ.ʃən/",
+        "cn": "升级；加剧；上报"
+      },
+      {
+        "pos": "n.",
+        "en": "escalator",
+        "cn": "自动扶梯"
+      }
+    ],
     "senses": [
       {
         "meaning": "上报；转交更高层级处理",
@@ -6724,6 +9307,19 @@
     "pos": "n.",
     "summary": "疏漏；监督，监管",
     "note": "别只记“疏漏”：在项目、审计和管理语境中，这个词也常表示“监督”。先看上下文，再判断义项。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "overseer",
+        "cn": "监督者；监工"
+      },
+      {
+        "pos": "v.",
+        "en": "oversee",
+        "phoneticUs": "/ˌoʊ.vɚˈsiː/",
+        "cn": "监督；监管"
+      }
+    ],
     "senses": [
       {
         "meaning": "疏漏；疏忽造成的遗漏",

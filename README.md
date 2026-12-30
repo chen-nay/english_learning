@@ -176,7 +176,7 @@ npx serve .
 
 `sth` 等占位符只用于展示结构；必要时提供 `pronunciationText` 指定可自然朗读的文本，例如将 `be capable of doing sth` 读作 `be capable of doing something`。
 
-以 `oversight` 的完整词条为模板，每个词提供 `word`、`phoneticUs`（美式 IPA）、`pos`、`summary`、`note`、`senses` 和 `sources`。每个义项分别提供中文含义 `meaning`、语法说明 `grammar`、解释 `definition`、双语词组 `phrases`、双语例句 `sentence`、双语近义词 `synonyms` 和反义表达 `antonyms`。`synonymNote`、`antonymNote` 用于解释替换限制。若不同词性读音不同，可在对应义项增加 `phoneticUs`，如 recall 的名词读音。
+以 `oversight` 的完整词条为模板，每个词提供 `word`、`phoneticUs`（美式 IPA）、`pos`、`summary`、`note`、`senses` 和 `sources`。每个义项分别提供中文含义 `meaning`、语法说明 `grammar`、解释 `definition`、双语词组 `phrases`、双语例句 `sentence`、双语近义词 `synonyms` 和反义表达 `antonyms`。`synonymNote`、`antonymNote` 用于解释替换限制。若不同词性读音不同，可在对应义项增加 `phoneticUs`，如 recall 的名词读音。单词条目可选 `forms`，列出名词、动词、形容词、副词等相关词形（`pos`、`en`、`cn`，读音变化时加 `phoneticUs`），在 More details 弹窗的 Word forms 栏显示并可朗读。
 
 多义词的词组、例句和近反义表达必须对应各自义项。没有自然、直接的反义词时，明确写出语境对照的限制，或使用空数组和说明，不强行凑词。音标和词义核对词典，在 `sources` 中保存来源链接；双语例句可以原创。卡片按数组顺序呈现，单词和例句可使用浏览器美式语音朗读。
 

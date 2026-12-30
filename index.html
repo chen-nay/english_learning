@@ -239,6 +239,15 @@
         .notebook-dialog .notebook-synonyms .notebook-relation-en { color: #15803d; font-weight: 600; }
         .notebook-dialog .notebook-antonyms .notebook-relation-en { color: #be123c; font-weight: 600; }
         .notebook-relation-note { margin: 6px 0 0; font-size: 11px; line-height: 1.7; color: #64748b; }
+        .notebook-forms-section { margin: 0 0 20px; }
+        .notebook-forms-section .notebook-section-label { margin-top: 0; }
+        .notebook-forms { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+        .notebook-form { display: flex; align-items: center; flex-wrap: wrap; gap: 2px 10px; padding: 6px 8px 6px 11px; border: 1px solid #e2e8f0; border-radius: 6px; font-size: 12px; line-height: 1.6; }
+        .notebook-form-pos { min-width: 36px; color: #64748b; font-size: 11px; }
+        .notebook-form-en { color: #7c3aed; font-size: 14px; font-weight: 600; overflow-wrap: anywhere; }
+        .notebook-form-ipa { color: #64748b; font-family: 'Lucida Sans Unicode', sans-serif; }
+        .notebook-form-cn { color: #475569; }
+        .notebook-form .notebook-speak { margin-left: auto; min-width: 28px; min-height: 28px; padding: 3px; }
         @media (max-width: 600px) {
             body.app-notebook .content-area { padding: 16px; }
             #notebookHeader { padding: 14px 16px; }
@@ -623,6 +632,7 @@
             const phrases = items => `<ul class="notebook-phrases">${items.map(phrase => `<li><span class="notebook-phrase-en" lang="en">${escHtml(phrase.en)}</span><span class="notebook-phrase-cn">${escHtml(phrase.cn)}</span></li>`).join('')}</ul>`;
             const sentence = item => `<blockquote class="notebook-sentence">${audioButton(item.en, 'Play sentence')}<p lang="en">${escHtml(item.en)}</p><p class="notebook-sentence-cn">${escHtml(item.cn)}</p></blockquote>`;
             const isExpression = entry => entry.type === 'phrase' || entry.type === 'pattern';
+            const wordForms = items => `<section class="notebook-forms-section" aria-label="Word forms"><h3 class="notebook-section-label">Word forms</h3><ul class="notebook-forms">${items.map(form => `<li class="notebook-form"><span class="notebook-form-pos">${escHtml(form.pos)}</span><span class="notebook-form-en" lang="en">${escHtml(form.en)}</span>${form.phoneticUs ? `<span class="notebook-form-ipa">${escHtml(form.phoneticUs)}</span>` : ''}<span class="notebook-form-cn">${escHtml(form.cn)}</span>${audioButton(form.en, `Play ${form.en}`)}</li>`).join('')}</ul></section>`;
             container.innerHTML = entries.map((entry, index) => `
                 <article class="notebook-card" data-entry-type="${isExpression(entry) ? entry.type : 'word'}" aria-labelledby="notebook-term-${index}">
                     <header class="notebook-card-header">
@@ -645,6 +655,7 @@
                     <template class="notebook-detail-template">
                         <div class="notebook-details-body">
                             ${entry.note ? `<p class="notebook-tip"><strong>Usage note · </strong>${escHtml(entry.note)}</p>` : ''}
+                            ${entry.forms && entry.forms.length ? wordForms(entry.forms) : ''}
                             ${entry.senses.map((sense, senseIndex) => `
                                 <section class="notebook-sense" aria-labelledby="notebook-sense-${index}-${senseIndex}">
                                     <div class="notebook-sense-heading"><span class="notebook-sense-number">${String(senseIndex + 1).padStart(2, '0')}</span><h3 id="notebook-sense-${index}-${senseIndex}">${escHtml(sense.meaning)}</h3><span class="notebook-grammar">${escHtml(sense.grammar)}</span></div>
