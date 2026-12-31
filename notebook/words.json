@@ -1,5 +1,632 @@
 [
   {
+    "word": "rigid",
+    "phoneticUs": "/ˈrɪdʒ.ɪd/",
+    "pos": "adj.",
+    "summary": "死板的，僵化的；坚硬的，不易弯曲的；（身体）僵直的",
+    "note": "rigid 的核心是“不能弯”：东西硬、规则死、人不变通。别和 rigorous（严谨的；严格周密的）混淆：rigorous testing 是褒义的“严格测试”，rigid rules 常带贬义，指“死板的规定”。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "rigidity",
+        "phoneticUs": "/rɪˈdʒɪd.ə.t̬i/",
+        "cn": "僵化；刚性；硬度"
+      },
+      {
+        "pos": "adv.",
+        "en": "rigidly",
+        "cn": "严格地；死板地；僵硬地"
+      }
+    ],
+    "senses": [
+      {
+        "meaning": "死板的；僵化的；严格的",
+        "grammar": "adj. · often disapproving",
+        "definition": "规则、制度、计划或想法非常固定，难以调整或变通。",
+        "phrases": [
+          {
+            "en": "rigid rules",
+            "cn": "死板的规定"
+          },
+          {
+            "en": "a rigid hierarchy",
+            "cn": "森严的等级制度"
+          },
+          {
+            "en": "a rigid schedule",
+            "cn": "不容变动的时间表"
+          },
+          {
+            "en": "rigid thinking",
+            "cn": "僵化的思维"
+          }
+        ],
+        "sentence": {
+          "en": "The release process was too rigid to handle urgent security fixes.",
+          "cn": "这个发布流程太死板，无法应对紧急的安全修复。"
+        },
+        "synonyms": [
+          {
+            "en": "inflexible",
+            "cn": "不灵活的"
+          },
+          {
+            "en": "strict",
+            "cn": "严格的"
+          }
+        ],
+        "synonymNote": "inflexible 与 rigid 很接近，都强调不能变通；strict 指严格执行，不一定带贬义，如 strict security policies。",
+        "antonyms": [
+          {
+            "en": "flexible",
+            "cn": "灵活的"
+          },
+          {
+            "en": "adaptable",
+            "cn": "适应性强的"
+          }
+        ],
+        "antonymNote": "flexible 是最直接的反义词；adaptable 强调能根据情况调整。"
+      },
+      {
+        "meaning": "坚硬的；不易弯曲的",
+        "grammar": "adj.",
+        "definition": "材料或结构坚硬，不能弯曲或改变形状。",
+        "phrases": [
+          {
+            "en": "rigid plastic",
+            "cn": "硬塑料"
+          },
+          {
+            "en": "a rigid frame",
+            "cn": "刚性框架"
+          },
+          {
+            "en": "rigid materials",
+            "cn": "刚性材料"
+          }
+        ],
+        "sentence": {
+          "en": "The laptop case is made of rigid aluminum to protect the screen.",
+          "cn": "笔记本外壳由坚硬的铝制成，用来保护屏幕。"
+        },
+        "synonyms": [
+          {
+            "en": "stiff",
+            "cn": "硬的；僵硬的"
+          },
+          {
+            "en": "firm",
+            "cn": "结实的；坚固的"
+          }
+        ],
+        "synonymNote": "stiff 指不容易弯，但可能有一点弹性，如 stiff cardboard；rigid 强调完全不能弯曲。",
+        "antonyms": [
+          {
+            "en": "flexible",
+            "cn": "可弯曲的"
+          },
+          {
+            "en": "pliable",
+            "cn": "柔韧的"
+          }
+        ],
+        "antonymNote": "flexible 和 pliable 都指可以弯曲；pliable 更强调柔软、易塑形。"
+      },
+      {
+        "meaning": "（身体）僵直的；僵住的",
+        "grammar": "adj. · after verb",
+        "definition": "因恐惧、疼痛或紧张，身体或脸部变得僵硬、一动不动。",
+        "phrases": [
+          {
+            "en": "rigid with fear",
+            "cn": "吓得僵住"
+          },
+          {
+            "en": "rigid with pain",
+            "cn": "痛得浑身僵硬"
+          },
+          {
+            "en": "sit rigid",
+            "cn": "僵直地坐着"
+          }
+        ],
+        "sentence": {
+          "en": "She sat rigid in her chair as the demo crashed in front of the client.",
+          "cn": "演示在客户面前崩溃时，她僵直地坐在椅子上。"
+        },
+        "synonyms": [
+          {
+            "en": "frozen",
+            "cn": "僵住的；呆住的"
+          },
+          {
+            "en": "tense",
+            "cn": "紧绷的"
+          }
+        ],
+        "synonymNote": "frozen 常指因惊吓呆住不动；tense 指肌肉或情绪紧绷，程度比 rigid 轻。",
+        "antonyms": [
+          {
+            "en": "relaxed",
+            "cn": "放松的"
+          }
+        ],
+        "antonymNote": "relaxed 指身体放松，与僵直形成对照。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/rigid"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/rigid"
+      },
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/rigid"
+      }
+    ]
+  },
+  {
+    "word": "rapid",
+    "phoneticUs": "/ˈræp.ɪd/",
+    "pos": "adj. / n.",
+    "summary": "快速的，迅速的；（rapids）急流",
+    "note": "rapid 最常用来描述变化、增长或发展的速度，较少用来说物体移动得快：rapid growth、rapid change 很自然，说车开得快一般用 fast。单词本里的 adapt to rapid change 就是这个用法。",
+    "forms": [
+      {
+        "pos": "n.",
+        "en": "rapidity",
+        "phoneticUs": "/rəˈpɪd.ə.t̬i/",
+        "cn": "迅速；快速"
+      },
+      {
+        "pos": "adv.",
+        "en": "rapidly",
+        "cn": "迅速地；快速地"
+      }
+    ],
+    "senses": [
+      {
+        "meaning": "快速的；迅速的",
+        "grammar": "adj. · usually before noun",
+        "definition": "在很短时间内发生、变化或完成的。",
+        "phrases": [
+          {
+            "en": "rapid growth",
+            "cn": "快速增长"
+          },
+          {
+            "en": "rapid change",
+            "cn": "快速变化"
+          },
+          {
+            "en": "a rapid response",
+            "cn": "快速响应"
+          },
+          {
+            "en": "rapid prototyping",
+            "cn": "快速原型开发"
+          }
+        ],
+        "sentence": {
+          "en": "The startup's rapid growth put a strain on its infrastructure.",
+          "cn": "这家初创公司的快速增长给它的基础设施带来了压力。"
+        },
+        "synonyms": [
+          {
+            "en": "fast",
+            "cn": "快的"
+          },
+          {
+            "en": "quick",
+            "cn": "迅速的；短时间的"
+          },
+          {
+            "en": "swift",
+            "cn": "迅速的（较正式）"
+          }
+        ],
+        "synonymNote": "fast 多指移动或运行速度快；quick 强调用时短，如 a quick question；swift 较正式，常说 swift action；rapid 常描述变化或发展的速度。",
+        "antonyms": [
+          {
+            "en": "slow",
+            "cn": "缓慢的"
+          },
+          {
+            "en": "gradual",
+            "cn": "逐渐的"
+          }
+        ],
+        "antonymNote": "slow 是直接反义词；gradual 强调循序渐进地变化，如 gradual change 与 rapid change。"
+      },
+      {
+        "meaning": "（rapids）急流；湍滩",
+        "grammar": "n. [plural] · rapids",
+        "definition": "河流中水流湍急、常有岩石的河段。",
+        "phrases": [
+          {
+            "en": "white-water rapids",
+            "cn": "白浪急流"
+          },
+          {
+            "en": "shoot the rapids",
+            "cn": "乘船冲过急流"
+          }
+        ],
+        "sentence": {
+          "en": "We went rafting through the rapids on the team offsite.",
+          "cn": "团队外出活动时，我们去急流里漂流了。"
+        },
+        "synonyms": [
+          {
+            "en": "white water",
+            "cn": "湍急的白浪水域"
+          }
+        ],
+        "synonymNote": "white water 指水流湍急、泛起白沫的水域，常用于漂流运动。",
+        "antonyms": [
+          {
+            "en": "still water",
+            "cn": "静水"
+          }
+        ],
+        "antonymNote": "still water 指平静不流动的水，与急流形成对照。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/rapid"
+      },
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/rapid_1"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/rapid"
+      }
+    ]
+  },
+  {
+    "word": "among",
+    "phoneticUs": "/əˈmʌŋ/",
+    "pos": "prep.",
+    "summary": "在……之中；是……之一；在……之间（分配、讨论）",
+    "note": "among 与 between 的常见区分：between 用于两个或彼此分明的几个对象，among 用于一群不逐个区分的对象。如 between you and me，但 among friends。amongst 意思相同，多见于英式英语和较正式的文字。",
+    "senses": [
+      {
+        "meaning": "在……之中；被……围绕",
+        "grammar": "prep.",
+        "definition": "处在一群人或一些事物中间，被它们包围。",
+        "phrases": [
+          {
+            "en": "among the crowd",
+            "cn": "在人群中"
+          },
+          {
+            "en": "among friends",
+            "cn": "在朋友之间"
+          },
+          {
+            "en": "hidden among the logs",
+            "cn": "藏在日志里"
+          }
+        ],
+        "sentence": {
+          "en": "The real error was buried among thousands of warning messages.",
+          "cn": "真正的错误被淹没在成千上万条警告信息中。"
+        },
+        "synonyms": [
+          {
+            "en": "amid",
+            "cn": "在……之中（较正式）"
+          },
+          {
+            "en": "amongst",
+            "cn": "在……之中（英式）"
+          }
+        ],
+        "synonymNote": "amid 较正式，常接不可数名词或抽象情况，如 amid concerns；amongst 与 among 意思相同。",
+        "antonyms": [],
+        "antonymNote": "介词没有自然的反义词；与 between 的区别见上方用法提示。"
+      },
+      {
+        "meaning": "是……之一；属于……之列",
+        "grammar": "prep.",
+        "definition": "表示某人或某物属于某个群体或类别中的一员。",
+        "phrases": [
+          {
+            "en": "among the best",
+            "cn": "属于最好的之一"
+          },
+          {
+            "en": "be among the first to do something",
+            "cn": "是最早做某事的人之一"
+          },
+          {
+            "en": "among others",
+            "cn": "除了别的以外；其中包括"
+          }
+        ],
+        "sentence": {
+          "en": "Our team was among the first to adopt the new framework.",
+          "cn": "我们团队是最早采用这个新框架的团队之一。"
+        },
+        "synonyms": [
+          {
+            "en": "one of",
+            "cn": "……之一"
+          }
+        ],
+        "synonymNote": "be among the best 与 be one of the best 意思相近，among 更书面一些。",
+        "antonyms": [],
+        "antonymNote": "这个义项没有自然的反义词。"
+      },
+      {
+        "meaning": "在……之间（分配、讨论或流行）",
+        "grammar": "prep.",
+        "definition": "表示在一个群体的成员之间分配、讨论、共享，或在其中受欢迎。",
+        "phrases": [
+          {
+            "en": "divide the work among the team",
+            "cn": "在团队中分配工作"
+          },
+          {
+            "en": "discuss it among yourselves",
+            "cn": "你们自己讨论一下"
+          },
+          {
+            "en": "popular among developers",
+            "cn": "在开发者中很受欢迎"
+          }
+        ],
+        "sentence": {
+          "en": "We split the on-call shifts evenly among the five engineers.",
+          "cn": "我们把值班班次平均分给了五位工程师。"
+        },
+        "synonyms": [
+          {
+            "en": "between",
+            "cn": "在……之间"
+          }
+        ],
+        "synonymNote": "between 用于两个对象，或彼此分明、逐一列出的对象；among 用于整体看待的一群。分配给两个人时说 between the two of them。",
+        "antonyms": [],
+        "antonymNote": "这个义项没有自然的反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/grammar/between-among"
+      },
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/among"
+      }
+    ]
+  },
+  {
+    "word": "electricity supply",
+    "type": "phrase",
+    "phoneticUs": "/ɪˌlekˈtrɪs.ə.t̬i səˌplaɪ/",
+    "pos": "noun + noun",
+    "summary": "电力供应；供电",
+    "note": "electricity 重音在 -tri-，是不可数名词，不说 an electricity 或 electricities。electricity supply 通常指供电系统和电力服务；power supply 除了也可指供电，还常指设备的“电源”，如电脑的 power supply unit（PSU）。",
+    "senses": [
+      {
+        "meaning": "电力供应；供电",
+        "grammar": "",
+        "definition": "通过电网向某个地区、建筑或设施持续提供电力的服务或系统。",
+        "structure": "the electricity supply (to + place); cut off / restore / disrupt the electricity supply",
+        "phrases": [
+          {
+            "en": "a reliable electricity supply",
+            "cn": "稳定可靠的电力供应"
+          },
+          {
+            "en": "cut off the electricity supply",
+            "cn": "切断电力供应"
+          },
+          {
+            "en": "restore the electricity supply",
+            "cn": "恢复供电"
+          },
+          {
+            "en": "disrupt the electricity supply",
+            "cn": "中断电力供应"
+          }
+        ],
+        "sentence": {
+          "en": "The storm disrupted the electricity supply to the data center for six hours.",
+          "cn": "暴风雨使数据中心的电力供应中断了六个小时。"
+        },
+        "usageNotes": [
+          "通常加 the：the electricity supply；说明供给哪里用 to，如 the electricity supply to the building。",
+          "supply 在这里是名词，重音在第二个音节 -ply。",
+          "说“停电”常用 a power outage（美）或 a power cut（英）。"
+        ],
+        "relatedExpressions": [
+          {
+            "en": "power supply",
+            "cn": "电力供应；电源（设备）"
+          },
+          {
+            "en": "power outage",
+            "cn": "停电"
+          },
+          {
+            "en": "power grid",
+            "cn": "电网"
+          },
+          {
+            "en": "backup generator",
+            "cn": "备用发电机"
+          }
+        ],
+        "relatedNote": "power supply 比 electricity supply 更常用，但含义更宽，也可指设备里的电源；power outage 指供电中断；power grid 指输配电网络；backup generator 用于停电时临时供电。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster (electricity)",
+        "url": "https://www.merriam-webster.com/dictionary/electricity"
+      },
+      {
+        "label": "Merriam-Webster (supply)",
+        "url": "https://www.merriam-webster.com/dictionary/supply"
+      },
+      {
+        "label": "Ludwig",
+        "url": "https://ludwig.guru/s/electricity+supply"
+      }
+    ]
+  },
+  {
+    "word": "sector",
+    "phoneticUs": "/ˈsek.tɚ/",
+    "pos": "n.",
+    "summary": "（经济）部门，行业，领域；区域，防区；扇形，（磁盘）扇区",
+    "note": "sector 来自拉丁语 secare（切割），本义是“切出来的一块”：经济中切出的一块是“部门”，圆切出的一块是“扇形”，磁盘切出的一块是“扇区”。常见对照 the public sector（公共部门）与 the private sector（私营部门）。",
+    "forms": [
+      {
+        "pos": "adj.",
+        "en": "sectoral",
+        "phoneticUs": "/ˈsek.tɚ.əl/",
+        "cn": "部门的；行业的"
+      }
+    ],
+    "senses": [
+      {
+        "meaning": "（经济）部门；行业；领域",
+        "grammar": "n. [C]",
+        "definition": "一个国家经济或社会活动中按性质划分出的一部分。",
+        "phrases": [
+          {
+            "en": "the public sector",
+            "cn": "公共部门"
+          },
+          {
+            "en": "the private sector",
+            "cn": "私营部门"
+          },
+          {
+            "en": "the tech sector",
+            "cn": "科技行业"
+          },
+          {
+            "en": "the financial sector",
+            "cn": "金融业"
+          },
+          {
+            "en": "the energy sector",
+            "cn": "能源行业"
+          }
+        ],
+        "sentence": {
+          "en": "Many engineers moved from the public sector to the tech sector for higher pay.",
+          "cn": "许多工程师为了更高的薪水，从公共部门转到了科技行业。"
+        },
+        "synonyms": [
+          {
+            "en": "industry",
+            "cn": "行业"
+          },
+          {
+            "en": "field",
+            "cn": "领域"
+          }
+        ],
+        "synonymNote": "industry 指具体的产业，如 the software industry；field 偏学科或专业领域；sector 常用于经济统计和政策，范围可大可小。",
+        "antonyms": [],
+        "antonymNote": "没有反义词；常见的是 public sector 与 private sector 的成对对照。"
+      },
+      {
+        "meaning": "区域；防区",
+        "grammar": "n. [C]",
+        "definition": "城市或地区被划分出的一部分；军事上指某部队负责的防区。",
+        "phrases": [
+          {
+            "en": "the eastern sector of the city",
+            "cn": "城市东区"
+          },
+          {
+            "en": "a residential sector",
+            "cn": "住宅区"
+          }
+        ],
+        "sentence": {
+          "en": "The outage affected only the northern sector of the city.",
+          "cn": "这次停电只影响了城市北区。"
+        },
+        "synonyms": [
+          {
+            "en": "zone",
+            "cn": "区域；地带"
+          },
+          {
+            "en": "district",
+            "cn": "地区；区"
+          }
+        ],
+        "synonymNote": "zone 常指按用途划分的区域，如 time zone；district 多指行政区或街区；sector 强调整体被划分出的一部分。",
+        "antonyms": [],
+        "antonymNote": "表示区域的名词没有自然的反义词。"
+      },
+      {
+        "meaning": "扇形；（磁盘）扇区",
+        "grammar": "n. [C] · geometry / computing",
+        "definition": "几何中由圆的两条半径和一段弧围成的图形；计算机中磁盘磁道上划分出的最小存储单位。",
+        "phrases": [
+          {
+            "en": "a sector of a circle",
+            "cn": "圆的扇形"
+          },
+          {
+            "en": "a bad sector",
+            "cn": "坏扇区"
+          },
+          {
+            "en": "512-byte sectors",
+            "cn": "512 字节的扇区"
+          }
+        ],
+        "sentence": {
+          "en": "The disk check found several bad sectors on the old drive.",
+          "cn": "磁盘检查在旧硬盘上发现了几个坏扇区。"
+        },
+        "synonyms": [
+          {
+            "en": "segment",
+            "cn": "（圆的）弓形；段"
+          }
+        ],
+        "synonymNote": "几何中 segment 指弦和弧围成的弓形，与 sector（扇形）不同，不能混用。",
+        "antonyms": [],
+        "antonymNote": "这个义项没有自然的反义词。"
+      }
+    ],
+    "sources": [
+      {
+        "label": "Merriam-Webster",
+        "url": "https://www.merriam-webster.com/dictionary/sector"
+      },
+      {
+        "label": "Oxford",
+        "url": "https://www.oxfordlearnersdictionaries.com/definition/english/sector"
+      },
+      {
+        "label": "Dictionary.com",
+        "url": "https://www.dictionary.com/browse/sector"
+      }
+    ]
+  },
+  {
     "word": "pioneer",
     "phoneticUs": "/ˌpaɪ.əˈnɪr/",
     "pos": "n. / v.",
